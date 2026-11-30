@@ -51,9 +51,11 @@ and gives you one combined answer.
   separate context) and its own memory file in `.claude/agent-memory/<agent>/MEMORY.md`.
 - **Shared knowledge:** `.claude/team/` holds the project brief, the taxonomy (single
   source of truth), the decision log and the message board.
-- **Communication:** an agent asks a teammate by posting on `.claude/team/board.md` and
-  listing `@agent: question` under "Handoffs" in its reply. The coordinator delivers the
-  message and brings the answer back, for up to 3 rounds.
+- **Communication:** an agent asks a teammate by creating a message file in
+  `.claude/team/messages/` (one file per message, named after the sender so ids never
+  clash) and listing `@agent (id): question` under "Handoffs" in its reply. The
+  coordinator delivers each open message to its recipients in parallel and brings the
+  answers back, for up to 3 rounds. `.claude/team/board.md` is the index.
 - **Gates:** nothing about exercise or health reaches users without the physical
   therapist's approval, and nothing about privacy, minors or claims without the legal
   advisor's.

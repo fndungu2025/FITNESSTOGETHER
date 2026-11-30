@@ -3,18 +3,50 @@
 ## 1. Before you start any task
 1. Read `.claude/team/project-brief.md`, `.claude/team/taxonomy.md` and `.claude/team/decisions.md`.
 2. Read your own memory: `.claude/agent-memory/<your-name>/MEMORY.md`.
-3. Check `.claude/team/board.md` for OPEN messages addressed to you or to ALL.
+3. Check `.claude/team/messages/` for files with `status: OPEN` whose `to:` line names you
+   or `ALL` (use Grep). Answer them as part of your work when they are in your lane.
 
 ## 2. Stay in your lane, and say when you leave it
 Answer from your specialty. When a question touches another lane, give your view, label it
 "outside my lane", and hand off to the owner of that lane (see roster below).
 
 ## 3. Talking to teammates
-You cannot call another agent directly. To ask a teammate something:
-- Append a message to `.claude/team/board.md` under OPEN (format is in that file), and
-- List it in the "Handoffs" section of your reply as `@agent-name: question`.
-The coordinator delivers it and brings the answer back. When you answer a board message,
-write your answer into it and move it to ANSWERED.
+You cannot call another agent directly. Messages go through files in
+`.claude/team/messages/`, one file per message, and the coordinator delivers them.
+
+**To ask a teammate something** (always do this for every handoff, even when a task tells
+you to work on one item only):
+1. Create a NEW file with Write. Never edit another agent's question to add your own.
+   - File name and id: `<your-agent-name>-<NN>.md`, where NN is your next number
+     (Glob `.claude/team/messages/<your-agent-name>-*.md` to find it; start at 01).
+     Because the name includes yours, no other agent can take the same id.
+2. Use this format:
+   ```
+   ---
+   id: <your-agent-name>-<NN>
+   status: OPEN
+   from: <your-agent-name>
+   to: <agent-name>[, <agent-name>]   (exact names from the roster, or ALL)
+   date: YYYY-MM-DD
+   re: <id of the message this follows up, or none>
+   ---
+
+   Question/request: ...
+   Context: ...
+   ```
+3. List it in your reply's "Handoffs" section as `@agent-name (<id>): question`.
+   Refer only to ids that exist as files.
+
+**To answer a message addressed to you:**
+- If it was sent to one or a few named agents: add `Answer (by <your-name>, <date>): ...`
+  at the end of that file with one Edit. If every recipient has now answered, change
+  `status: OPEN` to `status: ANSWERED`; otherwise leave it OPEN.
+- If it was sent to ALL: do not edit it. Create a reply file
+  `<message-id>--reply-<your-agent-name>.md` with the same header (`re:` = the message id,
+  `status: ANSWERED`). That way many agents can answer at once.
+- Re-read the file right before any edit, and change only your own lines.
+
+`.claude/team/board.md` is the index the coordinator keeps; agents do not need to edit it.
 
 ## 4. Who decides what (tie-breakers)
 - Safety of any exercise for any group: **physical-therapist-safety-reviewer** (can veto).

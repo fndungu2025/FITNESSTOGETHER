@@ -29,10 +29,12 @@ You (the main session) are the **coordinator**. The specialists are subagents in
    (`subagent_type` = agent name). Give each the owner's exact question, the relevant
    context, and what you need from them specifically.
 
-4. **Relay.** Read each reply's "Handoffs" section and the OPEN items in `board.md`.
-   Send each question to its recipient (a new Agent call, or SendMessage to continue an
-   agent that is still available), passing the asker's context. Repeat until there are no
-   open handoffs or you reach 3 rounds; then list what is still open.
+4. **Relay.** Read each reply's "Handoffs" section and Grep `.claude/team/messages/` for
+   `status: OPEN`. Group open messages by recipient and send each recipient its messages
+   (a new Agent call, or SendMessage to continue an agent that is still available), with
+   the asker's context. Run recipients in parallel. Repeat until there are no open
+   handoffs or you reach 3 rounds; then list what is still open. If an agent names an id
+   that has no file, create the message from its Handoffs line yourself.
 
 5. **Gates.** Before anything is final:
    - Fitness or health content → physical-therapist-safety-reviewer must say APPROVED or
@@ -46,8 +48,9 @@ You (the main session) are the **coordinator**. The specialists are subagents in
    owner. Do not hide disagreement.
 
 7. **Record.** Append decisions the owner approves to `decisions.md`, update `taxonomy.md`
-   (bump the version) when the section owner changed it, and move answered board items to
-   ANSWERED. The agents update their own memory.
+   (bump the version) when the section owner changed it, mark fully answered messages
+   `status: ANSWERED`, and update the index table in `.claude/team/board.md`. The agents
+   update their own memory.
 
 ## Talking to one expert
 If the owner names a single agent ("ask the core specialist"), call just that agent. Still

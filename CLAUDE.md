@@ -13,7 +13,7 @@ Shared team files live in `.claude/team/`:
 - `project-brief.md`: what the product is
 - `taxonomy.md`: age groups, impact levels, body focuses, video metadata (single source of truth)
 - `decisions.md`: decision log
-- `board.md`: message board agents use to ask each other questions
+- `messages/`: one file per message between agents; `board.md` is the index
 - `PROTOCOL.md`: rules every agent follows
 
 Each agent has its own memory in `.claude/agent-memory/<agent>/MEMORY.md`.
