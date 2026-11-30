@@ -4,6 +4,8 @@ Private, durable memory for the legal-compliance-advisor agent. Only this agent 
 Keep under 200 lines; update or remove outdated lines. No personal data about app users.
 
 ## Owner preferences
+- D-005 (2026-11-30): owner wants accounts and per-account usage to see who keeps using the
+  app. Plan the "how", do not relitigate the "whether".
 
 ## Decisions I was part of
 - 2026-11-30 M-010 (teen belly-fat question): weight question hidden for TEEN, stored weight
@@ -18,7 +20,32 @@ Keep under 200 lines; update or remove outdated lines. No personal data about ap
   videos promoting supplements, fat burners, detox, fasting, diet products, incl. sponsor
   segments/affiliate links; curator must check description/video for every TEEN-tagged item.
 
+- 2026-11-30 coordinator-01 (D-005 accounts + identified usage): OK WITH CONDITIONS.
+  Remove "stored only on this device" at go-live; privacy notice + terms + WA Consumer
+  Health Data Privacy Policy; separate unticked consent for account-linked tracking;
+  neutral age gate, under-13 blocked; teens: no ads/sale/social/marketing email, masked
+  email on owner dashboard; weight stays on device (server NOT approved); retention 13
+  months raw events, 24 months inactive -> delete, deletion within 30 days; DPAs, US
+  region, no third-party trackers. Tech-lead chose Supabase + Netlify Functions.
+  Follow-up legal-compliance-advisor-01 (tech-lead, product-manager).
+- 2026-11-30 business-strategist-01 (revenue models, post D-005): (a) contextual ads OK w/
+  cond (adult pages only), (b) behavioral ads NO, (c) freemium OK w/ cond (18+ paid),
+  (d) affiliate OK w/ cond, (e) B2B OK w/ cond (HIPAA flag if clinics track patients),
+  (f) grants aggregate only, min group 10, (g) aggregate analytics OK.
+
 ## Facts I verified (with source and date)
+- 2026-11-30 Amended COPPA Rule: effective 2025-06-23, compliance 2026-04-22; neutral age
+  collection required for mixed audience; FTC age-verification policy statement 2026-02-25
+  (Federal Register 2025-05904; Davis Polk; Toy Association).
+- 2026-11-30 CT SB 1295 amendments in force 2026-07-01: flat ban on targeted ads and sale of
+  data for 13-17 with actual knowledge/wilful disregard (Wiley, Foley). CO SB 24-041:
+  13-17 consent themselves for targeted ads (BCLP).
+- 2026-11-30 WA MHMDA: separate consents for collection and sharing; sale needs signed
+  authorization; collection without consent only if necessary for requested service
+  (Cooley, IAPP).
+- 2026-11-30 FTC HBNR amended 2024 (effective 2024-07-29): PHR = "technical capacity to draw
+  information from multiple sources"; fitness apps may be covered (FTC, Federal Register
+  2024-10855). App-specific analysis needed.
 - 2026-11-30 NY Gen Bus Law s391-oo: bans sale of OTC weight-loss / muscle-building
   supplements to under-18s, in force 2024 (Fortune, EBG law blog).
 - 2026-11-30 California AB 2030 reportedly signed Sept 2026 (similar ban); effective date not

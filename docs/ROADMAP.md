@@ -18,15 +18,22 @@ Prioritisation: MoSCoW inside each horizon. "Now" = needed for the MVP launch.
 ## Now (MVP)
 
 ### Must
-1. **Account sign-up and sign-in** (D-005): email + password or email magic link, email
-   verification, password reset, sign out. Sign-up asks only email, age group (as a
-   bracket, not birth date) and acceptance of terms and privacy notice.
-2. **Age gate**: under-13 cannot create an account (neutral age question, no hint about
-   the cut-off, no retry loop). Teen 13-17 account rules as set by legal-compliance-advisor.
-3. **New privacy notice and consent wording** replacing "stored only on this device";
-   signed off by legal-compliance-advisor before launch. Banner text updated.
-4. **Onboarding after sign-up**: age group, movement style, body focus (max 2, default No
-   preference), optional weight range (not shown to TEEN, D-004). Saved to the account.
+1. **Account sign-up and sign-in** (D-005, Supabase per tech-lead): email magic link or
+   email + password, email confirmation, password reset, sign out; owner account uses MFA.
+   Sign-up screen (one screen, 3 fields): email, birth month/year age gate, terms/notice
+   acceptance + separate unticked usage-tracking consent (legal, coordinator-01).
+2. **Age gate** (legal): neutral birth month/year, no default, no hint; under 13 = no
+   account, nothing stored. 13-17 = teen account with high-privacy defaults, no marketing
+   email, no social features. Age group is pre-filled from birth year.
+3. **New privacy notice, terms and Consumer Health Data Privacy Policy** replacing "stored
+   only on this device" on the day accounts go live; notice says plainly that the owner
+   sees per-account usage. Signed off by legal-compliance-advisor (+ attorney review).
+4. **Onboarding after sign-up**: movement style, body focus (max 2, default No
+   preference), optional weight range (not shown to TEEN, D-004). Style and focus are saved
+   to the account; **weight range stays on the device only** (legal: server storage not
+   approved at launch).
+4a. **Bring over on-device choices**: existing visitors are offered "Save my current
+   choices to my account" (opt-in, legal).
 5. **Ranked results** with safety exclusions first, then preference ranking; never zero
    results (relax focus, then duration, never safety). D-003 rule for S60 + COMFORT.
 6. **Video detail page** with safety notes, regression and progression, "stop and see a
@@ -35,16 +42,19 @@ Prioritisation: MoSCoW inside each horizon. "Now" = needed for the MVP launch.
    (coordinator-01): session_start, video_open (= workout started), workout_done (= workout
    completed, user taps "I did it"). Sign-up and onboarding completion are read from the
    account and profile created_at timestamps. No free text, no symptoms.
-8. **Delete my account and data** in settings (removes profile, weight, events).
+8. **Delete my account and data** in settings (removes auth user, profile, events, local
+   weight; done within 30 days incl. backups). Retention per legal: raw events 13 months
+   then aggregated; inactive accounts deleted after 24 months with a 30-day email warning.
 9. **Edit profile** (change age group, style, focus, weight; remove weight anytime).
 10. **Owner dashboard v1** (see below), read-only, owner sign-in only.
 
 ### Should
 - **Favorites** saved to the account.
 - **Workout history** ("You did 3 workouts this week") visible to the user.
-- Weekly email reminder, opt-in only, unsubscribe in one tap (off by default for teens
-  pending legal).
-- Download my data (export).
+- Weekly email reminder, adults only, separate unticked opt-in, one-tap unsubscribe
+  (legal: no marketing email to teens).
+- Download my data in the app (legal requires export on request at launch; a manual
+  owner process is acceptable until this ships).
 
 ### Could
 - Sign in with Google / Apple.
@@ -71,7 +81,13 @@ Prioritisation: MoSCoW inside each horizon. "Now" = needed for the MVP launch.
 
 ## How "people keep using the app" is measured
 All metrics are per account, computed daily. Primary activity = **workout started**
-(video_open); a session_start alone does not count as "active".
+(video_open); a session_start alone does not count as "active". Metrics cover only
+accounts that gave usage-tracking consent; the dashboard shows the consent rate so the
+owner knows how representative they are.
+
+**Open owner question**: legal requires usage tracking to be a separate, optional consent,
+while D-005 says usage is tied to every account. Proposed: the app works fully without
+that consent, and those accounts are not tracked. Owner to confirm (product-manager-04).
 
 | Metric | Definition | MVP target (to revisit after 4 weeks of data) |
 |---|---|---|
@@ -92,8 +108,9 @@ One page, owner-only, behind sign-in with an owner role.
 3. **Retention table**: one row per sign-up week, columns week 1-4 (% still active).
 4. **People list** (D-005): display name or email, sign-up date, age group, last active
    date, workouts in last 28 days, status (Active / Lapsed / New). Sortable, filterable by
-   status and age group. Never shows weight range or body focus; teen rows follow legal
-   rules (may be masked).
+   status and age group. Never shows weight range or body focus. Teen rows show a
+   pseudonymous id + activity only; unmasking is for support or deletion requests and is
+   logged (legal). Accounts that declined usage-tracking consent appear only as a count.
 5. **Top videos**: most started and most completed this week; catalogue gaps (D-003).
 
 ## Definition of done (every story)
