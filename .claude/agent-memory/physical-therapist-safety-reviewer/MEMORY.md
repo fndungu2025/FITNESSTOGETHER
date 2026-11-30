@@ -25,7 +25,12 @@ Keep under 200 lines; update or remove outdated lines. No personal data about ap
 - S60 avoid list: crunches, sit-ups, Russian twists, V-ups, loaded toe touches, double-leg
   lowers, bicycle crunches, Pilates roll-up/roll-over, weighted side bends, loaded
   woodchops/rotational throws, straight-leg raises, weighted floor-touch bending.
-- BLOCKED: none yet.
+- TEEN core set (M-008, 2026-11-30): APPROVED dead bug, bird dog, side plank. APPROVED WITH
+  CHANGES front plank (stop at form loss, progress by variation not time, 60 s cap), glute
+  bridge (no arching at top), Pallof press, suitcase carry (hinge pick-up), crunch/sit-up
+  (max 2x10-12, bodyweight, no anchored feet, LOADED_SPINAL_FLEXION tag), teen back-pain red flag
+  (widened: worse on arching, >1-2 wk, night pain, leg symptoms).
+- BLOCKED: high-rep / timed / streak crunch, sit-up or plank "challenges" for TEEN (M-008).
 
 ## Facts I verified (with source and date)
 - Too Fit to Fracture (Giangregorio et al., Osteoporos Int 2014; 2015): avoid loaded/
@@ -36,6 +41,11 @@ Keep under 200 lines; update or remove outdated lines. No personal data about ap
 - BHOF: ~1 in 2 women, up to 1 in 4 men over 50 break a bone from osteoporosis.
   (from knowledge; re-verify before quoting in public copy)
 
+- Micheli & Wood 1995 Arch Pediatr Adolesc Med: spondylolysis in 47% of adolescent athletes
+  with back pain vs 5% of adults. (from knowledge; re-verify before public copy)
+
 ## Open questions / follow-ups
+- M-008 left OPEN (core + PT parts both answered); coordinator to move to ANSWERED.
+  No "M-008b" existed on the board when asked.
 - M-001: review taxonomy v0.1 in my lane (safety_flags rules per profile) still to do.
 - Sync final disclaimer / red-flag copy with legal-compliance-advisor.
