@@ -10,7 +10,9 @@ Keep under 200 lines; update or remove outdated lines. No personal data about ap
 - 2026-11-30 M-004 (from PT): I SUPPORTED hiding floor CORE videos by default for S60 + COMFORT
   as a stage-1 hard filter with on-device unhide flag `floor_ok`; swap in `alternative_id`;
   visible "N hidden [Show]" line; other profiles: -0.15 penalty + "Includes floor work" badge.
-  product-manager answers scope separately. Not yet in decisions.md.
+  PM APPROVED (Must for MVP, CORE floor items only) and accepted my rule: no alternative ->
+  stays hidden + catalogue gap. PM set M-004 ANSWERED. Owner approval + decisions.md entry pending.
+  PM wants section 5 split: SAFETY EXCLUSIONS vs PREFERENCE DOWN-RANKING.
 
 ## My working spec (draft, proposed in M-001 reply, not yet adopted)
 - Stages: (a) safety gates, (b) weighted score, (c) diversity re-rank.

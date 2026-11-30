@@ -4,10 +4,35 @@ Private, durable memory for the content-curator agent. Only this agent edits it.
 Keep under 200 lines; update or remove outdated lines. No personal data about app users.
 
 ## Owner preferences
+- Privacy first, weight-neutral, no BMI, safety first (project-brief.md).
 
 ## Decisions I was part of
+- 2026-11-30 M-005 (ANSWERED, with exercise-physiologist): section 4 accepts position[] (list,
+  main first; BED only if shown on a bed), support_needed (most support the main version needs)
+  + support_optional, floor_work derived from position[], LOADED_SPINAL_FLEXION widened to cover
+  repeated bodyweight flexion (rename to SPINAL_FLEXION_REPEATED proposed; PT sets the cut-off),
+  BALANCE as secondary focus (EP rule: less base or hand support, or moving the centre of mass;
+  any primary; max 1 primary + 2 secondary). Not in taxonomy yet: needs a D-### entry, then v0.2.
+- 2026-11-30 M-011/M-012 (legal): TEEN must EXCLUDE (not down-rank) videos that promote
+  supplements, fat burners, detox, cleanses, fasting, keto or diet products, incl. sponsor
+  segments and affiliate links. Banned-phrase list (M-011 + M-012) is matched on title,
+  description and tags. I must watch every TEEN video in full and check its description and
+  links. I may override for debunking videos after human review. Fields: teen_screen,
+  teen_screen_by, teen_screen_date.
+
+## My proposals pending (M-001--reply-content-curator)
+- platform + platform_video_id instead of url; published/last_checked dates; available flag.
+- permission_basis / embed_allowed / permission_ref; never re-host.
+- suitability_by/date separate from safety_reviewed_by/date; status DRAFT>IN_REVIEW>PUBLISHED>RETIRED.
+- quality_score + 6 sub-scores; instructor_credential + verified; regression/progression_shown.
+- language, captions (NONE/AUTO/HUMAN), verbal_cueing; rpe_min/rpe_max.
 
 ## Facts I verified (with source and date)
+- None yet (no videos sourced yet).
 
 ## Open questions / follow-ups
-- 2026-11-30: Board item M-001 asks me to review taxonomy v0.1 in my lane.
+- content-curator-01 to legal: does the YouTube embed alone count as permission; TEEN
+  youtube-nocookie and "made for kids"; permission field values and when to re-check.
+- PT: cut-off for repeated spinal flexion; confirm BED position use.
+- To do: tagging guide, coverage matrix (first gaps: S60 x COMFORT and TEEN).
+- Next message id: content-curator-02.
