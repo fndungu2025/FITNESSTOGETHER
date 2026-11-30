@@ -20,6 +20,7 @@ AI agent in `.claude/agents/`.
 | `active-aging-specialist` | Senior fitness specialist | Ages 40–59 and 60+: balance, falls, bone health, chair options |
 | `low-impact-adaptive-specialist` | Inclusive fitness trainer | Comfort path, larger bodies, mobility, seated and adaptive workouts |
 | `physical-therapist-safety-reviewer` | Doctor of Physical Therapy | Safety sign-off (can veto), contraindications, disclaimers |
+| `registered-dietitian` | Registered dietitian (sports and healthy aging) | Nutrition, hydration, fueling around workouts, age-specific needs, honest belly-fat answers |
 
 ### Content
 | Agent | Real-world equivalent | What it covers |
@@ -70,6 +71,6 @@ Open Claude Code in this repo and ask in plain words, for example:
 3. Define the ranking formula and the "Why this?" labels.
 4. Move the live site's source code into this repo.
 
-## Not covered yet
-Nutrition is outside the team's lane; the agents refer it to a registered dietitian.
-Add a `registered-dietitian` agent if you want meal or nutrition content later.
+## Scope note
+Nutrition advice is general and weight-neutral. The dietitian does not write individual
+meal plans or advise on medical conditions; it refers those to the user's own clinician.

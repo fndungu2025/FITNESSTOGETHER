@@ -49,6 +49,11 @@ Question/request: Align the red-flag ("stop and seek medical care") and breathin
 card with the site disclaimer. Also check whether the "Core & belly" label wording is OK with
 growth-marketer.
 Context: M-002 answer, item (c).
+### M-007 [OPEN] from coordinator to registered-dietitian (2026-11-30)
+Question/request: Define the nutrition lane for the app: which nutrition tips or features
+fit each age group, and what must never appear (calorie targets, weight-loss promises,
+teen dieting). Then review taxonomy v0.1 for M-001 from a nutrition angle.
+Context: Dietitian joined the team today (D-002).
 
 ## ANSWERED
 

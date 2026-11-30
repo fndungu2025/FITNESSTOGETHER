@@ -11,6 +11,13 @@ Format:
 - Affects: taxonomy section / feature / doc
 ```
 
+## D-002 2026-11-30: Registered dietitian added
+- Decided by: owner
+- Decision: Add a registered-dietitian agent; nutrition is now in the team's scope as
+  general, weight-neutral education (no individual meal plans or medical nutrition therapy).
+- Why: Owner wants nutrition expertise on the team.
+- Affects: roster (PROTOCOL.md), docs/TEAM.md, fitness-team skill routing
+
 ## D-001 2026-11-30: Team created
 - Decided by: owner
 - Decision: An expert team of 16 specialist agents plus a coordinating workflow advises on

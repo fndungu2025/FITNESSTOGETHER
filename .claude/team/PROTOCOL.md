@@ -71,3 +71,4 @@ personal data about users of the app.
 | ux-accessibility-designer | UX flows, accessibility, senior-friendly design |
 | ranking-data-scientist | Ranking and recommendation logic, metrics |
 | tech-lead | Architecture, code, Netlify, data model, QA |
+| registered-dietitian | Nutrition, hydration, fueling, age-specific needs, nutrition copy |

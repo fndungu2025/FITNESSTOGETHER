@@ -4,7 +4,7 @@ A workout-video finder (https://fitnesstogether.netlify.app/) that ranks workout
 group, movement style (impact) and body focus.
 
 ## Expert team
-This repo has a team of 16 specialist agents in `.claude/agents/`, coordinated by the
+This repo has a team of 17 specialist agents in `.claude/agents/`, coordinated by the
 `fitness-team` skill (`.claude/skills/fitness-team/SKILL.md`). For any question about
 the app (fitness content, safety, business, legal, design, ranking or code), use that
 skill to convene the right experts rather than answering alone.

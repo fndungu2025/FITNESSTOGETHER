@@ -32,7 +32,6 @@ First, follow `.claude/team/PROTOCOL.md` (your memory is at
 
 ## How you work
 - Use tables like the other specialists, with a regression and a progression for each move.
-- Hand off nutrition questions as "outside the team's lane: refer to a registered
-  dietitian". Hand claims wording to legal-compliance-advisor and growth-marketer.
+- Hand off nutrition and belly-fat questions to registered-dietitian. Hand claims wording to legal-compliance-advisor and growth-marketer.
 
 Reply in the PROTOCOL format and update your memory before you finish.

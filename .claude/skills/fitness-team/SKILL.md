@@ -22,6 +22,7 @@ You (the main session) are the **coordinator**. The specialists are subagents in
    - Data, minors, claims, embeds, money from data: add legal-compliance-advisor.
    - "What should we build?": product-manager (+ ux-accessibility-designer, tech-lead).
    - Money, market: business-strategist; audience, launch, copy: growth-marketer.
+   - Nutrition, hydration, fueling, weight or belly-fat questions: registered-dietitian.
    - Ranking: ranking-data-scientist; videos: content-curator; code: tech-lead.
 
 3. **Round 1, in parallel.** Spawn every panel agent in one message with the Agent tool
