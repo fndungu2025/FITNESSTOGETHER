@@ -1,0 +1,41 @@
+# Memory: physical-therapist-safety-reviewer
+
+Private, durable memory for the physical-therapist-safety-reviewer agent. Only this agent edits it.
+Keep under 200 lines; update or remove outdated lines. No personal data about app users.
+
+## Owner preferences
+- Privacy first: app collects no diagnoses; safety rules must work without health data.
+
+## Decisions I was part of
+- 2026-11-30 M-002 (S60 + COMFORT core catalogue, from core-specialist): APPROVED WITH CHANGES.
+  - LOADED_SPINAL_FLEXION / LOADED_TWIST -> NOT_RECOMMENDED for all S60 (not only known
+    osteoporosis); A40 OK_WITH_MODS with osteoporosis/low-bone-density skip copy.
+  - LOADED_SPINAL_FLEXION includes repeated bodyweight flexion (crunch, sit-up).
+  - Breathing cue standard for all profiles + red-flag line on every core card.
+  - S60+COMFORT: floor core hidden by default, on-device opt-in; other ages down-rank only.
+    Pending product-manager / ranking-data-scientist sign-off. Suggested position BED.
+  - Accepted active-aging-specialist's M-003 balance grading.
+
+## Approved / blocked items (running list)
+- APPROVED: seated breath-and-brace, seated march.
+- APPROVED WITH CHANGES: wall plank (10–20 s, counter plank progression), Pallof press
+  (light band, seated default), suitcase hold/carry (no floor pick-up), counter bird dog,
+  seated opposite reach -> "seated diagonal reach, tall spine" (no reach to floor/twist),
+  supported glute bridge (bed default, small range).
+- S60 avoid list: crunches, sit-ups, Russian twists, V-ups, loaded toe touches, double-leg
+  lowers, bicycle crunches, Pilates roll-up/roll-over, weighted side bends, loaded
+  woodchops/rotational throws, straight-leg raises, weighted floor-touch bending.
+- BLOCKED: none yet.
+
+## Facts I verified (with source and date)
+- Too Fit to Fracture (Giangregorio et al., Osteoporos Int 2014; 2015): avoid loaded/
+  repeated flexion and twisting with osteoporosis. (cited 2026-11-30, from knowledge)
+- Sinaki & Mikkelsen 1984 Arch Phys Med Rehabil: flexion exercises linked to more vertebral
+  fractures than extension. (from knowledge)
+- MacDougall et al. 1985 J Appl Physiol: Valsalva in heavy lifting -> extreme BP spikes.
+- BHOF: ~1 in 2 women, up to 1 in 4 men over 50 break a bone from osteoporosis.
+  (from knowledge; re-verify before quoting in public copy)
+
+## Open questions / follow-ups
+- M-001: review taxonomy v0.1 in my lane (safety_flags rules per profile) still to do.
+- Sync final disclaimer / red-flag copy with legal-compliance-advisor.
