@@ -49,7 +49,8 @@ You (the main session) are the **coordinator**. The specialists are subagents in
 
 7. **Record.** Append decisions the owner approves to `decisions.md`, update `taxonomy.md`
    (bump the version) when the section owner changed it, mark fully answered messages
-   `status: ANSWERED`, and update the index table in `.claude/team/board.md`. The agents
+   `status: ANSWERED`, and rebuild the index in `.claude/team/board.md` by running
+   `python3 .claude/team/tools/build_index.py`. The agents
    update their own memory.
 
 ## Talking to one expert
