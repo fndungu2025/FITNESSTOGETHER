@@ -22,5 +22,6 @@ The human team overview is in `docs/TEAM.md`.
 
 ## Non-negotiables
 - General fitness information, not medical advice; safety review before content ships.
-- User choices stay on the device; weight is optional, never shared, no BMI.
+- Accounts and per-account usage tracking are planned (D-005); collect only what is needed,
+  with clear consent. Weight is optional, never asked of teens (D-004), never shared, no BMI.
 - Weight-neutral, inclusive language; no spot-reduction ("burn belly fat") claims.

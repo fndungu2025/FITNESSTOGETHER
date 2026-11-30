@@ -26,7 +26,14 @@ A workout-video finder that classifies and ranks workouts by **who you are** and
   (which workouts exist, which suit which age group, how to classify them safely).
 - Grow it into a complete product (content, ranking logic, business model, launch).
 
+## Owner decisions that change the live site (2026-11-30)
+- D-005: the app will have sign-in, registration and accounts, with usage tracked per
+  account. The live site's "stored only on this device" promise will be replaced.
+- D-003: floor core moves hidden by default for Senior 60+ on Comfort (with a setting to show them).
+- D-004: teens are never asked their weight.
+
 ## Known constraints and values (from the live site)
+(The privacy point below describes the current live site; D-005 changes it.)
 - Privacy first: choices stay on the device; no BMI; weight is optional and never shared.
 - Safety first: not medical advice; the site explicitly names injury, health conditions,
   pregnancy and older age.

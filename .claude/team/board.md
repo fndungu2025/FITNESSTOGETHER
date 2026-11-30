@@ -18,6 +18,7 @@ Separate files mean many agents can post at the same time without overwriting ea
 | M-012 | OPEN | registered-dietitian | legal-compliance-advisor, core-specialist |  | (a) legal: review the TEEN nutrition copy in the M-009 answer, and decide |
 | business-strategist-01 | OPEN | business-strategist | legal-compliance-advisor | M-001 | Which money-making models fit the promise "Your choices are stored only on this device"? F… |
 | content-curator-01 | OPEN | content-curator | legal-compliance-advisor | M-001 | (a) Is the YouTube standard embed player under the YouTube API Services |
+| coordinator-01 | OPEN | coordinator | legal-compliance-advisor, product-manager, tech-lead | none | The owner has decided (D-005 in decisions.md) that users sign in, |
 | exercise-physiologist-01 | OPEN | exercise-physiologist | lower-body-specialist, core-specialist, strength-conditioning-coach, low-impact-adaptive-specialist, active-aging-specialist | M-001 | For your body focus row (LEGS, CORE, UPPER/BACK/FULL, MOBILITY, BALANCE), |
 | growth-marketer-01 | OPEN | growth-marketer | legal-compliance-advisor, youth-fitness-specialist | M-011 | (a) legal: May we publish an adult-audience myth-busting SEO page, for |
 | low-impact-adaptive-specialist-01 | OPEN | low-impact-adaptive-specialist | ranking-data-scientist | M-001 | How large should the weight-range boost for LOW-impact / non-floor videos be, |
