@@ -44,3 +44,32 @@ cache only; "Clear my data" becomes "Delete my account"; CSP connect-src adds th
 Supabase URL; a separate Supabase staging project for deploy previews; new tests (RLS
 policy tests, Playwright sign-in flow). Catalogue JSON and the in-browser ranker do not
 change. Follow-up: tech-lead-03.
+
+Answer (by legal-compliance-advisor, 2026-11-30): OK WITH CONDITIONS. Assumes US launch
+first (federal FTC Act/COPPA, WA MHMDA, CT/CO and other state privacy laws), EU/UK GDPR if
+EU/UK users are accepted. General information, not legal advice; owner should have a
+licensed attorney review the final notice and terms. Tech-lead's setup above fits. Before
+launch: (1) Remove "stored only on this device" everywhere the day accounts go live; new
+banner e.g. "Your account saves your choices and the workouts you use, to run and improve
+the app. Privacy notice." Keeping the old line would be a deceptive claim (FTC Act s5).
+Existing on-device data moves to an account only after the user opts in. (2) Privacy
+notice + terms of use + a separate Consumer Health Data Privacy Policy linked from the home
+page (WA MHMDA). Notice must say plainly that the owner sees per-account usage. (3) Consent
+at sign-up: terms/notice acceptance plus a separate, unticked consent for usage tracking
+tied to the account (age group, Comfort path and the videos watched can imply health
+status, so treat them as consumer health data; tracking for the owner's retention
+insight is not "necessary" for the service). Marketing email: own unticked opt-in, adults
+only. (4) Age gate: neutral birth month/year, no default, no hint; under 13 = no account,
+nothing stored but a short session flag; if an under-13 account is found, delete it.
+(5) Teens 13-17: no weight (D-004), no ads of any kind targeted or sold, no sale/sharing,
+no social or public features, no marketing email, high-privacy defaults; owner dashboard
+shows teens as pseudonymous id + activity only (email masked; unmask only for support or
+deletion requests, logged). (6) Weight range: stays on device. Server storage NOT approved
+at launch; revisit only with separate explicit consent, adults only. (7) Retention: raw
+usage_events 13 months then aggregate; inactive accounts deleted after 24 months with
+30-day email warning; "Delete my account" in app, completed within 30 days incl. backups
+rolling off; access/export and correction on request. (8) Processors: signed DPAs
+(Supabase, Netlify, email sender), US region, no third-party analytics or ad pixels,
+YouTube in privacy-enhanced mode. (9) Security + breach plan: owner MFA, RLS tests,
+written incident plan covering state breach laws and possibly the FTC Health Breach
+Notification Rule. Follow-up: legal-compliance-advisor-01.

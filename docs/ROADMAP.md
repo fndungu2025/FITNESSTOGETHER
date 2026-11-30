@@ -31,8 +31,10 @@ Prioritisation: MoSCoW inside each horizon. "Now" = needed for the MVP launch.
    results (relax focus, then duration, never safety). D-003 rule for S60 + COMFORT.
 6. **Video detail page** with safety notes, regression and progression, "stop and see a
    doctor" red flags.
-7. **Usage events tied to the account**: signed_up, onboarding_completed, workout_started,
-   workout_completed (user taps "I did it" or video reaches 80%), session_opened.
+7. **Usage events tied to the account**, using tech-lead's fixed event list
+   (coordinator-01): session_start, video_open (= workout started), workout_done (= workout
+   completed, user taps "I did it"). Sign-up and onboarding completion are read from the
+   account and profile created_at timestamps. No free text, no symptoms.
 8. **Delete my account and data** in settings (removes profile, weight, events).
 9. **Edit profile** (change age group, style, focus, weight; remove weight anytime).
 10. **Owner dashboard v1** (see below), read-only, owner sign-in only.
@@ -69,7 +71,7 @@ Prioritisation: MoSCoW inside each horizon. "Now" = needed for the MVP launch.
 
 ## How "people keep using the app" is measured
 All metrics are per account, computed daily. Primary activity = **workout started**
-(a session_opened alone does not count).
+(video_open); a session_start alone does not count as "active".
 
 | Metric | Definition | MVP target (to revisit after 4 weeks of data) |
 |---|---|---|
