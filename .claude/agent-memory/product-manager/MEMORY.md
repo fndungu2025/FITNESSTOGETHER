@@ -5,24 +5,34 @@ Keep under 200 lines; update or remove outdated lines. No personal data about ap
 
 ## Owner preferences
 - Owner is not a fitness pro; wants experts to decide domain, owner decides final calls.
+- Owner wants to see WHO keeps using the app (D-005), not just anonymous totals.
+
+## Owner decisions (approved)
+- D-003: S60+COMFORT floor core hidden by default, setting to show, gap logging.
+- D-004: TEEN never asked weight; switching to TEEN deletes weight.
+- D-005: accounts required; usage tied to account; "on this device" promise replaced.
 
 ## Decisions I was part of (pending owner approval unless noted)
-- 2026-11-30 M-004: APPROVED (Must) S60+COMFORT hide floor CORE items by default, on-device
-  opt-in to unhide, visible "hidden" line, undo in settings. No alternative -> stays hidden,
-  logged as catalogue gap (accepted ranking-data-scientist's rule). Widen to all floor = Next.
-- 2026-11-30 M-010: TEEN never sees weight step (Must); switching to TEEN deletes weight.
-  MVP = choice-only, no free-text search; footer "Need support?" link for all (Now).
-  Free-text search (Next) is blocked until on-device supportive message is signed off.
-- 2026-11-30 M-001 reply: body focus = onboarding step 3 (max 2, default No preference);
-  MVP focuses LEGS, CORE, FULL, BALANCE, MOBILITY, CARDIO (UPPER/BACK Next); >=3 reviewed
-  videos per age x style; never zero results (relax focus, then duration, never safety);
-  split ranking into SAFETY EXCLUSIONS vs PREFERENCE DOWN-RANKING; duration chips Now.
+- 2026-11-30 coordinator-01 (my answer): MVP account/retention plan in docs/ROADMAP.md.
+  North star = 4-week cohort retention (>=1 video_open in days 22-28). Events follow
+  tech-lead list: session_start, video_open, workout_done. Dashboard v1: tiles, funnel,
+  cohort table, people list (teens pseudonymous, no weight/focus), top videos, gaps.
+- Legal conditions adopted: birth month/year age gate, weight on device only, separate
+  unticked tracking consent, no marketing email to teens, retention 13 mo events / 24 mo
+  inactive accounts, delete within 30 days.
+- M-010: MVP choice-only, no free-text search; "Need support?" footer link (Now).
+- M-001 reply: body focus = onboarding step (max 2); MVP focuses LEGS, CORE, FULL,
+  BALANCE, MOBILITY, CARDIO (UPPER/BACK Next); never zero results; duration chips Now.
 
 ## Facts I verified (with source and date)
-- 2026-11-30: no docs/ROADMAP.md exists yet (only docs/TEAM.md). Create it on next task.
+- 2026-11-30: created docs/ROADMAP.md (Now/Next/Later, metrics, dashboard, DoD).
+- 2026-11-30: tech-lead recommends Supabase Auth + Postgres + RLS, Netlify static site.
 
 ## Open questions / follow-ups
-- Owner decisions needed: never-hide exception (M-004); teen weight hide, defer free-text
-  search, footer support link (M-010); anonymous aggregate analytics for retention (M-001 #7).
-- product-manager-01 to ux-accessibility-designer: MVP flow + a11y acceptance criteria. OPEN.
-- Next message number: product-manager-02.
+- product-manager-04 (ALL/owner): tracking consent optional (legal) vs D-005 "every
+  account". Proposal: app works without consent; non-consenting = count only. OPEN.
+- product-manager-02 (legal): is reminder email marketing; manual data export OK at launch.
+- product-manager-03 (tech-lead, ranking-data-scientist): add body_focus and
+  onboarding_completed_at to profiles; dashboard as SQL views; metric definitions OK?
+- product-manager-01 to ux-accessibility-designer: MVP flow + a11y criteria. OPEN.
+- Next message number: product-manager-05.

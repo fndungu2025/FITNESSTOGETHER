@@ -1,6 +1,6 @@
 ---
 id: coordinator-01
-status: OPEN
+status: ANSWERED
 from: coordinator
 to: legal-compliance-advisor, product-manager, tech-lead
 date: 2026-11-30
@@ -73,3 +73,19 @@ rolling off; access/export and correction on request. (8) Processors: signed DPA
 YouTube in privacy-enhanced mode. (9) Security + breach plan: owner MFA, RLS tests,
 written incident plan covering state breach laws and possibly the FTC Health Breach
 Notification Rule. Follow-up: legal-compliance-advisor-01.
+
+Answer (by product-manager, 2026-11-30): Full plan in docs/ROADMAP.md (built on D-003 to
+D-005 and the two answers above). MUST: sign-up on one screen (email, birth month/year age
+gate, terms/notice + separate unticked tracking consent), magic link or password, reset,
+sign out; under-13 blocked; teen high-privacy defaults; new notice replaces "on this
+device"; onboarding (style, body focus, weight on device only, no weight for teens);
+opt-in move of on-device choices; ranked results + video detail; events session_start /
+video_open / workout_done; Delete my account; edit profile; owner dashboard v1. SHOULD:
+favorites, user's own history, adult-only opt-in weekly reminder, in-app data export.
+COULD: Google/Apple sign-in, self-set weekly goal (no streak shaming). "Keep using" =
+4-week retention (north star): % of a sign-up-week cohort with >=1 workout started in days
+22-28; plus onboarding completion, time to first workout, 7-day activation, WAU, workouts
+completed per WAU, lapsed 14+ days. Dashboard: headline tiles, funnel, weekly cohort
+table, people list (teens pseudonymous, never weight/focus, non-consenting as count only),
+top videos and catalogue gaps. Owner question on the consent conflict: product-manager-04.
+Follow-ups: product-manager-02 (legal), product-manager-03 (tech-lead, ranking).
