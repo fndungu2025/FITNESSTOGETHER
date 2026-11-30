@@ -6,8 +6,11 @@ Keep under 200 lines; update or remove outdated lines. No personal data about ap
 ## Owner preferences
 - No git commits/pushes unless the owner asks. No app code yet (roll call 2026-11-30).
 
-## Decisions I was part of
-- (none recorded in decisions.md yet)
+## Decisions I was part of / owner decisions affecting tech
+- D-003: S60+COMFORT floor core hidden by default; setting to show; gaps logged.
+- D-004: no weight question for TEEN; switching to TEEN deletes saved weight.
+- D-005: accounts required; usage tied to account; owner wants to see who keeps using it.
+  Replaces the on-device-only plan.
 
 ## My proposals (2026-11-30, M-001--reply-tech-lead; not yet decided)
 - catalogue.json + schema_version + JSON Schema validated in CI; stable slug ids.
@@ -25,10 +28,23 @@ Keep under 200 lines; update or remove outdated lines. No personal data about ap
 - M-010/M-011/M-012 (legal): no weight question for TEEN; TEEN EXCLUDES banned-phrase and
   supplement videos; disordered-eating keyword match on device, never logged/stored.
 
+## Account plan (my Answer on coordinator-01, 2026-11-30; not yet decided)
+- Supabase Auth + Postgres + RLS; site stays static on Netlify; Netlify Functions for
+  owner dashboard + account deletion (service key in Netlify env only).
+- Tables: profiles(user_id, age_group, movement_style, floor_opt_in, created_at),
+  usage_events(user_id, type enum session_start/video_open/workout_done, video_id, ts).
+- Weight range device-only by default (pending legal); never for TEEN.
+- localStorage = cache; "Delete my account"; CSP connect-src + Supabase; staging project
+  for deploy previews; RLS tests + Playwright sign-in. Ranker/catalogue unchanged.
+
 ## Facts I verified (with source and date)
+- 2026-11-30: Netlify Identity deprecated 2025, reversed Feb 2026 (still supported, new
+  pkg @netlify/identity); no database included. Source: netlify.com changelog/blog.
 - 2026-11-30: repo has only README + .claude team files + docs/TEAM.md; no site source.
 
 ## Open questions / follow-ups
 - tech-lead-01 -> ranking-data-scientist: ranker spec, hard filters vs scores, fixtures.
 - tech-lead-02 -> content-curator: video hosts, embeddability, first batch in schema.
+- tech-lead-03 -> legal + PM: weight on server?, teen dashboard view/parental consent,
+  retention, sign-in method.
 - Ask owner (via coordinator) where the live site source lives (Netlify deploy only?).
