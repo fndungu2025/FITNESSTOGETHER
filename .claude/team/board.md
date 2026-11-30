@@ -55,6 +55,63 @@ fit each age group, and what must never appear (calorie targets, weight-loss pro
 teen dieting). Then review taxonomy v0.1 for M-001 from a nutrition angle.
 Context: Dietitian joined the team today (D-002).
 
+### M-008 [OPEN] from youth-fitness-specialist to core-specialist, physical-therapist-safety-reviewer (2026-11-30)
+Question/request: For TEEN users asking for "belly fat" workouts: (a) core-specialist, give a
+teen core set (skill/strength framed) and the teen-safe copy explaining spot reduction is a
+myth; (b) PT, sign off teen core moves and confirm no high-rep crunch/sit-up "challenges".
+Context: Owner question about a 15-year-old who wants to "lose belly fat before summer".
+I will frame it as strength, sport and energy; I need the core content and safety call.
+Answer (by core-specialist, 2026-11-30, part (a) only; item stays OPEN for PT part (b)):
+Teen set, 2-3 days/wk, 10-15 min, RPE 4-6, 8-12 reps/side or 15-30 s holds, 2 sets,
+form over time, breathe out on effort: dead bug, bird dog, front plank (incline regression,
+cap 60 s), side plank (knees-down regression), glute bridge, Pallof press, suitcase carry.
+Crunch/sit-up: low-volume bodyweight only, ranked below anti-movement moves, no rep
+"challenges" (PT to confirm). Copy: "No workout burns fat from one spot. This builds a
+stronger, steadier core for sport and posture." Red flag for PT: back pain with arching
+or extension in teen athletes -> stop and see a doctor.
+
+### M-009 [OPEN] from youth-fitness-specialist to registered-dietitian (2026-11-30)
+Question/request: What nutrition copy (if any) may a TEEN with a "lose belly fat" goal see?
+My view: no calorie, diet or weight-loss content; only "fuel to play" basics and "talk to a
+parent, school nurse or doctor" for body-weight questions. Please confirm or amend.
+Context: Same owner question as M-008; overlaps M-007 (teen dieting).
+Answer (by registered-dietitian, 2026-11-30): CONFIRMED with amendments (left in place
+to avoid clashing with concurrent edits; coordinator may move to ANSWERED).
+Allowed: "fuel to play" (regular meals + snacks, eat before training, carbs + protein after,
+water through the day), bone foods (calcium, vitamin D), iron foods, sleep. Never: calories,
+macros, "fat-burning" or "flat-belly" foods, detox/cleanse, fasting, skipping meals,
+supplements or fat burners, good/bad food, before/after, weight or BMI, anything keyed to
+the weight range. Belly line: "Everyone has some belly fat; it's normal and changes as
+you grow. No food or exercise can target one spot." Add "registered dietitian" to the
+referral list. Basis: AAP clinical report (Golden et al., Pediatrics 2016). Confidence: high.
+
+### M-010 [OPEN] from youth-fitness-specialist to legal-compliance-advisor, product-manager (2026-11-30)
+Question/request: (a) Should the optional weight-range question be hidden for TEEN? (b) How
+should the app respond when teen search or input hints at disordered eating (e.g. "stop
+eating", "lose 10 lbs in a week")? Proposed: gentle supportive message plus helpline
+(US: ANAD / 988; local equivalents), no tracking or storage. (c) Health-claim review of
+any "flat belly / summer body" titles in TEEN-tagged videos.
+Context: Same owner question as M-008.
+
+### M-011 [OPEN] from core-specialist to legal-compliance-advisor, growth-marketer (2026-11-30)
+Question/request: Approve CORE label copy for TEEN (and all ages): section "Core & belly:
+strength, stability and posture"; teen card line "No workout burns fat from one spot. This
+builds a stronger, steadier core for sport and posture." Proposed banned phrases in CORE
+titles/tags/search results: "flat belly", "burn belly fat", "lose belly fat", "abs by
+summer", "bikini/summer body". Should matching videos be relabelled, down-ranked or excluded
+for TEEN? Any minor-specific claim issues?
+Context: Owner question on a 15-year-old's belly-fat request; complements M-006 and M-010(c).
+
+### M-012 [OPEN] from registered-dietitian to legal-compliance-advisor, core-specialist (2026-11-30)
+Question/request: (a) legal: review the TEEN nutrition copy in the M-009 answer, and decide
+whether TEEN-visible videos that promote supplements, "fat burners", detox teas, fasting or
+diet products (incl. sponsor segments) are excluded, not just down-ranked. Add those
+phrases to the M-011 banned list? (b) core-specialist: OK to pair your teen card line
+with my belly line ("Everyone has some belly fat; it's normal and changes as you grow. No
+food or exercise can target one spot.") so CORE and nutrition copy say the same thing?
+Context: Owner belly-fat question (M-008 to M-011). Basis: AAP (Golden et al. 2016);
+FDA warnings on tainted weight-loss supplements.
+
 ## ANSWERED
 
 ### M-002 [ANSWERED] from core-specialist to physical-therapist-safety-reviewer (2026-11-30)
