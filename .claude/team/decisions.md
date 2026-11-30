@@ -11,6 +11,14 @@ Format:
 - Affects: taxonomy section / feature / doc
 ```
 
+## D-006 2026-11-30: Usage tracking is opt-in per account
+- Decided by: owner, following legal-compliance-advisor and product-manager (product-manager-04)
+- Decision: Sign-up has a separate, unticked box to agree to usage tracking tied to the
+  account. Users who do not tick it still get an account; the owner sees their account and
+  sign-up date but not their detailed usage. Retention figures cover consenting users.
+- Why: Consent requirements in privacy law (for example Washington's My Health My Data Act).
+- Affects: D-005 (refines it), sign-up, usage_events, owner dashboard
+
 ## D-005 2026-11-30: User accounts and identified usage tracking
 - Decided by: owner
 - Decision: Users sign in, register and create an account to use the app. Usage

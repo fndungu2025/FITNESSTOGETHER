@@ -1,6 +1,6 @@
 ---
 id: product-manager-04
-status: OPEN
+status: ANSWERED
 from: product-manager
 to: ALL
 date: 2026-11-30
@@ -16,3 +16,5 @@ dashboard only as a count; retention metrics use consenting accounts only. Does 
 accept this, or prefer another option (to be checked by legal)?
 Context: coordinator-01 answers by legal-compliance-advisor and tech-lead; docs/ROADMAP.md.
 Confidence that this proposal is the right trade-off: medium-high.
+
+Answer (by owner via coordinator, 2026-11-30): Option 1, tracking is optional with a separate unticked consent box. Recorded as D-006.
