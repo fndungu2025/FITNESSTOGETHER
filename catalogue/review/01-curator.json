@@ -1,0 +1,798 @@
+{
+  "meta": {
+    "step": "Pipeline step 1 (intake and tagging), docs/catalogue/sourcing-plan.md section 4",
+    "by": "content-curator",
+    "date": "2026-12-15",
+    "status": "DRAFT",
+    "source": "catalogue/review/candidates.json (A1-A9 passed per coordinator). Ids and titles copied as served; none invented or changed.",
+    "basis_limit": "Scored from title, channel and description excerpt only. No video was watched. Every check that needs viewing is listed in pending_view. Nothing here is publishable until steps 2-5 are done and the pending_view items are cleared.",
+    "quality_score_method": "Provisional. mean((sub-1)/4) over the sub-scores that could be judged from text (usually credentials, inclusivity, claims; modifications only when the title or description states them). technique and production are always pending_view. Final score is recomputed over all six after viewing. Proposed minimum: all subs >= 2 and quality_score >= 0.50.",
+    "credentials_note": "Credentials are scored only on what the description or channel name states. Stated in text: Will Harlow (physio, channel name), Margaret Martin (PT), Jessica Valant (PT), Coach O (CPT), Jon White (physiotherapy), Charlie Follows (500h yoga teacher), NCHPAD (exercise physiologist), Sherry Zak Morris (C-IAYT), SilverSneakers (Master Trainer), Dr. Aaron Horschig (Dr.). Everything else is unverified.",
+    "common_pending_view": {
+      "technique": "technique and cueing sub-score",
+      "production": "production sub-score incl. captions (NONE/AUTO/HUMAN) and audio",
+      "M1_mods": "regression_shown and progression_shown; low-impact swap if jumps",
+      "M3": "no spoken body-shaming, weight or spot-reduction talk, no before/after",
+      "M4": "exclusion-list moves (S60 avoid list, ballistic stretching, extreme flexibility, breath-hold)",
+      "M5": "sponsor segment or product pitch inside the video",
+      "M6": "breathing cue, stop-if cue, support within reach for balance work",
+      "position": "confirm position[] and floor_work",
+      "has_jumps": "confirm jumps",
+      "teen_screen": "full watch + every description link (sourcing-plan 2.3)"
+    },
+    "channel_counts_primary": {
+      "Yes2Next": 4,
+      "Juice & Toya": 3,
+      "MadFit": 3,
+      "Caroline Girvan": 3,
+      "SeniorShape Fitness": 2,
+      "E3 Rehab": 2,
+      "all other channels": "1 each (31 channels)"
+    },
+    "filled": 48,
+    "empty": ["S60-05", "BK-03"],
+    "rejected_candidates": [
+      {"id": "rv-vv0t_U-0", "slot": "S60-09", "reason": "Clickbait 'Doctor Explains' / 'what most doctors won't tell you', unsourced statistics in description; claims sub-score 1 (gate)."},
+      {"id": "ka4tN6RJvgQ", "slot": "A40-10", "reason": "Title 'Walk Off Belly Fat' is a spot-reduction promise (CLAUDE.md non-negotiable). Passed A9 only because the list has 'burn/lose belly fat', not 'belly fat'. Lint gap."},
+      {"id": "1IJorUVTwWw", "slot": "TEEN-03", "reason": "Description: 'burn fat'; 'do your absolute best to keep up'. Fat-loss framing = TEEN EXCLUDE. Lint gap ('burn fat' not matched by 'fat burn')."},
+      {"id": "NkP6mMW8J4c", "slot": "BK-03", "reason": "Title 'GET A V SHAPE BACK' (appearance framing); description 'Lose fat'. TEEN EXCLUDE. Lint gap ('lose fat')."},
+      {"id": "x_WJ5cotyfE", "slot": "BK-01", "reason": "BRIGHT SIDE: general entertainment channel, no instructor credentials, 'work wonders' claim."},
+      {"id": "0yYiErHenzs", "slot": "A40-08", "reason": "Not chosen: 'see amazing changes in your physique' (appearance framing)."},
+      {"id": "GViX8riaHX4", "slot": "A40-08", "reason": "Not chosen: 'burn energy for hours after completing' (afterburn claim)."},
+      {"id": "Qwy_YdZNAM4", "slot": "A18-07", "reason": "Not chosen: same 'burn energy for hours after the workout ends' claim."},
+      {"id": "-_1Sy1S2y2A", "slot": "S60-01", "reason": "Not chosen: title 'Decrease Back Pain!' is a health claim."},
+      {"id": "sl1Q0elcJP0", "slot": "S60-12", "reason": "Not chosen: 'THE BEST ... For Arthritis Or Inflammation' is condition-targeted (not general fitness)."},
+      {"id": "mr0YhNAc4a8", "slot": "TEEN-06", "reason": "Not chosen: rehab for chronic ankle instability (condition-targeted)."},
+      {"id": "Cq8xjqDLPKg", "slot": "A40-01", "reason": "Not used as backup: 'LEG/BOOTY/THIGH ... Killer Legs', appearance framing, no low-impact signal."},
+      {"id": "dcKwz_C8pkg", "slot": "BK-02", "reason": "Not used as backup: bodyweight full-body, not band rows (type mismatch)."},
+      {"id": "sPA3OVv50EE", "slot": "A18-06", "reason": "Not used as backup: low-impact, no squats or lunges; does not meet the plyometric slot type."}
+    ],
+    "lint_gaps_found": [
+      "'belly fat' on its own (ka4tN6RJvgQ)",
+      "'burn fat' (word order; list has 'fat burn')",
+      "'lose fat' (list has 'lose N lbs/kg' only)",
+      "Consider: 'v shape', 'physique', 'burn energy for hours' / afterburn claims -> human review rather than auto-reject"
+    ]
+  },
+  "slots": {
+    "S60-01": {
+      "primary": {
+        "id": "pwwISeTzCc4",
+        "title": "Seated Core Workout for Seniors, Beginners",
+        "channel": "Yes2Next",
+        "min": 9.5,
+        "quality_score": 0.67,
+        "quality_subscores": {"credentials": 3, "technique": "pending_view", "modifications": "pending_view", "inclusivity": 4, "production": "pending_view", "claims": 4},
+        "quality_notes": "Senior-specialist channel; instructor credentials not stated in excerpt. Functional framing ('daily activity with strength and ease'). 5 chair exercises incl. obliques: check for twists.",
+        "tags": {"age_groups_proposed": ["S60", "A40"], "movement_style": "COMFORT", "impact_level": "LOW", "has_jumps": false, "body_focus": ["CORE"], "position": ["SEATED"], "support_needed": "CHAIR", "equipment": ["chair"], "floor_work": "no", "chair_option": "yes", "safety_flags_inferred": ["CHECK_LOADED_TWIST (oblique work)"]},
+        "pending_view": ["technique", "production", "M1_mods", "M3", "M4", "M5", "M6", "position"]
+      },
+      "alternate": {"id": "6Ts-deSDnRM", "title": "Simple Seated Core Strengthening Workout For Seniors | More Life Health", "channel": "More Life Health Seniors", "min": 10.6},
+      "empty_reason": null
+    },
+    "S60-02": {
+      "primary": {
+        "id": "cqvG7Tm9yok",
+        "title": "5 Standing Core Exercises for Seniors | SilverSneakers",
+        "channel": "SilverSneakers",
+        "min": 11.8,
+        "quality_score": 0.75,
+        "quality_subscores": {"credentials": 4, "technique": "pending_view", "modifications": "pending_view", "inclusivity": 4, "production": "pending_view", "claims": 4},
+        "quality_notes": "SilverSneakers Master Trainer (stated). Core described as support system for upright posture: accurate, weight-neutral. Exact slot fit (standing core).",
+        "tags": {"age_groups_proposed": ["S60", "A40"], "movement_style": "COMFORT", "impact_level": "LOW", "has_jumps": false, "body_focus": ["CORE", "BALANCE"], "position": ["STANDING"], "support_needed": "unknown", "equipment": ["none_or_chair"], "floor_work": "no", "chair_option": "unknown", "safety_flags_inferred": ["BALANCE_DEMAND (standing, check support offered)"]},
+        "pending_view": ["technique", "production", "M1_mods", "M3", "M4", "M5", "M6", "support_needed"]
+      },
+      "alternate": {"id": "iMRs5SYUKrA", "title": "The 3 Best Core Exercises (to Do Every Day)", "channel": "Will Harlow – Over-Fifties Specialist Physio", "min": 11.8},
+      "empty_reason": null
+    },
+    "S60-03": {
+      "primary": {
+        "id": "Uqov33fu7Gw",
+        "title": "3 Core Strength Exercises to Do in Bed (Ages 50+)",
+        "channel": "Will Harlow – Over-Fifties Specialist Physio",
+        "min": 10.6,
+        "quality_score": 0.83,
+        "quality_subscores": {"credentials": 5, "technique": "pending_view", "modifications": "pending_view", "inclusivity": 4, "production": "pending_view", "claims": 4},
+        "quality_notes": "Physio (channel name). Exact C21 fit. Description is a funnel (book, paid programme, free guide): not diet/supplement, recorded for legal step 5. Intended alternative_id target for S60-05 (which is empty, see below).",
+        "tags": {"age_groups_proposed": ["S60", "A40"], "movement_style": "COMFORT", "impact_level": "LOW", "has_jumps": false, "body_focus": ["CORE"], "position": ["BED"], "support_needed": "NONE", "equipment": ["bed"], "floor_work": "no", "chair_option": "no", "safety_flags_inferred": ["CHECK_SPINAL_FLEXION_REPEATED"]},
+        "pending_view": ["technique", "production", "M1_mods", "M3", "M4", "M5", "M6", "position (BED only if shown on a bed)"]
+      },
+      "alternate": {"id": "2LFpdBdwk5g", "title": "Core Exercises On Your Bed For Seniors", "channel": "SKILLS AND WELLNESS", "min": 11.1},
+      "empty_reason": null
+    },
+    "S60-04": {
+      "primary": {
+        "id": "96u40xZKAi8",
+        "title": "5 Minute Kitchen Counter Workout | Simple Exercises for Seniors",
+        "channel": "Yes2Next",
+        "min": 7.6,
+        "quality_score": 0.67,
+        "quality_subscores": {"credentials": 3, "technique": "pending_view", "modifications": "pending_view", "inclusivity": 4, "production": "pending_view", "claims": 4},
+        "quality_notes": "Chapters show 'Plank with arm challenge', counter push-up, mini squat: matches C6 counter plank. Mixed focus (core + legs + upper); breath-and-brace (C1) content unknown.",
+        "tags": {"age_groups_proposed": ["S60", "A40"], "movement_style": "COMFORT", "impact_level": "LOW", "has_jumps": false, "body_focus": ["CORE", "FULL"], "position": ["STANDING"], "support_needed": "WALL_COUNTER", "equipment": ["counter"], "floor_work": "no", "chair_option": "no", "safety_flags_inferred": ["BALANCE_DEMAND (arm lift in counter plank)", "WRIST_LOAD"]},
+        "pending_view": ["technique", "production", "M1_mods", "M3", "M4", "M5", "M6", "body_focus primary confirm"]
+      },
+      "alternate": {"id": "4ob2pdBH5TA", "title": "5 min Kitchen Counter Workout", "channel": "BoneSmart Pilates®", "min": 6.3},
+      "empty_reason": null
+    },
+    "S60-05": {
+      "primary": null,
+      "alternate": null,
+      "empty_reason": "No candidate is shown to be floor core. pwwISeTzCc4 and 6Ts-deSDnRM are seated by title; iMRs5SYUKrA and 2HI549Rwpq0 (Will Harlow) give no position in title or excerpt. Filling it would mean guessing. Re-search with e.g. 'dead bug exercise for seniors on mat' / 'glute bridge for older adults floor'. Effect: the S60-05 -> S60-03 alternative_id pair cannot be tested with real data yet."
+    },
+    "S60-06": {
+      "primary": {
+        "id": "Ecx5sm9rrHE",
+        "title": "OTAGO EXERCISE PROGRAMME",
+        "channel": "Physio Support.",
+        "min": 13.4,
+        "quality_score": 0.67,
+        "quality_subscores": {"credentials": 3, "technique": "pending_view", "modifications": "pending_view", "inclusivity": 4, "production": "pending_view", "claims": 4},
+        "quality_notes": "Otago is an evidence-based falls-prevention programme (B4 fit). Channel name suggests physio; not verified. Very short description; check it follows Otago and uses chair support.",
+        "tags": {"age_groups_proposed": ["S60"], "movement_style": "COMFORT", "impact_level": "LOW", "has_jumps": false, "body_focus": ["BALANCE", "LEGS"], "position": ["STANDING"], "support_needed": "CHAIR", "equipment": ["chair"], "floor_work": "no", "chair_option": "yes", "safety_flags_inferred": ["BALANCE_DEMAND"]},
+        "pending_view": ["technique", "production", "M1_mods", "M3", "M4", "M5", "M6 (chair or counter within reach)", "support_needed"]
+      },
+      "alternate": {"id": "t2SCv3fhxYs", "title": "How to Improve Balance | Senior Exercises for Balance", "channel": "Yes2Next", "min": 16.4},
+      "empty_reason": null
+    },
+    "S60-07": {
+      "primary": {
+        "id": "W4SneqcSNFM",
+        "title": "Tai Ji Quan; Moving For Better Balance",
+        "channel": "&settle",
+        "min": 19.0,
+        "quality_score": 0.75,
+        "quality_subscores": {"credentials": 3, "technique": "pending_view", "modifications": "pending_view", "inclusivity": 4, "production": "pending_view", "claims": 5},
+        "quality_notes": "Exact B9 programme name (TJQMBB, evidence-based). Forms 1-8 done twice, with then without cues. Instructor certification and production quality unknown (may be a class recording). Description promotes 2021 Zoom classes (dated, not a health claim).",
+        "tags": {"age_groups_proposed": ["S60", "A40"], "movement_style": "COMFORT", "impact_level": "LOW", "has_jumps": false, "body_focus": ["BALANCE"], "position": ["STANDING"], "support_needed": "unknown", "equipment": [], "floor_work": "no", "chair_option": "unknown", "safety_flags_inferred": ["BALANCE_DEMAND"]},
+        "pending_view": ["technique", "production", "M1_mods", "M3", "M4", "M5", "M6 (chair nearby?)", "support_needed"]
+      },
+      "alternate": {"id": "zEfbLtJErJc", "title": "Tai Chi Walking to Improve Balance & Prevent Falls | Seniors 50+", "channel": "Yes2Next", "min": 28.1},
+      "empty_reason": null
+    },
+    "S60-08": {
+      "primary": {
+        "id": "uJZk7jafw-o",
+        "title": "10 Exercises for Balance and Fall Prevention // Full Follow Along Workout",
+        "channel": "SeniorShape Fitness",
+        "min": 13.6,
+        "quality_score": 0.67,
+        "quality_subscores": {"credentials": 3, "technique": "pending_view", "modifications": "pending_view", "inclusivity": 4, "production": "pending_view", "claims": 4},
+        "quality_notes": "Follow-along balance workout. Slot type B6 walking drills / B8 step training is NOT confirmed by text; may be static balance. If no walking/step drills, re-label the workout type rather than reject.",
+        "tags": {"age_groups_proposed": ["S60", "A40"], "movement_style": "COMFORT", "impact_level": "LOW", "has_jumps": false, "body_focus": ["BALANCE", "LEGS"], "position": ["STANDING"], "support_needed": "unknown", "equipment": ["chair_probable"], "floor_work": "no", "chair_option": "unknown", "safety_flags_inferred": ["BALANCE_DEMAND"]},
+        "pending_view": ["technique", "production", "M1_mods", "M3", "M4", "M5", "M6", "workout type B6/B8 match", "support_needed"]
+      },
+      "alternate": {"id": "piWwMqJ7CjY", "title": "Most Balance Exercises Fail — Do THIS for 10 Days (60+)", "channel": "Will Harlow – Over-Fifties Specialist Physio", "min": 9.3},
+      "empty_reason": null
+    },
+    "S60-09": {
+      "primary": {
+        "id": "w2jbtOQ_bdM",
+        "title": "Increase Hip Strength: Modified Chair Squats for Seniors",
+        "channel": "Margaret Martin, Physical Therapist",
+        "min": 10.4,
+        "quality_score": 0.81,
+        "quality_subscores": {"credentials": 5, "technique": "pending_view", "modifications": 4, "inclusivity": 4, "production": "pending_view", "claims": 4},
+        "quality_notes": "Physical therapist (stated). Exact L01 fit; 'modified' in title. Respectful age wording.",
+        "tags": {"age_groups_proposed": ["S60", "A40"], "movement_style": "COMFORT", "impact_level": "LOW", "has_jumps": false, "body_focus": ["LEGS"], "position": ["STANDING", "SEATED"], "support_needed": "CHAIR", "equipment": ["chair"], "floor_work": "no", "chair_option": "yes", "safety_flags_inferred": []},
+        "pending_view": ["technique", "production", "M1_mods (progression)", "M3", "M4", "M5", "M6"]
+      },
+      "alternate": {"id": "IkIEA5pJkeM", "title": "5 Best Chair Exercises for Ages 65+", "channel": "Will Harlow – Over-Fifties Specialist Physio", "min": 12.9},
+      "empty_reason": null
+    },
+    "S60-10": {
+      "primary": {
+        "id": "z4uaQIfNNZw",
+        "title": "10-Minute Seated Leg Workout (With a Chair for Beginners and Seniors)",
+        "channel": "Vive Health",
+        "min": 10.5,
+        "quality_score": 0.67,
+        "quality_subscores": {"credentials": 4, "technique": "pending_view", "modifications": "pending_view", "inclusivity": 4, "production": "pending_view", "claims": 3},
+        "quality_notes": "Coach O, CPT (stated). Exact L25 fit, entirely seated. Channel is a home-medical-products retailer: check for product placement (M5, legal step 5).",
+        "tags": {"age_groups_proposed": ["S60", "A40"], "movement_style": "COMFORT", "impact_level": "LOW", "has_jumps": false, "body_focus": ["LEGS"], "position": ["SEATED"], "support_needed": "CHAIR", "equipment": ["chair"], "floor_work": "no", "chair_option": "yes", "safety_flags_inferred": []},
+        "pending_view": ["technique", "production", "M1_mods", "M3", "M4", "M5 (retailer)", "M6"]
+      },
+      "alternate": {"id": "ZNZXBDdJWns", "title": "Transform Weak Knees: 5 Chair Exercises for Seniors", "channel": "Yes2Next", "min": 12.5},
+      "empty_reason": null
+    },
+    "S60-11": {
+      "primary": {
+        "id": "cgaDPZ8UdZY",
+        "title": "Chair Yoga for Seniors & Beginners // Energizing Seated Stretches",
+        "channel": "SeniorShape Fitness",
+        "min": 21.7,
+        "quality_score": 0.67,
+        "quality_subscores": {"credentials": 3, "technique": "pending_view", "modifications": "pending_view", "inclusivity": 4, "production": "pending_view", "claims": 4},
+        "quality_notes": "All seated, breath-focused. Asks for a sturdy chair without arms (good setup cue).",
+        "tags": {"age_groups_proposed": ["S60", "A40", "A18"], "movement_style": "COMFORT", "impact_level": "LOW", "has_jumps": false, "body_focus": ["MOBILITY"], "position": ["SEATED"], "support_needed": "CHAIR", "equipment": ["chair", "strap_optional"], "floor_work": "no", "chair_option": "yes", "safety_flags_inferred": []},
+        "pending_view": ["technique", "production", "M1_mods", "M3", "M4 (no breath-hold)", "M5", "M6"]
+      },
+      "alternate": {"id": "1DYH5ud3zHo", "title": "Gentle Chair Yoga for Beginners and Seniors", "channel": "Yoga with Kassandra", "min": 18.1},
+      "empty_reason": null
+    },
+    "S60-12": {
+      "primary": {
+        "id": "gDIa8DfsBFw",
+        "title": "Healthy Joint Exercises For Seniors | Gentle Chair Exercises For Seniors | More Life Health",
+        "channel": "More Life Health Seniors",
+        "min": 13.5,
+        "quality_score": 0.58,
+        "quality_subscores": {"credentials": 3, "technique": "pending_view", "modifications": "pending_view", "inclusivity": 4, "production": "pending_view", "claims": 3},
+        "quality_notes": "Seated M1 joint-mobility fit. 'Reducing discomfort in the joints' is a mild health claim: PT to judge.",
+        "tags": {"age_groups_proposed": ["S60", "A40"], "movement_style": "COMFORT", "impact_level": "LOW", "has_jumps": false, "body_focus": ["MOBILITY"], "position": ["SEATED"], "support_needed": "CHAIR", "equipment": ["chair"], "floor_work": "no", "chair_option": "yes", "safety_flags_inferred": []},
+        "pending_view": ["technique", "production", "M1_mods", "M3", "M4", "M5", "M6"]
+      },
+      "alternate": {"id": "6Zncnylsb6s", "title": "Gentle Seated Tai Chi | Joint Mobility | Seniors & Beginners", "channel": "Itstimefitness", "min": 11.7},
+      "empty_reason": null
+    },
+    "S60-13": {
+      "primary": {
+        "id": "VulVBKeDi5A",
+        "title": "15 min. FULL BODY SEATED STRENGTH WORKOUT!",
+        "channel": "Jenny McClendon",
+        "min": 20.1,
+        "quality_score": 0.69,
+        "quality_subscores": {"credentials": 3, "technique": "pending_view", "modifications": 4, "inclusivity": 4, "production": "pending_view", "claims": 4},
+        "quality_notes": "Exact F11 fit. Offers soup cans or water bottles instead of hand weights (accessible regression).",
+        "tags": {"age_groups_proposed": ["S60", "A40"], "movement_style": "COMFORT", "impact_level": "LOW", "has_jumps": false, "body_focus": ["FULL"], "position": ["SEATED"], "support_needed": "CHAIR", "equipment": ["chair", "dumbbells_light_or_household"], "floor_work": "no", "chair_option": "yes", "safety_flags_inferred": ["CHECK_OVERHEAD_LOAD"]},
+        "pending_view": ["technique", "production", "M1_mods (progression)", "M3", "M4", "M5", "M6"]
+      },
+      "alternate": {"id": "gXB3NhOAalk", "title": "Chair Yoga Stretch & Strength // Seated Exercises for Seniors & Beginners", "channel": "SeniorShape Fitness", "min": 28.7},
+      "empty_reason": null
+    },
+    "S60-14": {
+      "primary": {
+        "id": "jgmwEuteZp8",
+        "title": "Walk at Home | Low Impact Walking Exercise for Seniors | Gentle Moves",
+        "channel": "Improved Health",
+        "min": 10.5,
+        "quality_score": 0.67,
+        "quality_subscores": {"credentials": 3, "technique": "pending_view", "modifications": "pending_view", "inclusivity": 4, "production": "pending_view", "claims": 4},
+        "quality_notes": "Gentle low-impact walking, no complicated moves, safety disclaimer in description. Chosen over Yes2Next for channel mix (Yes2Next is the backup). CARDIO type is provisional (content-curator-02).",
+        "tags": {"age_groups_proposed": ["S60", "A40"], "movement_style": "COMFORT", "impact_level": "LOW", "has_jumps": false, "body_focus": ["CARDIO"], "position": ["STANDING"], "support_needed": "NONE", "equipment": [], "floor_work": "no", "chair_option": "unknown", "safety_flags_inferred": []},
+        "pending_view": ["technique", "production", "M1_mods (seated option?)", "M3", "M4", "M5", "M6"]
+      },
+      "alternate": {"id": "bO6NNfX_1ns", "title": "10-minute Indoor Walking Workout for Seniors, Beginner Exercisers", "channel": "Yes2Next", "min": 13.1},
+      "empty_reason": null
+    },
+    "TEEN-01": {
+      "primary": {
+        "id": "Jc75w4ksvLg",
+        "title": "10 Minute Core Workout For Footballers | Follow Along Workout For Athletes",
+        "channel": "7mlc",
+        "min": 12.0,
+        "quality_score": 0.50,
+        "quality_subscores": {"credentials": 2, "technique": "pending_view", "modifications": "pending_view", "inclusivity": 3, "production": "pending_view", "claims": 4},
+        "quality_notes": "WEAK PICK, at the proposed minimum. Sport framing and sensible frequency (2-3x/week) suit TEEN; instructor credentials unknown. Description has equipment affiliate links (rebounder): not diet/supplement but teen screen must check every link. No candidate in this slot is from a credentialed youth source; recommend one more search.",
+        "tags": {"age_groups_proposed": ["TEEN", "A18"], "movement_style": "STANDARD", "impact_level": "LOW", "has_jumps": "unknown", "body_focus": ["CORE"], "position": ["FLOOR"], "support_needed": "NONE", "equipment": ["mat"], "floor_work": "yes", "chair_option": "no", "safety_flags_inferred": ["CHECK_SPINAL_FLEXION_REPEATED", "CHECK_PLANK_HOLD_OVER_60S", "CHECK_LOADED_TWIST"]},
+        "pending_view": ["technique", "production", "M1_mods", "M3", "M4", "M5", "M6", "teen_screen", "anti-movement content (dead bug/bird dog/plank) confirm"]
+      },
+      "alternate": {"id": "8oG7U22sEjg", "title": "10 Minute CORE Workout for Athletes (FOLLOW ALONG)", "channel": "Soheil Var", "min": 10.3},
+      "empty_reason": null
+    },
+    "TEEN-02": {
+      "primary": {
+        "id": "_nnE3QrlsHk",
+        "title": "Lower Body Workout For Footballers | Leg Strength With Conditioning/No Equipment",
+        "channel": "Futbol Fit",
+        "min": 11.9,
+        "quality_score": 0.50,
+        "quality_subscores": {"credentials": 2, "technique": "pending_view", "modifications": "pending_view", "inclusivity": 3, "production": "pending_view", "claims": 4},
+        "quality_notes": "WEAK PICK. Bodyweight leg strength for footballers with conditioning between sets (probably stationary jumps): landing technique and jump volume must be checked. No landing-mechanics (L27) video among candidates.",
+        "tags": {"age_groups_proposed": ["TEEN", "A18"], "movement_style": "STRENGTH", "impact_level": "MODERATE", "has_jumps": "unknown", "body_focus": ["LEGS", "CARDIO"], "position": ["STANDING"], "support_needed": "NONE", "equipment": [], "floor_work": "unknown", "chair_option": "no", "safety_flags_inferred": ["CHECK_JUMPS_PLYOMETRIC"]},
+        "pending_view": ["technique", "production", "M1_mods", "M3", "M4", "M5", "M6", "has_jumps", "teen_screen"]
+      },
+      "alternate": {"id": "DK3PDkcTnGc", "title": "15 MINUTE FULL BODY STRENGTH || At home workout for athletes and soccer players || No equipment!", "channel": "Brittany Wilson Isenhour", "min": 16.4},
+      "empty_reason": null
+    },
+    "TEEN-03": {
+      "primary": {
+        "id": "Q2cMMnUuKYQ",
+        "title": "20 Minute Full Body Strength Workout (No Equipment/No Repeat)",
+        "channel": "Juice & Toya",
+        "min": 25.0,
+        "quality_score": 0.67,
+        "quality_subscores": {"credentials": 3, "technique": "pending_view", "modifications": "pending_view", "inclusivity": 4, "production": "pending_view", "claims": 4},
+        "quality_notes": "Slow, controlled time-under-tension; for beginners: technique-led, fits F1. Not youth-specific; app promotion likely in other descriptions, so teen screen must check links.",
+        "tags": {"age_groups_proposed": ["TEEN", "A18", "A40"], "movement_style": "STRENGTH", "impact_level": "LOW", "has_jumps": "unknown", "body_focus": ["FULL"], "position": ["STANDING", "FLOOR"], "support_needed": "NONE", "equipment": ["mat_optional"], "floor_work": "unknown", "chair_option": "no", "safety_flags_inferred": []},
+        "pending_view": ["technique", "production", "M1_mods", "M3", "M4", "M5", "M6", "position", "teen_screen"]
+      },
+      "alternate": {"id": "tvqtiJIcnvs", "title": "Injury Prevention: 20 Min Strengthening Routine for Runners", "channel": "Run Better with Ash", "min": 22.0},
+      "empty_reason": null
+    },
+    "TEEN-04": {
+      "primary": {
+        "id": "X5YyunLZzBc",
+        "title": "FIFA 11+ Injury Prevention Program (Plus FREE Handouts)",
+        "channel": "E3 Rehab",
+        "min": 11.6,
+        "quality_score": 0.75,
+        "quality_subscores": {"credentials": 4, "technique": "pending_view", "modifications": "pending_view", "inclusivity": 4, "production": "pending_view", "claims": 4},
+        "quality_notes": "Rehab-clinician channel (credentials to verify). FIFA 11+ is an established neuromuscular warm-up. '~40% fewer injuries at 2x/week' is in line with published trials but is a health claim: PT to confirm wording. Newsletter sign-up link for handouts: legal to check (email capture, teen).",
+        "tags": {"age_groups_proposed": ["TEEN", "A18"], "movement_style": "STANDARD", "impact_level": "MODERATE", "has_jumps": true, "body_focus": ["CARDIO", "LEGS", "BALANCE"], "position": ["STANDING", "FLOOR"], "support_needed": "NONE", "equipment": [], "floor_work": "yes", "chair_option": "no", "safety_flags_inferred": ["JUMPS_PLYOMETRIC", "CHECK_NORDIC_HAMSTRING", "BALANCE_DEMAND"]},
+        "pending_view": ["technique", "production", "M1_mods (low-impact swaps for jumps)", "M3", "M4", "M5", "M6", "teen_screen"]
+      },
+      "alternate": {"id": "joRg1_9bsNI", "title": "Fifa 11 the only warm up you will every need", "channel": "Session Share", "min": 16.8},
+      "empty_reason": null
+    },
+    "TEEN-05": {
+      "primary": {
+        "id": "6lZOHgfq7tQ",
+        "title": "5 Stretches Every Youth Athlete Must Do Daily!",
+        "channel": "Jon White",
+        "min": 8.9,
+        "quality_score": 0.67,
+        "quality_subscores": {"credentials": 4, "technique": "pending_view", "modifications": "pending_view", "inclusivity": 4, "production": "pending_view", "claims": 3},
+        "quality_notes": "Sports-injury / physiotherapy specialist (stated), youth-specific. Claim that daily stretching helps avoid growth-related conditions (Osgood-Schlatter) needs PT and youth-specialist check; evidence is limited. 'Must' framing. Possibly static stretching only (M16 cool-down rather than M2).",
+        "tags": {"age_groups_proposed": ["TEEN"], "movement_style": "STANDARD", "impact_level": "LOW", "has_jumps": false, "body_focus": ["MOBILITY"], "position": ["STANDING", "FLOOR"], "support_needed": "NONE", "equipment": [], "floor_work": "unknown", "chair_option": "no", "safety_flags_inferred": ["CHECK_BALLISTIC_STRETCHING"]},
+        "pending_view": ["technique", "production", "M1_mods", "M3", "M4", "M5", "M6", "teen_screen", "claims wording"]
+      },
+      "alternate": {"id": "A5pZbUI5Uuk", "title": "5 Mobility Exercises EVERY Athlete Should Do!", "channel": "Garage Strength", "min": 14.0},
+      "empty_reason": null
+    },
+    "TEEN-06": {
+      "primary": {
+        "id": "S5xKokqeOb4",
+        "title": "Build Strong Feet: Exercises To Strengthen Your Foot & Ankle",
+        "channel": "E3 Rehab",
+        "min": 17.9,
+        "quality_score": 0.75,
+        "quality_subscores": {"credentials": 4, "technique": "pending_view", "modifications": "pending_view", "inclusivity": 4, "production": "pending_view", "claims": 4},
+        "quality_notes": "Chosen over 8_37SPJ_x6g (unknown credentials, pain-marketing 'Bulletproof', provisional score 0.42). Foot/ankle range, control and strength: BALANCE fit (B12) is likely but not confirmed; may be LEGS-primary. Programme links in description.",
+        "tags": {"age_groups_proposed": ["TEEN", "A18", "A40"], "movement_style": "STANDARD", "impact_level": "LOW", "has_jumps": "unknown", "body_focus": ["BALANCE", "LEGS"], "position": ["STANDING", "SEATED"], "support_needed": "unknown", "equipment": ["unknown"], "floor_work": "unknown", "chair_option": "unknown", "safety_flags_inferred": ["BALANCE_DEMAND"]},
+        "pending_view": ["technique", "production", "M1_mods", "M3", "M4", "M5", "M6", "body_focus primary", "teen_screen"]
+      },
+      "alternate": {"id": "8_37SPJ_x6g", "title": "Stability Balance Workout for Runners: Unlock Your Potential", "channel": "Run Better with Ash", "min": 15.2},
+      "empty_reason": null
+    },
+    "TEEN-07": {
+      "primary": {
+        "id": "H38ach0TmWM",
+        "title": "20 Min Full Body Workout (No Equipment)",
+        "channel": "MadFit",
+        "min": 19.1,
+        "quality_score": 0.58,
+        "quality_subscores": {"credentials": 2, "technique": "pending_view", "modifications": "pending_view", "inclusivity": 4, "production": "pending_view", "claims": 4},
+        "quality_notes": "'Controlled, functional movements', neutral description. No-jump NOT stated: if it has jumps it fails this COMFORT slot. MadFit app and shop links: teen screen.",
+        "tags": {"age_groups_proposed": ["TEEN", "A18"], "movement_style": "COMFORT", "impact_level": "LOW", "has_jumps": "unknown", "body_focus": ["FULL"], "position": ["STANDING", "FLOOR"], "support_needed": "NONE", "equipment": [], "floor_work": "unknown", "chair_option": "no", "safety_flags_inferred": []},
+        "pending_view": ["technique", "production", "M1_mods", "M3", "M4", "M5", "M6", "has_jumps (must be none)", "teen_screen"]
+      },
+      "alternate": {"id": "XzLMr7qz6UE", "title": "15 min LOW IMPACT HIIT WORKOUT | Full Body | No Jumping | No Repeats", "channel": "fitbymik", "min": 15.7},
+      "alternate_note": "Explicit no-jump, but description has an affiliate link to an apparel brand that also sells supplements: legal to decide before any TEEN use.",
+      "empty_reason": null
+    },
+    "TEEN-08": {
+      "primary": {
+        "id": "6kJgTouHHeE",
+        "title": "Yoga for Beginners | Teens Yoga Class with Yoga Ed.",
+        "channel": "Yoga Ed.",
+        "min": 16.1,
+        "quality_score": 0.83,
+        "quality_subscores": {"credentials": 4, "technique": "pending_view", "modifications": "pending_view", "inclusivity": 4, "production": "pending_view", "claims": 5},
+        "quality_notes": "Yoga education organisation; class created for ages 13-18. Subscription link in description (teen screen + legal: paid product aimed at minors).",
+        "tags": {"age_groups_proposed": ["TEEN"], "movement_style": "COMFORT", "impact_level": "LOW", "has_jumps": false, "body_focus": ["MOBILITY"], "position": ["STANDING", "FLOOR"], "support_needed": "NONE", "equipment": ["mat"], "floor_work": "yes", "chair_option": "no", "safety_flags_inferred": ["CHECK_EXTREME_FLEXIBILITY", "CHECK_INVERSION"]},
+        "pending_view": ["technique", "production", "M1_mods", "M3", "M4", "M5", "M6", "teen_screen"]
+      },
+      "alternate": {"id": "J8Z-qnvCP2o", "title": "Yoga For Teens - Beginners Class 20 Minutes", "channel": "Raynourish Wellness ", "min": 19.0},
+      "empty_reason": null
+    },
+    "A40-01": {
+      "primary": {
+        "id": "w35fj6FhitU",
+        "title": "20 Minute STANDING Knee Friendly Lower Body Workout with Dumbbells - NO squats NO lunges workout",
+        "channel": "Audrey Koomar - Home Workouts",
+        "min": 25.3,
+        "quality_score": 0.58,
+        "quality_subscores": {"credentials": 3, "technique": "pending_view", "modifications": "pending_view", "inclusivity": 4, "production": "pending_view", "claims": 3},
+        "quality_notes": "All standing, no jumping, dumbbells. 'Safe for your knees' is an absolute claim: PT to judge.",
+        "tags": {"age_groups_proposed": ["A40", "A18", "S60"], "movement_style": "COMFORT", "impact_level": "LOW", "has_jumps": false, "body_focus": ["LEGS"], "position": ["STANDING"], "support_needed": "NONE", "equipment": ["dumbbells"], "floor_work": "no", "chair_option": "no", "safety_flags_inferred": ["BALANCE_DEMAND (single-leg work likely)"]},
+        "pending_view": ["technique", "production", "M1_mods", "M3", "M4", "M5", "M6"]
+      },
+      "alternate": null,
+      "alternate_note": "Only other candidate (Cq8xjqDLPKg) not acceptable as backup, see meta.rejected_candidates.",
+      "empty_reason": null
+    },
+    "A40-02": {
+      "primary": {
+        "id": "DNqkPbglnjU",
+        "title": "10 min STANDING ABS Workout (No Equipment, No Repeats)",
+        "channel": "MadFit",
+        "min": 11.9,
+        "quality_score": 0.58,
+        "quality_subscores": {"credentials": 2, "technique": "pending_view", "modifications": "pending_view", "inclusivity": 4, "production": "pending_view", "claims": 4},
+        "quality_notes": "'No sitting, laying down, or crunches' stated: matches C3 standing core. No Pallof (C9). 'Abs' alone is allowed.",
+        "tags": {"age_groups_proposed": ["A40", "A18"], "movement_style": "COMFORT", "impact_level": "LOW", "has_jumps": "unknown", "body_focus": ["CORE"], "position": ["STANDING"], "support_needed": "NONE", "equipment": [], "floor_work": "no", "chair_option": "no", "safety_flags_inferred": ["CHECK_STANDING_ROTATION_SPEED"]},
+        "pending_view": ["technique", "production", "M1_mods", "M3", "M4", "M5", "M6", "has_jumps"]
+      },
+      "alternate": {"id": "nV50KXgcgDo", "title": "10 Minute Standing Abs HIIT Workout [NO REPEAT/ LOW IMPACT]", "channel": "Juice & Toya", "min": 13.3},
+      "empty_reason": null
+    },
+    "A40-03": {
+      "primary": {
+        "id": "Hfdajt9lWFo",
+        "title": "20-minute Indoor Walking Workout for Seniors, Beginner Exercisers",
+        "channel": "Yes2Next",
+        "min": 22.7,
+        "quality_score": 0.67,
+        "quality_subscores": {"credentials": 3, "technique": "pending_view", "modifications": "pending_view", "inclusivity": 4, "production": "pending_view", "claims": 4},
+        "quality_notes": "Titled for seniors and beginners; sourced for A40 COMFORT CARDIO because the other two candidates are strength videos. Age suitability for A40 to be set by active-aging-specialist.",
+        "tags": {"age_groups_proposed": ["A40", "S60"], "movement_style": "COMFORT", "impact_level": "LOW", "has_jumps": false, "body_focus": ["CARDIO"], "position": ["STANDING"], "support_needed": "NONE", "equipment": [], "floor_work": "no", "chair_option": "unknown", "safety_flags_inferred": []},
+        "pending_view": ["technique", "production", "M1_mods", "M3", "M4", "M5", "M6"]
+      },
+      "alternate": null,
+      "alternate_note": "Q8ono-PyE0I and 4YinNlKvrcA are strength videos, not CARDIO.",
+      "empty_reason": null
+    },
+    "A40-04": {
+      "primary": {
+        "id": "2IcWJobNDck",
+        "title": "Morning Mobility Yoga | Wake Up and Stretch!",
+        "channel": "Yoga With Adriene",
+        "min": 22.4,
+        "quality_score": 0.83,
+        "quality_subscores": {"credentials": 4, "technique": "pending_view", "modifications": "pending_view", "inclusivity": 5, "production": "pending_view", "claims": 4},
+        "quality_notes": "Established yoga teacher (certification not stated in excerpt). Range-of-motion and stiffness framing fits M7. 'Circulate synovial fluid' is a mild physiological claim. Floor transitions count to be checked against 'low floor transitions'.",
+        "tags": {"age_groups_proposed": ["A40", "A18"], "movement_style": "COMFORT", "impact_level": "LOW", "has_jumps": false, "body_focus": ["MOBILITY"], "position": ["FLOOR", "STANDING"], "support_needed": "NONE", "equipment": ["mat"], "floor_work": "yes", "chair_option": "no", "safety_flags_inferred": ["CHECK_INVERSION", "WRIST_LOAD"]},
+        "pending_view": ["technique", "production", "M1_mods", "M3", "M4", "M5", "M6", "floor transition count"]
+      },
+      "alternate": {"id": "bHDdKDPFUmE", "title": "Yoga for Sore Muscles - Easy Stretches for Stiffness", "channel": "Yoga with Kassandra", "min": 29.0},
+      "empty_reason": null
+    },
+    "A40-05": {
+      "primary": {
+        "id": "uth_9K3EmDI",
+        "title": "10 Minute Balance Exercises - To Do Everyday for Improved Balance!",
+        "channel": "Jessica Valant",
+        "min": 12.5,
+        "quality_score": 0.83,
+        "quality_subscores": {"credentials": 5, "technique": "pending_view", "modifications": "pending_view", "inclusivity": 4, "production": "pending_view", "claims": 4},
+        "quality_notes": "Physical therapist and Pilates teacher (stated). Wall support (B1) not confirmed.",
+        "tags": {"age_groups_proposed": ["A40", "A18", "S60"], "movement_style": "COMFORT", "impact_level": "LOW", "has_jumps": false, "body_focus": ["BALANCE"], "position": ["STANDING"], "support_needed": "unknown", "equipment": [], "floor_work": "no", "chair_option": "unknown", "safety_flags_inferred": ["BALANCE_DEMAND"]},
+        "pending_view": ["technique", "production", "M1_mods", "M3", "M4", "M5", "M6 (support offered)", "support_needed"]
+      },
+      "alternate": null,
+      "alternate_note": "Only other candidate (uJZk7jafw-o) is the S60-08 primary.",
+      "empty_reason": null
+    },
+    "A40-06": {
+      "primary": {
+        "id": "XVQd3CBwbiM",
+        "title": "30 Minute Full Body Dumbbell Workout NO REPEAT + NO JUMPING",
+        "channel": "Dan the HIIT Man",
+        "min": 30.5,
+        "quality_score": 0.67,
+        "quality_subscores": {"credentials": 3, "technique": "pending_view", "modifications": "pending_view", "inclusivity": 4, "production": "pending_view", "claims": 4},
+        "quality_notes": "No jumping stated, strength + conditioning: F10 fit.",
+        "tags": {"age_groups_proposed": ["A40", "A18"], "movement_style": "STANDARD", "impact_level": "LOW", "has_jumps": false, "body_focus": ["FULL"], "position": ["STANDING", "FLOOR"], "support_needed": "NONE", "equipment": ["dumbbells"], "floor_work": "unknown", "chair_option": "no", "safety_flags_inferred": ["CHECK_OVERHEAD_LOAD", "CHECK_LOADED_HIP_HINGE"]},
+        "pending_view": ["technique", "production", "M1_mods", "M3", "M4", "M5", "M6", "position"]
+      },
+      "alternate": {"id": "-vGcK_1glIk", "title": "30 Minute Full Body Dumbbell Strength Workout [All Standing/No Repeat]", "channel": "Juice & Toya", "min": 33.1},
+      "empty_reason": null
+    },
+    "A40-07": {
+      "primary": {
+        "id": "ZZI__bqlBkQ",
+        "title": "20 Minute Dumbbell Leg Workout at Home - Squats, RDLs | Caroline Girvan",
+        "channel": "Caroline Girvan",
+        "min": 26.4,
+        "quality_score": 0.58,
+        "quality_subscores": {"credentials": 3, "technique": "pending_view", "modifications": "pending_view", "inclusivity": 3, "production": "pending_view", "claims": 4},
+        "quality_notes": "Exact L04 + L14 fit; RDL form note in description. Uses 15 kg dumbbells and is billed 'intense'; channel style has little spoken cueing, so M1 and cueing may score low.",
+        "tags": {"age_groups_proposed": ["A40", "A18"], "movement_style": "STRENGTH", "impact_level": "LOW", "has_jumps": false, "body_focus": ["LEGS"], "position": ["STANDING"], "support_needed": "NONE", "equipment": ["dumbbells"], "floor_work": "no", "chair_option": "no", "safety_flags_inferred": ["LOADED_HIP_HINGE"]},
+        "pending_view": ["technique", "production", "M1_mods", "M3", "M4", "M5", "M6"]
+      },
+      "alternate": {"id": "x5PAjQrG_UM", "title": "20-Min Dumbbell Workout To Build Stronger Leg Muscles!", "channel": "Midas Movement", "min": 23.5},
+      "empty_reason": null
+    },
+    "A40-08": {
+      "primary": {
+        "id": "6Xr8EOWJrvY",
+        "title": "30 Minute Full Body Dumbbell Workout (Guided Audio Cues + Modifications)",
+        "channel": "Juice & Toya",
+        "min": 36.0,
+        "quality_score": 0.69,
+        "quality_subscores": {"credentials": 3, "technique": "pending_view", "modifications": 4, "inclusivity": 4, "production": "pending_view", "claims": 4},
+        "quality_notes": "Audio cues and modifications in title; beginner and form-focused. App subscription link.",
+        "tags": {"age_groups_proposed": ["A40", "A18"], "movement_style": "STRENGTH", "impact_level": "LOW", "has_jumps": "unknown", "body_focus": ["FULL"], "position": ["STANDING", "FLOOR"], "support_needed": "NONE", "equipment": ["dumbbells"], "floor_work": "unknown", "chair_option": "no", "safety_flags_inferred": ["CHECK_LOADED_HIP_HINGE", "CHECK_OVERHEAD_LOAD"]},
+        "pending_view": ["technique", "production", "M1_mods (progression)", "M3", "M4", "M5", "M6", "position", "has_jumps"]
+      },
+      "alternate": {"id": "XnkZkRkRysg", "title": "30 Minute Full Body Dumbbell Workout and Mobility!", "channel": "Sydney Cummings Houdyshell", "min": 31.8},
+      "empty_reason": null
+    },
+    "A40-09": {
+      "primary": {
+        "id": "VX575lyjcmI",
+        "title": "Osteoporosis Safe Workout | Neutral Spine Pilates",
+        "channel": "Trifecta Pilates",
+        "min": 28.2,
+        "quality_score": 0.63,
+        "quality_subscores": {"credentials": 3, "technique": "pending_view", "modifications": 4, "inclusivity": 4, "production": "pending_view", "claims": 3},
+        "quality_notes": "Neutral spine throughout: exact C13 fit and avoids repeated flexion. 'Osteoporosis Safe' is a condition-safety claim in the creator's title (we cannot change it): PT and legal to decide if we can list it as general fitness.",
+        "tags": {"age_groups_proposed": ["A40", "S60", "A18"], "movement_style": "STANDARD", "impact_level": "LOW", "has_jumps": false, "body_focus": ["CORE"], "position": ["FLOOR"], "support_needed": "NONE", "equipment": ["mat"], "floor_work": "yes", "chair_option": "no", "safety_flags_inferred": []},
+        "pending_view": ["technique", "production", "M1_mods (progression)", "M3", "M4", "M5", "M6"]
+      },
+      "alternate": {"id": "FPC0xK5TQoA", "title": "Best Pilates Core & Total Body Workout | Yoga Dose", "channel": "Yoga Dose", "min": 25.4},
+      "empty_reason": null
+    },
+    "A40-10": {
+      "primary": {
+        "id": "7SUQzX4djtc",
+        "title": "Low impact Cardio Workout / Beginners / CARDIO SIN SALTOS PARA PRINCIPIANTES",
+        "channel": "CARDIO DANCE WITH CLAU & PATY",
+        "min": 25.4,
+        "quality_score": 0.50,
+        "quality_subscores": {"credentials": 2, "technique": "pending_view", "modifications": "pending_view", "inclusivity": 3, "production": "pending_view", "claims": 4},
+        "quality_notes": "WEAK PICK. Only acceptable candidate (ka4tN6RJvgQ rejected). Bilingual title: spoken cueing may be Spanish or music-only; A7 English must be confirmed by viewing. If cueing is not English, leave the slot empty.",
+        "tags": {"age_groups_proposed": ["A40", "A18"], "movement_style": "STANDARD", "impact_level": "LOW", "has_jumps": false, "body_focus": ["CARDIO"], "position": ["STANDING"], "support_needed": "NONE", "equipment": [], "floor_work": "no", "chair_option": "no", "safety_flags_inferred": []},
+        "pending_view": ["A7_language", "technique", "production", "M1_mods", "M3", "M4", "M5", "M6"]
+      },
+      "alternate": null,
+      "alternate_note": "Only other candidate rejected (spot-reduction title).",
+      "empty_reason": null
+    },
+    "A18-01": {
+      "primary": {
+        "id": "NYrgex0VmiM",
+        "title": "15 min CARDIO PARTY HIIT WORKOUT | No Squats | High Impact + Low Impact Options (Pregnancy Friendly)",
+        "channel": "fitbymik",
+        "min": 15.9,
+        "quality_score": 0.56,
+        "quality_subscores": {"credentials": 2, "technique": "pending_view", "modifications": 4, "inclusivity": 4, "production": "pending_view", "claims": 3},
+        "quality_notes": "High- and low-impact options in title: exact slot fit. 'Pregnancy Friendly' is a population-safety claim outside our scope (no pregnancy profile): PT and legal. Channel uses an affiliate link on another video to an apparel brand that also sells supplements; check this description.",
+        "tags": {"age_groups_proposed": ["A18", "A40"], "movement_style": "STANDARD", "impact_level": "MODERATE", "has_jumps": true, "body_focus": ["CARDIO"], "position": ["STANDING"], "support_needed": "NONE", "equipment": [], "floor_work": "no", "chair_option": "no", "safety_flags_inferred": ["JUMPS_PLYOMETRIC (optional)", "HIGH_INTENSITY"]},
+        "pending_view": ["technique", "production", "M1_mods", "M3", "M4", "M5", "M6"]
+      },
+      "alternate": {"id": "uyxOhWTln_s", "title": "15 Minute High Intensity Cardio Workout (With Modifications)", "channel": "Juice & Toya", "min": 16.7},
+      "empty_reason": null
+    },
+    "A18-02": {
+      "primary": {
+        "id": "3oitzTfujXs",
+        "title": "15 MIN BEGINNER CARDIO WORKOUT (No Jumping, Small Space Friendly, No Equipment)",
+        "channel": "MadFit",
+        "min": 17.5,
+        "quality_score": 0.58,
+        "quality_subscores": {"credentials": 2, "technique": "pending_view", "modifications": "pending_view", "inclusivity": 4, "production": "pending_view", "claims": 4},
+        "quality_notes": "Beginner, no jumping, non-stop. Larger-body-friendly cueing (M20) can only be judged by viewing; low-impact-adaptive-specialist to check.",
+        "tags": {"age_groups_proposed": ["A18", "A40", "TEEN"], "movement_style": "COMFORT", "impact_level": "LOW", "has_jumps": false, "body_focus": ["CARDIO"], "position": ["STANDING"], "support_needed": "NONE", "equipment": [], "floor_work": "no", "chair_option": "no", "safety_flags_inferred": []},
+        "pending_view": ["technique", "production", "M1_mods", "M3", "M4", "M5", "M6", "M20 cues"]
+      },
+      "alternate": {"id": "JKJ4g42mY0A", "title": "Low Impact CARDIO (No Jumping, No Equipment Workout)", "channel": "Heather Robertson", "min": 25.7},
+      "empty_reason": null
+    },
+    "A18-03": {
+      "primary": {
+        "id": "BnolCvdbJ5A",
+        "title": "15 Minute Core Stability Workout   No Equipment",
+        "channel": "KoSer Fit",
+        "min": 14.8,
+        "quality_score": 0.58,
+        "quality_subscores": {"credentials": 2, "technique": "pending_view", "modifications": "pending_view", "inclusivity": 3, "production": "pending_view", "claims": 5},
+        "quality_notes": "Timestamps list dead bug, bear plank, glute bridge, bird dog, forearm plank: anti-movement led (C22). Also bicycle crunches (repeated flexion + rotation). Uploaded 2026-12-13, small unknown channel: no track record.",
+        "tags": {"age_groups_proposed": ["A18", "A40", "TEEN"], "movement_style": "STANDARD", "impact_level": "LOW", "has_jumps": "unknown", "body_focus": ["CORE"], "position": ["FLOOR"], "support_needed": "NONE", "equipment": ["mat"], "floor_work": "yes", "chair_option": "no", "safety_flags_inferred": ["SPINAL_FLEXION_REPEATED (bicycle crunches)", "CHECK_PLANK_HOLD_OVER_60S"]},
+        "pending_view": ["technique", "production", "M1_mods", "M3", "M4", "M5", "M6", "teen_screen if TEEN not NOT_RECOMMENDED"]
+      },
+      "alternate": {"id": "_K42-V9aQPQ", "title": "Beginners 10 Minute Core and Lower Body Workout | Day 1 | No Weight", "channel": "CoachDent", "min": 12.8},
+      "empty_reason": null
+    },
+    "A18-04": {
+      "primary": {
+        "id": "qRAxMcjEYd4",
+        "title": "10 Core Exercises Most People Skip (BUILD A CORE OF IRON)",
+        "channel": "Squat University",
+        "min": 19.1,
+        "quality_score": 0.75,
+        "quality_subscores": {"credentials": 5, "technique": "pending_view", "modifications": "pending_view", "inclusivity": 3, "production": "pending_view", "claims": 4},
+        "quality_notes": "Dr. Aaron Horschig (stated 'Dr.'; physical-therapy degree to verify). Stability and performance framing. May be an explainer, not a follow-along workout; Pallof/carries not confirmed. Book link (Amazon).",
+        "tags": {"age_groups_proposed": ["A18", "A40"], "movement_style": "STRENGTH", "impact_level": "LOW", "has_jumps": false, "body_focus": ["CORE"], "position": ["STANDING", "FLOOR"], "support_needed": "NONE", "equipment": ["unknown"], "floor_work": "unknown", "chair_option": "no", "safety_flags_inferred": ["CHECK_LOADED_TWIST"]},
+        "pending_view": ["technique", "production", "M1_mods", "M3", "M4", "M5", "M6", "follow-along format", "equipment"]
+      },
+      "alternate": {"id": "h7lh7cpm1vc", "title": "How to Build the Core for Back Pain | Full Workout", "channel": "Low Back Ability", "min": 19.7},
+      "alternate_note": "Backup has Pallof press and suitcase carry listed, but back-pain framing and L-sit / Garhammer raise: PT check if promoted.",
+      "empty_reason": null
+    },
+    "A18-05": {
+      "primary": {
+        "id": "8rbPbPHHn8I",
+        "title": "Lots of Lunges 20 Minute Leg Workout | Dumbbells + Bodyweight",
+        "channel": "Caroline Girvan",
+        "min": 25.5,
+        "quality_score": 0.75,
+        "quality_subscores": {"credentials": 3, "technique": "pending_view", "modifications": "pending_view", "inclusivity": 4, "production": "pending_view", "claims": 5},
+        "quality_notes": "Lunge variations with dumbbells; 'perfect form, depth and smoothness, not rushing'. L06/L07 fit; Bulgarian split squat not confirmed.",
+        "tags": {"age_groups_proposed": ["A18", "A40"], "movement_style": "STRENGTH", "impact_level": "LOW", "has_jumps": false, "body_focus": ["LEGS"], "position": ["STANDING"], "support_needed": "NONE", "equipment": ["dumbbells"], "floor_work": "no", "chair_option": "no", "safety_flags_inferred": ["BALANCE_DEMAND (split stance)"]},
+        "pending_view": ["technique", "production", "M1_mods", "M3", "M4", "M5", "M6"]
+      },
+      "alternate": {"id": "70Zd9yBQQig", "title": "20 Min LEG WORKOUT | Bulgarian Split Squats / Lunges - Lower Body", "channel": "Caroline Girvan", "min": 24.0},
+      "empty_reason": null
+    },
+    "A18-06": {
+      "primary": {
+        "id": "_2Ht_ECaqNU",
+        "title": "20 minute lower body agility & plyo workout - equipment free!",
+        "channel": "Ellie Daniels",
+        "min": 21.3,
+        "quality_score": 0.58,
+        "quality_subscores": {"credentials": 2, "technique": "pending_view", "modifications": "pending_view", "inclusivity": 3, "production": "pending_view", "claims": 5},
+        "quality_notes": "CONDITIONAL. Burpee bounds, split squat jumps, lateral bounds, high knees. Low-impact swaps are required for STANDARD (M1) and are not mentioned: if not shown on screen, reject and leave the slot empty.",
+        "tags": {"age_groups_proposed": ["A18"], "movement_style": "STANDARD", "impact_level": "HIGH", "has_jumps": true, "body_focus": ["LEGS", "CARDIO"], "position": ["STANDING"], "support_needed": "NONE", "equipment": [], "floor_work": "unknown", "chair_option": "no", "safety_flags_inferred": ["JUMPS_PLYOMETRIC", "HIGH_INTENSITY"]},
+        "pending_view": ["M1_mods (low-impact swaps, blocking)", "technique", "production", "M3", "M4", "M5", "M6"]
+      },
+      "alternate": null,
+      "alternate_note": "sPA3OVv50EE does not match the plyometric slot type.",
+      "empty_reason": null
+    },
+    "A18-07": {
+      "primary": {
+        "id": "LYU7baSC49Q",
+        "title": "40 Min Full Body Strength Workout (Dumbbells at Home)",
+        "channel": "TIFF x DAN",
+        "min": 40.6,
+        "quality_score": 0.67,
+        "quality_subscores": {"credentials": 3, "technique": "pending_view", "modifications": "pending_view", "inclusivity": 4, "production": "pending_view", "claims": 4},
+        "quality_notes": "Compound combos, strength blocks, abs block, timed complexes. Chosen over Qwy_YdZNAM4 (afterburn claim). App promotion.",
+        "tags": {"age_groups_proposed": ["A18", "A40"], "movement_style": "STRENGTH", "impact_level": "LOW", "has_jumps": "unknown", "body_focus": ["FULL"], "position": ["STANDING", "FLOOR"], "support_needed": "NONE", "equipment": ["dumbbells", "mat"], "floor_work": "yes", "chair_option": "no", "safety_flags_inferred": ["CHECK_LOADED_HIP_HINGE", "CHECK_OVERHEAD_LOAD", "CHECK_SPINAL_FLEXION_REPEATED (abs block)"]},
+        "pending_view": ["technique", "production", "M1_mods", "M3", "M4", "M5", "M6", "has_jumps"]
+      },
+      "alternate": {"id": "bQSgG9wuc8Y", "title": "40-minute NO REPEAT Full Body Strength Training with Dumbbells", "channel": "Kaleigh Cohen Strength", "min": 43.6},
+      "empty_reason": null
+    },
+    "A18-08": {
+      "primary": {
+        "id": "sjGmIChtuAE",
+        "title": "25 MIN CALISHTENICS Full Body Workout (All Levels) - Bodyweight Only, No Equipment",
+        "channel": "growingannanas",
+        "min": 28.7,
+        "quality_score": 0.58,
+        "quality_subscores": {"credentials": 2, "technique": "pending_view", "modifications": "pending_view", "inclusivity": 4, "production": "pending_view", "claims": 4},
+        "quality_notes": "All levels, no jumping. Title spelling 'CALISHTENICS' is the creator's; stored as served (M7). Slot asks for a pull pattern: unlikely without equipment in any candidate. App quiz funnel in description.",
+        "tags": {"age_groups_proposed": ["A18", "A40", "TEEN"], "movement_style": "STANDARD", "impact_level": "LOW", "has_jumps": false, "body_focus": ["FULL"], "position": ["FLOOR", "STANDING"], "support_needed": "NONE", "equipment": [], "floor_work": "yes", "chair_option": "no", "safety_flags_inferred": ["WRIST_LOAD"]},
+        "pending_view": ["technique", "production", "M1_mods", "M3", "M4", "M5", "M6", "pull pattern present"]
+      },
+      "alternate": {"id": "MQ4W0cJzp34", "title": "25 MIN Full Body Calisthenics Workout | No Equipment Strength & Burn", "channel": "ArielYu_Fit", "min": 26.4},
+      "empty_reason": null
+    },
+    "A18-09": {
+      "primary": {
+        "id": "9qqnYOcSpY8",
+        "title": "Full Body Mini RESISTANCE BAND Workout",
+        "channel": "Heather Robertson",
+        "min": 25.7,
+        "quality_score": 0.75,
+        "quality_subscores": {"credentials": 3, "technique": "pending_view", "modifications": "pending_view", "inclusivity": 4, "production": "pending_view", "claims": 5},
+        "quality_notes": "Lower, upper, then ab block with one mini loop band. COMFORT style: check for jumps and floor ab work.",
+        "tags": {"age_groups_proposed": ["A18", "A40"], "movement_style": "COMFORT", "impact_level": "LOW", "has_jumps": "unknown", "body_focus": ["FULL"], "position": ["STANDING", "FLOOR"], "support_needed": "NONE", "equipment": ["mini_band"], "floor_work": "unknown", "chair_option": "no", "safety_flags_inferred": ["CHECK_SPINAL_FLEXION_REPEATED (ab block)"]},
+        "pending_view": ["technique", "production", "M1_mods", "M3", "M4", "M5", "M6", "has_jumps", "position"]
+      },
+      "alternate": {"id": "sTueHjRCMaQ", "title": "20 Min FULL BODY RESISTANCE BAND WORKOUT | Follow Along", "channel": "Tom Peto Training", "min": 21.4},
+      "empty_reason": null
+    },
+    "A18-10": {
+      "primary": {
+        "id": "IemOaCINH6I",
+        "title": "30 Min Best Full Body Yoga Flow | Yoga For All Levels",
+        "channel": "Charlie Follows",
+        "min": 31.0,
+        "quality_score": 0.83,
+        "quality_subscores": {"credentials": 4, "technique": "pending_view", "modifications": "pending_view", "inclusivity": 4, "production": "pending_view", "claims": 5},
+        "quality_notes": "Registered yoga teacher, 500+ h training (stated). All levels. Uploaded 2026-11-22.",
+        "tags": {"age_groups_proposed": ["A18", "A40", "TEEN"], "movement_style": "STANDARD", "impact_level": "LOW", "has_jumps": false, "body_focus": ["MOBILITY"], "position": ["FLOOR", "STANDING"], "support_needed": "NONE", "equipment": ["mat"], "floor_work": "yes", "chair_option": "no", "safety_flags_inferred": ["CHECK_INVERSION", "WRIST_LOAD"]},
+        "pending_view": ["technique", "production", "M1_mods", "M3", "M4", "M5", "M6"]
+      },
+      "alternate": {"id": "WltkvVB_lfM", "title": "Power And Balance | 30-Minute Yoga Practice", "channel": "Yoga With Adriene", "min": 29.8},
+      "empty_reason": null
+    },
+    "A18-11": {
+      "primary": {
+        "id": "alLO7fitqIk",
+        "title": "Flexibility Workout for Wheelchair Users | Seated Stretching Routine for Mobility & Range of Motion",
+        "channel": "National Center on Health, Physical Activity and Disability (NCHPAD)",
+        "min": 15.9,
+        "quality_score": 0.92,
+        "quality_subscores": {"credentials": 5, "technique": "pending_view", "modifications": "pending_view", "inclusivity": 5, "production": "pending_view", "claims": 4},
+        "quality_notes": "Exercise physiologist at NCHPAD with participants who use wheelchairs: best-credentialed pick in the batch. Mentions spinal cord injury: condition context, PT to confirm it reads as general fitness.",
+        "tags": {"age_groups_proposed": ["A18", "A40", "S60", "TEEN"], "movement_style": "COMFORT", "impact_level": "LOW", "has_jumps": false, "body_focus": ["MOBILITY", "UPPER"], "position": ["SEATED_WHEELCHAIR"], "support_needed": "NONE", "equipment": ["wheelchair_or_chair"], "floor_work": "no", "chair_option": "yes", "wheelchair_accessible": true, "safety_flags_inferred": []},
+        "pending_view": ["technique", "production", "M1_mods", "M3", "M4", "M5", "M6"]
+      },
+      "alternate": {"id": "_U-aDcpyplU", "title": "Move More Every Day – Wheelchair Yoga for Energy and Circulation with Sherry Zak Morris, C-IAYT", "channel": "Yoga Vista", "min": 14.3},
+      "empty_reason": null
+    },
+    "A18-12": {
+      "primary": {
+        "id": "IBUwgLEKeUc",
+        "title": "Train Like an Athlete: 5 Single Leg Exercises for Strength & Balance",
+        "channel": "Jason and Lauren",
+        "min": 15.7,
+        "quality_score": 0.67,
+        "quality_subscores": {"credentials": 3, "technique": "pending_view", "modifications": "pending_view", "inclusivity": 4, "production": "pending_view", "claims": 4},
+        "quality_notes": "B12 fit. 'Walk you through' suggests teaching format, may not be follow-along.",
+        "tags": {"age_groups_proposed": ["A18", "A40", "TEEN"], "movement_style": "STANDARD", "impact_level": "LOW", "has_jumps": "unknown", "body_focus": ["BALANCE", "LEGS"], "position": ["STANDING"], "support_needed": "NONE", "equipment": ["unknown"], "floor_work": "no", "chair_option": "no", "safety_flags_inferred": ["BALANCE_DEMAND"]},
+        "pending_view": ["technique", "production", "M1_mods", "M3", "M4", "M5", "M6", "follow-along format", "has_jumps"]
+      },
+      "alternate": {"id": "BMYZ8GkQnxI", "title": "Single Leg Strength and Balance Workout // Follow Along // No Talking", "channel": "Move With Mike (formerly EDR Fitness)", "min": 15.9},
+      "alternate_note": "Backup has no spoken cueing; Cossack squats and shrimp deadlifts are advanced.",
+      "empty_reason": null
+    },
+    "UP-01": {
+      "primary": {
+        "id": "CLT0uDPsEQo",
+        "title": "10 minute UPPER BODY seated workout (with dumbbells) | DAY 5 - MOVE CHALLENGE.. Ashley Freeman",
+        "channel": "Ashley Freeman",
+        "min": 11.5,
+        "quality_score": 0.75,
+        "quality_subscores": {"credentials": 3, "technique": "pending_view", "modifications": "pending_view", "inclusivity": 4, "production": "pending_view", "claims": 5},
+        "quality_notes": "Seated, light dumbbells, upper body: U6/U2 fit. Not senior-specific (part of a general 10-day challenge); S60 suitability for active-aging-specialist.",
+        "tags": {"age_groups_proposed": ["S60", "A40", "A18"], "movement_style": "COMFORT", "impact_level": "LOW", "has_jumps": false, "body_focus": ["UPPER"], "position": ["SEATED"], "support_needed": "CHAIR", "equipment": ["chair", "dumbbells_light"], "floor_work": "no", "chair_option": "yes", "safety_flags_inferred": ["CHECK_OVERHEAD_LOAD"]},
+        "pending_view": ["technique", "production", "M1_mods", "M3", "M4", "M5", "M6"]
+      },
+      "alternate": {"id": "5rUb3ythzIY", "title": "10 Minute Seated Strength Training With Dumbbells Weights Over 50!", "channel": "fabulous50s", "min": 10.7},
+      "empty_reason": null
+    },
+    "UP-02": {
+      "primary": {
+        "id": "eiMOxvZKyvM",
+        "title": "10 Minute Push-Up Progression Workout [Beginner Strength Training]",
+        "channel": "Juice & Toya",
+        "min": 12.2,
+        "quality_score": 0.81,
+        "quality_subscores": {"credentials": 3, "technique": "pending_view", "modifications": 4, "inclusivity": 5, "production": "pending_view", "claims": 5},
+        "quality_notes": "Made for people who struggle with push-ups; 8 progression exercises. Wall/incline/knee steps of U1 ladder to confirm.",
+        "tags": {"age_groups_proposed": ["A18", "A40", "TEEN"], "movement_style": "STRENGTH", "impact_level": "LOW", "has_jumps": false, "body_focus": ["UPPER", "CORE"], "position": ["FLOOR", "STANDING"], "support_needed": "unknown", "equipment": ["mat"], "floor_work": "yes", "chair_option": "no", "safety_flags_inferred": ["WRIST_LOAD"]},
+        "pending_view": ["technique", "production", "M1_mods", "M3", "M4", "M5", "M6", "U1 ladder steps"]
+      },
+      "alternate": {"id": "zkU6Ok44_CI", "title": "You CAN do pushups, my friend! (2022 Version)", "channel": "Hybrid Calisthenics", "min": 10.7},
+      "empty_reason": null
+    },
+    "UP-03": {
+      "primary": {
+        "id": "JZPzynsdYCE",
+        "title": "20 Minute Dumbbell Upper Body Circuit Workout | Caroline Girvan",
+        "channel": "Caroline Girvan",
+        "min": 24.9,
+        "quality_score": 0.75,
+        "quality_subscores": {"credentials": 3, "technique": "pending_view", "modifications": "pending_view", "inclusivity": 4, "production": "pending_view", "claims": 5},
+        "quality_notes": "Back, shoulders, chest, arms; slow and controlled. Not beginner-labelled; little spoken cueing expected.",
+        "tags": {"age_groups_proposed": ["A40", "A18"], "movement_style": "STRENGTH", "impact_level": "LOW", "has_jumps": false, "body_focus": ["UPPER", "BACK"], "position": ["STANDING", "FLOOR"], "support_needed": "NONE", "equipment": ["dumbbells", "mat"], "floor_work": "unknown", "chair_option": "no", "safety_flags_inferred": ["CHECK_OVERHEAD_LOAD"]},
+        "pending_view": ["technique", "production", "M1_mods", "M3", "M4", "M5", "M6", "position"]
+      },
+      "alternate": {"id": "sAhnS8sQJkA", "title": "25 Minute Upper Body Workout [Strength Training]", "channel": "Juice & Toya", "min": 27.0},
+      "empty_reason": null
+    },
+    "BK-01": {
+      "primary": {
+        "id": "_ZA3DwNO0KQ",
+        "title": "5 Exercises to Fix Bad Posture | Gentle Stretches for Seniors",
+        "channel": "Yes2Next",
+        "min": 14.0,
+        "quality_score": 0.58,
+        "quality_subscores": {"credentials": 3, "technique": "pending_view", "modifications": "pending_view", "inclusivity": 4, "production": "pending_view", "claims": 3},
+        "quality_notes": "Chair or standing (stated). 'Fix bad posture' and 'reduce pain' are claims; BACK CARE video needs PT review per plan.",
+        "tags": {"age_groups_proposed": ["S60", "A40"], "movement_style": "COMFORT", "impact_level": "LOW", "has_jumps": false, "body_focus": ["BACK", "MOBILITY"], "position": ["SEATED", "STANDING"], "support_needed": "CHAIR", "support_optional": true, "equipment": ["chair"], "floor_work": "no", "chair_option": "yes", "safety_flags_inferred": ["BACK_CARE"]},
+        "pending_view": ["technique", "production", "M1_mods", "M3", "M4", "M5", "M6"]
+      },
+      "alternate": {"id": "NIrqQPiHxFs", "title": "Posture Exercises For Seniors | Improve Your Posture", "channel": "More Life Health Seniors", "min": 11.7},
+      "empty_reason": null
+    },
+    "BK-02": {
+      "primary": {
+        "id": "1hQ9t3rPbTw",
+        "title": "10 Best Resistance Band Back Exercises - NO ATTACHING BANDS  - Upper Back to Lower Back",
+        "channel": "ACHV PEAK",
+        "min": 16.7,
+        "quality_score": 0.50,
+        "quality_subscores": {"credentials": 2, "technique": "pending_view", "modifications": "pending_view", "inclusivity": 3, "production": "pending_view", "claims": 4},
+        "quality_notes": "WEAK PICK, only on-type candidate. Band back exercises, no anchor needed (B1k fit). Channel sells its own bands (product pitch, legal step 5). May be an exercise list, not a follow-along.",
+        "tags": {"age_groups_proposed": ["A40", "A18"], "movement_style": "STRENGTH", "impact_level": "LOW", "has_jumps": false, "body_focus": ["BACK"], "position": ["STANDING"], "support_needed": "NONE", "equipment": ["resistance_band"], "floor_work": "unknown", "chair_option": "no", "safety_flags_inferred": ["CHECK_LOADED_HIP_HINGE (lower back exercises)"]},
+        "pending_view": ["technique", "production", "M1_mods", "M3", "M4", "M5", "M6", "follow-along format"]
+      },
+      "alternate": null,
+      "alternate_note": "dcKwz_C8pkg is a bodyweight full-body video, not band rows.",
+      "empty_reason": null
+    },
+    "BK-03": {
+      "primary": null,
+      "alternate": null,
+      "empty_reason": "Only candidate NkP6mMW8J4c is rejected: title 'GET A V SHAPE BACK' (appearance framing) and description 'Lose fat' = TEEN EXCLUDE; also needs a bar. Re-search with youth/technique wording, e.g. 'hip hinge dowel drill tutorial physical therapist' and 'band row technique beginners'."
+    }
+  }
+}
