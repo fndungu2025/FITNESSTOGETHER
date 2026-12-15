@@ -1,0 +1,26 @@
+{
+  "name": "fitnesstogether",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "FitnessTogether workout finder and owner Agent Console (static Vite site + Netlify Functions).",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "dev": "netlify dev",
+    "build": "node scripts/build-agents.mjs && vite build",
+    "build:agents": "node scripts/build-agents.mjs",
+    "preview": "vite preview",
+    "test": "node --test tests/"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "latest",
+    "@supabase/supabase-js": "latest",
+    "diff": "latest",
+    "vite": "latest"
+  },
+  "devDependencies": {
+    "netlify-cli": "latest"
+  }
+}
