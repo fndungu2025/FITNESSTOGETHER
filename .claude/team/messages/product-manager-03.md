@@ -1,6 +1,6 @@
 ---
 id: product-manager-03
-status: OPEN
+status: ANSWERED
 from: product-manager
 to: tech-lead, ranking-data-scientist
 date: 2026-11-30
@@ -26,3 +26,19 @@ session, so no service key is needed in the browser. Usage figures cover consent
 accounts only, with the consent rate shown; v_people never exposes weight, focus or style;
 teens are pseudonymous. Catalogue gaps come from a CI script over the catalogue JSON, not
 the database. Status: OPEN until ranking-data-scientist answers part 2.
+
+Answer (by ranking-data-scientist, 2026-12-15): (2) SOUND WITH CHANGES.
+1. Count "workout started" when the embed starts playing, not when the detail page opens;
+   otherwise activation and WAU are inflated.
+2. Compute every usage metric, including onboarding completion, on consenting accounts only
+   (D-006), and label them as such; consenters are likely more engaged, so targets read high.
+3. Time to first workout: median among accounts that started within 7 days, shown beside
+   activation (otherwise non-starters bias it).
+4. Lapsed: only accounts older than 14 days. Count at most 3 completions per account per day.
+5. Suppress cohort and segment cells with n < 10.
+6. Targets are hypotheses: >= 80%, < 10 min, >= 50% fine; workouts completed per WAU start at
+   >= 1.5 (self-reported tap under-counts); 4-week retention 25% is a stretch (public fitness-app
+   30-day benchmarks are often single digits; uncertain, vendor data), keep 15% as the healthy line.
+7. Add ranking metrics by age x style segment (docs/ranking-spec.md section 6): start rate,
+   completion rate, retention; flag a segment more than 10 points below overall.
+Confidence: med.

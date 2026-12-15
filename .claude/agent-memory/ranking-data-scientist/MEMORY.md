@@ -4,7 +4,9 @@ Private, durable memory for the ranking-data-scientist agent. Only this agent ed
 Keep under 200 lines; update or remove outdated lines. No personal data about app users.
 
 ## Owner preferences
-- Privacy first: ranking runs in the browser; choices stay on the device; no BMI (project-brief).
+- Ranking still runs in the browser, but D-005/D-006 (2026-11-30): accounts exist; usage events
+  tied to account only with separate opt-in consent. Weight range stays on device only; no BMI.
+- D-004: teens never asked weight; teen ranking never reads it.
 
 ## Decisions I was part of
 - 2026-11-30 M-004 (from PT): I SUPPORTED hiding floor CORE videos by default for S60 + COMFORT
@@ -14,14 +16,18 @@ Keep under 200 lines; update or remove outdated lines. No personal data about ap
   stays hidden + catalogue gap. PM set M-004 ANSWERED. Owner approval + decisions.md entry pending.
   PM wants section 5 split: SAFETY EXCLUSIONS vs PREFERENCE DOWN-RANKING.
 
-## My working spec (draft, proposed in M-001 reply, not yet adopted)
-- Stages: (a) safety gates, (b) weighted score, (c) diversity re-rank.
-- Weights: age 0.30 (REC 1, OK_WITH_MODS 0.5), impact 0.25, focus 0.25 (primary 1, secondary
-  0.5), quality 0.10, freshness 0.05, variety 0.05. Tune on expert-labelled sets.
-- NOT_RECOMMENDED for age -> separate "Not suggested for your age" section, not main list.
-- Weight range: +0.05 to LOW impact only, capped; never filters; never in "Why this?".
-- Diversity: max 2 in a row same creator or same primary focus + position.
-- Metrics: coverage + nDCG@10 on 12 age x style segments; online metrics opt-in, aggregated.
+## Ranking spec v0.1 (docs/ranking-spec.md, written 2026-12-15, answers tech-lead-01)
+- rank(profile, catalogue, now) -> {results, notSuggested, hiddenFloorCount, gaps}. Profile gets
+  boolean joint_friendly (device-computed), never the weight range.
+- Gates: G1 TEEN excl (teen_screen!=PASS or banned_phrase) > G2 D-003 floor-core hide
+  (CORE anywhere in focus; alt badge or gap) > G3 PT flag caps -> NR to notSuggested > G4 COMFORT+HIGH tier 1.
+- Score: 0.30 age, 0.25 style (0.5 impact_fit table + 0.5 style tag), 0.25 focus, 0.15 quality,
+  0.05 freshness (half-life 180 d). Adj: joint +0.03 (LOW, not floor), S60+COMFORT supported
+  balance +0.05, floor core -0.15, banned phrase adults -0.10. Order tier, score 6dp, id.
+- Diversity: max 2 in a row per creator or (focus0,pos0,impact); window 0.10.
+- Fixtures E1-E9; scratch impl only (not in repo). Variety weight 0 until history exists.
+- Metrics answer (product-manager-03): start on play, consenting only, n<10 suppressed,
+  completed/WAU >= 1.5, retention 25% stretch / 15% healthy.
 
 ## Facts I verified (with source and date)
 - PT (M-002, 2026-11-30): LOADED_SPINAL_FLEXION / LOADED_TWIST = NOT_RECOMMENDED for all S60;
@@ -31,6 +37,6 @@ Keep under 200 lines; update or remove outdated lines. No personal data about ap
 ## Open questions / follow-ups
 - ranking-data-scientist-01 -> content-curator: quality_score rubric, alternative_id,
   published_date; count of S60+COMFORT floor core videos without alternative.
-- Still to do: reference JS implementation + unit tests with tech-lead; ask legal about
-  opt-in online metrics.
+- PT to confirm G2 scope and -0.15 penalty; tech-lead to build production rank + tests from E1-E9.
+- Need expert-labelled sets per segment before tuning constants.
 - Message ids: my next file is ranking-data-scientist-02.
