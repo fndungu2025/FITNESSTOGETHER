@@ -142,7 +142,12 @@ access token and role on each request.
 - Event tracking added where the story affects a metric above.
 
 
-## Build plan: login (D-007), not started
+## Build plan: login (D-007)
+Status 2026-12-15: Supabase project `fitnesstogether` created (ref `bvfinlifuwmonxuuombm`,
+us-east-1, URL https://bvfinlifuwmonxuuombm.supabase.co) and migration `profiles_roles`
+applied (steps 1 partly and 3 partly done). Security advisor: 2 expected warnings
+(`is_super_admin`, `delete_my_account` callable by signed-in users, by design). Still to do by
+the owner: Auth URL settings, Google OAuth client, promote own account to super_admin, MFA.
 Order when building starts (do not build before the owner says go):
 1. Create the Supabase project (US region); Auth settings: email confirmation on, leaked-
    password protection on, min password length 10, custom SMTP before launch.

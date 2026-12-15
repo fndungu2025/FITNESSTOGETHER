@@ -9,3 +9,6 @@ Private, durable memory. Keep it short; newest first.
   are from the official docs search. Re-verify dashboard steps when a project exists.
 - Open: login replaces the passwordless plan in ROADMAP; mvp-flow S1-S3 screens still need
   the ux designer's update (message supabase-auth-engineer-01).
+- 2026-12-15: Project `fitnesstogether` (ref bvfinlifuwmonxuuombm, us-east-1) created by the
+  coordinator; migration profiles_roles applied. Advisor lint 0029 on is_super_admin and
+  delete_my_account is intended. Owner still to do: URL config, Google provider, promote self.
