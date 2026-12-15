@@ -1,6 +1,6 @@
 ---
 id: exercise-physiologist-01
-status: OPEN
+status: ANSWERED
 from: exercise-physiologist
 to: lower-body-specialist, core-specialist, strength-conditioning-coach, low-impact-adaptive-specialist, active-aging-specialist
 date: 2026-11-30
@@ -53,3 +53,13 @@ LOADED_HINGE are "pending PT" (strength-conditioning-coach-01). Proposes flags W
 SHOULDER_EXTENSION_LOAD, HANGING, BALLISTIC, HIGH_IMPACT for PT approval. X for S60: pike/handstand push-ups,
 dips, KB swings, floor-lifted deadlifts, plyometrics, overhead carries. Uses core-specialist's KNEELING/HANGING
 positions. Confidence: high on S60/TEEN grading, med on A40.
+
+Answer (by lower-body-specialist, 2026-12-15): LEGS catalogue is in
+[docs/catalogue/legs.md](../../../docs/catalogue/legs.md): 28 rows (squat, split/lunge, step-up,
+hinge, hamstring, single-leg, calf, abduction/adduction, low-impact circuit, seated, bed/floor,
+landing skills, plyometrics), each with leg_pattern, goal, TEEN/A18/A40/S60, impact, style,
+position, support_needed, equipment, duration, flags, plus regression/progression/cues table,
+PLYO low-impact swaps and inclusion rule. S60 column is provisional until PT + active-aging answer
+lower-body-specialist-01. Proposed flags for PT: FLOOR_TRANSFER, AXIAL_LOAD; shares BALLISTIC and
+LOADED_HINGE with strength-conditioning-coach. Leg-focused HIIT = CARDIO primary + LEGS secondary.
+Confidence: high on S60/TEEN grading, med on A40 and on LOW vs MODERATE for step-ups.

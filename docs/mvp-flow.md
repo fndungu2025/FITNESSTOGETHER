@@ -54,11 +54,14 @@ line and in S7b. Details under S5 and S7b.
 - AC: both links open readable pages without signing in.
 
 ### S1 Sign-up (one screen, 3 fields)
-Fields, in order:
-1. **Email** (`type=email`, `autocomplete=email`, visible label).
-2. **Birth month and year**: two native selects, labelled "Month" and "Year" inside a
+Fields, in order (age first: legal-compliance-advisor, product-manager-02, BLOCKING; the
+email field must not be shown or collected until the age check passes, so no under-13
+email is ever entered — COPPA):
+1. **Birth month and year**: two native selects, labelled "Month" and "Year" inside a
    fieldset with legend "When were you born?". Both start at "Select" with no default, no
-   hint about age limits, no pre-filled year.
+   hint about age limits, no pre-filled year. "Continue" checks the age on the device;
+   under 13 goes to S1b without showing the email field.
+2. **Email** (`type=email`, `autocomplete=email`, visible label), shown only after step 1.
 3. **Agreements** (fieldset "Agreements"):
    - Required checkbox, unticked: "I agree to the [Terms of use] and have read the
      [Privacy notice]."

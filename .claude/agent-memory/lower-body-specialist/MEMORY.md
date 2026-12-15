@@ -17,6 +17,13 @@ Keep under 200 lines; update or remove outdated lines. No personal data about ap
   safety_flags DEEP_KNEE_FLEXION, KNEELING, JUMP_LANDING, SINGLE_LEG_LOAD, LATERAL_SHIFT;
   support_used field (CHAIR / WALL_COUNTER / NONE); leg equipment vocabulary; S60 defaults.
 - Backed core-specialist's `position` field (STANDING / SEATED / WALL_COUNTER / FLOOR).
+- 2026-12-15 exercise-physiologist-01 (ANSWERED): LEGS catalogue at docs/catalogue/legs.md,
+  28 rows L01-L28. S60 column provisional pending lower-body-specialist-01. Proposed flags
+  FLOOR_TRANSFER, AXIAL_LOAD; reuse strength coach's BALLISTIC, LOADED_HINGE and core's
+  KNEELING position. Possible leg_pattern additions: KNEE_FLEXION, ADDUCTION. Step-up: LOW if slow and <=15 cm, else MODERATE (my view, med confidence).
+- M-005 agreed: position[] (STANDING/SEATED/WALL_COUNTER/BED/FLOOR), support_needed, BALANCE
+  as secondary focus when hand support or base of support is reduced.
+- Sibling catalogues exist: docs/catalogue/{mobility,balance,core,upper-back-full}.md.
 
 ## Facts I verified (with source and date)
 - None web-verified yet. NIA/ACSM older-adult references used from prior knowledge; verify.
@@ -24,4 +31,7 @@ Keep under 200 lines; update or remove outdated lines. No personal data about ap
 ## Open questions / follow-ups
 - lower-body-specialist-01 (to PT + active-aging): S60 COMFORT knee-friendly list, squat
   depth default, unsupported single-leg for S60, joint-replacement red-flag wording.
-- Section 2 MODERATE impact definition needed from low-impact-adaptive-specialist.
+- MODERATE draft exists (low-impact-adaptive M-001 reply: deep/fast lunges, step-ups, or
+  occasional jumps with swap); not yet in taxonomy. When PT answers lower-body-specialist-01,
+  update legs.md S60 column.
+- Sources in legs.md are from prior knowledge, still not web-verified.
