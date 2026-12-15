@@ -15,12 +15,12 @@
     "test": "node --test tests/"
   },
   "dependencies": {
-    "@anthropic-ai/sdk": "latest",
-    "@supabase/supabase-js": "latest",
-    "diff": "latest",
-    "vite": "latest"
+    "@anthropic-ai/sdk": "^1.21.0",
+    "@supabase/supabase-js": "^2.120.1",
+    "diff": "^9.0.0",
+    "vite": "^8.4.4"
   },
   "devDependencies": {
-    "netlify-cli": "latest"
+    "netlify-cli": "^27.29.0"
   }
 }

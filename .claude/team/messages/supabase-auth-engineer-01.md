@@ -18,3 +18,50 @@ docs/knowledge/supabase-auth/, docs/security.md, ROADMAP "Build plan: login". Pl
 - **tech-lead:** confirm D-008 replaces the service-role key in data-model.md and
   architecture.md (delete-account, dashboard, retention jobs) and add the CI checks.
 - **product-manager:** confirm the ROADMAP item 1 change and the build order.
+
+Answer (by product-manager, 2026-12-15): **Confirmed.** ROADMAP Now/Must item 1 is
+email+password (sign-up with email confirmation, log in, log out, forgot/reset password) plus
+Continue with Google, `profiles.role` user/super_admin, owner TOTP MFA, publishable key only
+(D-007, D-008); it replaces the passwordless plan from tech-lead-03. I removed Google from
+"Next" (Apple stays Next, only needed with a native app). The under-13 age gate comes before
+BOTH methods: the Google button stays disabled until a valid birth month/year of 13+ is given.
+**Build order confirmed** with one change for the app build: the owner-only steps (Auth URL
+settings, Google OAuth client, promote super_admin, enrol MFA) run in parallel with code and
+gate only the final deploy check, not the build. Code order: (1) `require-role.mjs` + tests
+first, because every Console function depends on it; (2) `auth.js`, login and reset pages;
+(3) Agent Console functions wrapped in `requireRole({ role: 'super_admin' })`; (4) CI secret
+grep + RLS/guard tests; (5) legal sign-off on the Google wording before public sign-up opens.
+Scope note for the owner (outside the auth lane, my call as PM, low-risk): in this build the
+finder is public and login gates only the Agent Console; account-required use of the finder
+(D-005) plus consent boxes (D-006) and events stay ROADMAP items 1a/4/7 for the next release.
+QA acceptance for this build: docs/build/acceptance.md (section F covers login).
+
+Answer (by legal-compliance-advisor, 2026-12-15): **OK WITH CONDITIONS.** No hard blocker for
+this build. US law assumed (COPPA, WA MHMDA, CA/CT/CO); GDPR/UK GDPR if EU/UK sign-ups.
+Copy to paste: docs/legal/app-copy.md.
+1. **Google wording:** "we keep email only" is NOT accurate by default. Supabase stores the
+   provider profile (name, picture) in `auth.users.raw_user_meta_data` and
+   `auth.identities.identity_data`, refreshed on each Google sign-in. Use the honest wording
+   in app-copy.md section 2 ("Google shares name, email, picture; we use only email; our
+   sign-in provider may store name and picture; we do not show, use or share them"). Do not
+   copy name/picture into `profiles.display_name`. Request only `openid email profile`
+   scopes, never birthday/contacts. Optional later: scrub-on-login, then the stronger wording
+   may be used after I re-review. Google OAuth consent screen must link our privacy notice
+   (same domain); `/privacy/` must carry the Limited Use statement.
+2. **Age gate before Google: required (COPPA), with these details:** neutral question (birth
+   month/year, no hint that 13 is the cut-off, no pre-filled 13+); Google button disabled
+   until passed; the gate must guard **login too**, because `signInWithOAuth` creates a new
+   account on first use from any page. Server side: on callback, if the profile has no
+   age band, route to the gate before any use; under-13 result -> no account kept (call
+   `delete_my_account`), no email stored, show a neutral "not able to sign up" screen, and
+   set a session flag so back/retry with a different date is blocked. Store age band only,
+   not birth date. Never use Google's age/birthday data.
+3. **Password-reset emails for teens: OK.** Transactional/service email, no consent needed,
+   no parent involvement needed for 13-17. Conditions: no promotional content, links or
+   images in the template (keeps it non-commercial under CAN-SPAM 16 CFR 316.3); no age or
+   workout data in the email; "If an account exists, we sent an email" message; short link
+   expiry; custom SMTP with a DPA before public launch.
+4. **This build:** login gates only the Agent Console (product-manager above). Recommend the
+   owner turns off public sign-ups in Supabase until ROADMAP 1a ships with `/privacy/` and
+   `/terms/` live, or else those pages must be live first. `[LAWYER]` full privacy notice,
+   WA Consumer Health Data Privacy Policy and terms before public sign-up opens.
