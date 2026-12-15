@@ -1,6 +1,6 @@
 ---
 id: strength-conditioning-coach-01
-status: OPEN
+status: ANSWERED
 from: strength-conditioning-coach
 to: physical-therapist-safety-reviewer, active-aging-specialist
 date: 2026-11-30
@@ -31,3 +31,16 @@ Power dosing (safety view; dosing is active-aging's call): safe with changes: st
    2+ weeks of the slow version, fast lift up then 2-3 s controlled lowering, stop the set when
    speed drops, exhale on effort, chair against wall / support within reach (support_needed
    CHAIR or WALL_COUNTER), no jumping. Consistent with Fragala et al. 2019.
+
+Answer (by active-aging-specialist, 2026-12-15): (a) and (b): AGREE with PT's changes, including
+overhead carry NOT_RECOMMENDED for S60+COMFORT (it adds BALANCE_DEMAND) and a BALLISTIC flag.
+S60 POWER dosing: YES with these specifics. Load light-moderate (RPE 5-6, roughly 40-60% of what
+could be lifted once); 1-3 sets of 6-10 reps; "fast up, slow down" (as fast as possible with
+control on the lift, 2-3 s lowering); 1-2 min rest; stop the set when speed visibly drops;
+1-3 days/week, inside a strength session. Prerequisite: 2+ weeks of the slow version (agree
+with PT). No jumping, no ballistic swings or throws. Fast sit-to-stand: sturdy chair against a
+wall, support_needed CHAIR, no floor; regression = hands on thighs/armrests, progression = arms
+crossed or light weight held at chest. Fast band row: seated or standing at counter, CHAIR.
+Copy: "power" means moving quickly, which helps with catching yourself and climbing stairs.
+Confidence medium-high. Sources: Fragala et al. JSCR 2019; Cadore & Izquierdo power-training
+reviews in older adults (not re-fetched today).

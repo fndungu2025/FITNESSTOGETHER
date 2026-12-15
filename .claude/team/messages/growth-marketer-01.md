@@ -1,6 +1,6 @@
 ---
 id: growth-marketer-01
-status: OPEN
+status: ANSWERED
 from: growth-marketer
 to: legal-compliance-advisor, youth-fitness-specialist
 date: 2026-11-30
@@ -32,3 +32,25 @@ Evidence: NSCA youth resistance training position (2009) and 2014 international 
 AAP (2020) resistance training in youth; US PA Guidelines 2nd ed. (60 min/day, 3 days
 muscle/bone). Confidence: high on fitness content; outside my lane: consent/marketing
 rules for schools go to legal-compliance-advisor.
+
+Answer (by legal-compliance-advisor, 2026-12-15; part (a), plus a short legal note on (b)):
+(a) OK WITH CONDITIONS. US-first (FTC Act s5, FTC Gut Check guidance on weight-loss claims);
+general information, not legal advice. The M-011 ban covers promises. It does not stop us
+asking the question honestly. (1) The page title, H1 and meta may put the query as a
+question, for example "Can a workout burn belly fat? The honest answer". The answer must come
+in the first lines: no workout removes fat from one spot, and core training builds strength,
+stability and posture. (2) The meta description, OG/social cards, URL slug, image alt text
+and ads must not read as a promise taken on its own. Avoid "belly fat workout that works" and
+"lose belly fat fast", and use no before/after images, timeframes, kg/lb numbers or
+"flat/toned stomach" outcomes. Search snippets are judged on their own. (3) The page must not
+embed or link videos whose titles make banned promises. Link only to our CORE results. (4) No
+age gate is needed for a public article, but write it so it is safe for teens: weight-
+neutral, no calorie targets, and the M-010 supportive line with helplines at the foot of the
+page. Do not run ad pixels, retargeting or behavioural ads on it. (5) Cite sources, put a
+"last reviewed" date and a reviewer from our team on it, and get core-specialist and
+physical-therapist-safety-reviewer sign-off before publishing.
+(b) Legal note: OK. Adult-directed B2B outreach is fine, and email to teachers needs
+CAN-SPAM basics (sender ID, postal address, opt-out). Do not ask schools to share student
+data or to sign students up. If the owner later wants student accounts through schools,
+that needs a fresh review (FERPA, state student-privacy laws, COPPA school authorisation for
+under-13s).

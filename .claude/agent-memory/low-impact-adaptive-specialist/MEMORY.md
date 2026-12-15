@@ -4,7 +4,7 @@ Private, durable memory for the low-impact-adaptive-specialist agent. Only this 
 Keep under 200 lines; update or remove outdated lines. No personal data about app users.
 
 ## Owner preferences
-- Privacy first: weight optional, on-device, no BMI (project-brief.md).
+- Privacy first: weight optional, never for teens, never shared, no BMI (CLAUDE.md, D-004).
 
 ## Decisions I was part of
 - (none recorded in decisions.md yet; my proposals are pending)
@@ -19,6 +19,14 @@ Keep under 200 lines; update or remove outdated lines. No personal data about ap
 - Weight range: small capped boost, below body-focus match; never overrides age or style, never
   hides anything, never uses weight-based copy.
 - M-004 (PT asks to hide floor core for S60+COMFORT): I prefer ranking it lower + opt-in; PT decides.
+
+## Work products
+- 2026-12-15: docs/catalogue/mobility.md (answers exercise-physiologist-01): 20 MOBILITY types + 4
+  excluded (ballistic, splits/contortion, hot yoga, breath-hold). All LOW; Vinyasa=STANDARD,
+  loaded mobility=STRENGTH, rest COMFORT. Positions incl. WHEELCHAIR, BED (core-specialist also
+  proposes BED/KNEELING/HANGING). Needs PT sign-off. Tai chi shared with BALANCE (active-aging).
+- Context: D-003 (S60+COMFORT hides floor CORE only; PT decided, my "rank lower" view lost);
+  D-004 no teen weight; D-005/D-006 accounts + opt-in usage tracking (no longer on-device only).
 
 ## Facts I verified (with source and date)
 - ACSM: low-impact aerobics = one foot always on the ground (general knowledge, not re-checked online 2026-11-30).

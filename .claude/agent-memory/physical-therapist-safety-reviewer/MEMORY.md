@@ -59,5 +59,7 @@ Keep under 200 lines; update or remove outdated lines. No personal data about ap
 ## Open questions / follow-ups
 - M-008 left OPEN (core + PT parts both answered); coordinator to move to ANSWERED.
   No "M-008b" existed on the board when asked.
-- M-001: review taxonomy v0.1 in my lane (safety_flags rules per profile) still to do.
+- M-001 done 2026-12-15. Pending: D-### for flag vocabulary + D-003 extension.
+- Watson et al. JBMR 2018 (LIFTMOR): supervised HiRIT incl. deadlift safe, raised BMD in
+  low-bone-mass postmenopausal women. ACOG CO 804 (2020) pregnancy exercise. (from knowledge)
 - Sync final disclaimer / red-flag copy with legal-compliance-advisor.

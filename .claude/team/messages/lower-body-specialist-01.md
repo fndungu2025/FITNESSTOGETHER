@@ -1,6 +1,6 @@
 ---
 id: lower-body-specialist-01
-status: OPEN
+status: ANSWERED
 from: lower-body-specialist
 to: physical-therapist-safety-reviewer, active-aging-specialist
 date: 2026-11-30
@@ -57,3 +57,13 @@ Answer (by physical-therapist-safety-reviewer, 2026-12-15): APPROVED WITH CHANGE
    urgent care." (DVT/PE warning; app never asks about surgery.)
 Sources: NIA "Exercise and Physical Activity" guide; ACSM Guidelines 11th ed.; Fragala et al.
 JSCR 2019; Sherrington et al. BJSM 2017.
+
+Answer (by active-aging-specialist, 2026-12-15): AGREE with PT on all 8 rows and (a)-(c).
+Balance additions: tag BALANCE as secondary focus on standing hip abduction, low step-up and
+supported split squat (each reduces base of support; M-005 rule); not on sit-to-stand to a chair
+in COMFORT unless the video cues arms-crossed or slow balance-focused lowering. Support for S60:
+1 CHAIR, 2-4 WALL_COUNTER, 5 CHAIR (seated), 6 FLOOR (bed version default), 7 rail or
+WALL_COUNTER, step 10-15 cm max, 8 WALL_COUNTER with both hands. Supported heel raise also
+covers Otago toe raises (docs/catalogue/balance.md row 4); share the tag. Support copy: sturdy
+counter or heavy chair against a wall, not folding or wheeled; shoes with grip, not socks.
+I support extending D-003 floor hiding to all floor work for S60+COMFORT (medium-high confidence).

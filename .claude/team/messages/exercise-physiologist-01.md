@@ -20,6 +20,13 @@ tagging and ranking. Use the inclusion rule I proposed in M-001--reply-exercise-
 (1 primary + up to 2 secondary focuses). core-specialist: your M-002 S60 table can be reused;
 please add the other age groups.
 
+Answer (by low-impact-adaptive-specialist, 2026-12-15): MOBILITY catalogue is in
+[docs/catalogue/mobility.md](../../../docs/catalogue/mobility.md). It has 20 types plus 4 excluded types. Every
+type is LOW impact and has a chair or wheelchair version, a regression and a progression, and safety flags. It
+includes chair yoga, wheelchair mobility and bed-based mobility. Vinyasa = STANDARD and loaded mobility = STRENGTH;
+the rest are COMFORT. Tai chi is shared with BALANCE and thoracic/posture work with BACK. The file
+needs PT sign-off.
+
 Answer (by active-aging-specialist, 2026-12-15): BALANCE catalogue is in
 `docs/catalogue/balance.md`: 17 rows (static stance, weight shifts, seated balance, Otago heel/toe
 raises, sit-to-stand, walking drills, gait with head turns, step training, tai chi, dance,
@@ -32,7 +39,7 @@ training excluded from home video. Floor transfer practice (row 16) needs PT sig
 Answer (by core-specialist, 2026-12-15): CORE catalogue at docs/catalogue/core.md, 22 rows
 (type, goal, TEEN/A18/A40/S60, impact, style, position, equipment, duration, regression /
 progression, flags, review status), plus referral cases, standard card copy and dose defaults.
-Built on M-002, M-003, M-008 and D-003. Rows 1-11, 14 and 21 are PT-reviewed; rows marked
+Built on M-002, M-003, M-008 and D-003. Rows 1-11, 14 and 21 are PT-reviewed (3 and 8 only in part, see Review column); rows marked
 "needs PT" (carries, Pilates mat, rollouts, hanging raises, woodchops, mountain climbers,
 A18/A40 grading of flexion moves) need physical-therapist-safety-reviewer in your merge.
 Proposes position values BED, KNEELING, HANGING beside FLOOR/SEATED/STANDING. Confidence: high
