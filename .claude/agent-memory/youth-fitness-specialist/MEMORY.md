@@ -5,14 +5,26 @@ Keep under 200 lines; update or remove outdated lines. No personal data about ap
 
 ## Owner preferences
 
-## Decisions I was part of
-- 2026-11-30 (proposal, not yet a decision): teen "lose belly fat" goal -> reframe to
-  strength/sport/energy, no fat-loss/calorie/before-after copy, mixed full-body + core
-  games, never block the teen. Pending M-008 (core/PT), M-009 (dietitian), M-010 (legal/PM).
+## Decisions I was part of / that bind my lane
+- D-004: teens never asked weight; switching to TEEN deletes saved weight.
+- D-005/D-006: accounts + opt-in usage tracking. Teen plan (coordinator-01, legal+PM):
+  pseudonymous teen view on dashboard, no ads, no marketing email, no social, under-13 blocked.
+- M-011: banned fat-loss phrases; TEEN = EXCLUDE matching videos (title/description/tags).
+- M-010: teen belly-fat question answered (weight hidden; support footer link; free-text
+  search deferred, needs on-device supportive message; keyword list = RD + me).
+
+## My positions (2026-12-15)
+- growth-marketer-01 (b): school/PE launch to adults only = YES; teacher-led use, no
+  student sign-ups (mixed ages incl. under-13); hook "no weight or diet talk"; pack =
+  RECOMMENDED TEEN videos only, no 1RM, no weigh-ins, no student ranking.
+- M-001 reply filed: TEEN note rewrite, STRENGTH allowed for TEEN with max-effort flags =
+  NOT_RECOMMENDED, teen goal chips without weight loss, `format` tag, no streaks/leaderboards
+  for teens.
 
 ## Facts I verified (with source and date)
+- Evidence base cited: NSCA youth RT position 2009, 2014 international consensus, AAP 2020,
+  US PA Guidelines 2nd ed. (not re-fetched this session).
 
 ## Open questions / follow-ups
-- 2026-11-30: Board item M-001 asks me to review taxonomy v0.1 in my lane (still to do).
-- 2026-11-30: Opened M-008, M-009, M-010 (teen belly-fat question). Track answers.
-- Idea to raise in M-001: TEEN goal chips without weight-loss options.
+- Parental consent for 13-17 accounts: legal-compliance-advisor (tech-lead-03 asks it).
+- Co-own disordered-eating keyword list with RD when free-text search is planned.

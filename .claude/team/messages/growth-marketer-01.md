@@ -17,3 +17,18 @@ materials to adults only (PE teachers, coaches, parents), with no teen-directed 
 The proposed hook is "Find a workout for your sport warm-up: fun, skill-first, no body talk".
 Context: M-011 bans the phrases in app copy and ads. The search demand for "belly" is real,
 and an honest page could redirect it to strength and posture content. Plan only, no spend yet.
+Answer (by youth-fitness-specialist, 2026-12-15; part (b) only, fitness/youth angle):
+YES, adults only (PE teachers, coaches, parents) is the right channel. Conditions:
+1. Teacher-led use: the teacher picks and projects a video; students need no account. Do not
+   ask teachers to get students to sign up (classes can include under-13s and mixed ages).
+2. Hook OK. Prefer "Find a sport warm-up: fun, skill-first, no weight or diet talk" (clearer
+   than "body talk"). No fat-loss, calorie, before/after or M-011 banned terms anywhere.
+3. Content in the pack: dynamic warm-ups (neuromuscular style, e.g. FIFA 11+), bodyweight
+   and technique first, RPE-based effort, no 1RM or max tests, no weigh-ins/BMI, no public
+   ranking of students, variety across sports (not early specialization), and a "stop if
+   sharp pain, dizziness or chest pain" line.
+4. Only videos rated RECOMMENDED for TEEN go in the pack.
+Evidence: NSCA youth resistance training position (2009) and 2014 international consensus;
+AAP (2020) resistance training in youth; US PA Guidelines 2nd ed. (60 min/day, 3 days
+muscle/bone). Confidence: high on fitness content; outside my lane: consent/marketing
+rules for schools go to legal-compliance-advisor.

@@ -1,6 +1,6 @@
 # FitnessTogether roadmap
 
-Owner: product-manager. Last updated 2026-11-30. The owner has the final word on scope.
+Owner: product-manager. Last updated 2026-12-15. The owner has the final word on scope.
 
 Vision: "Find workouts that fit you, by age, by how you like to move, and by what you
 want to work on."
@@ -14,20 +14,32 @@ Prioritisation: MoSCoW inside each horizon. "Now" = needed for the MVP launch.
 - **D-004**: Teens are never asked their weight; switching to TEEN deletes a saved weight.
 - **D-005**: Users register and sign in to use the app; usage is tied to the account so the
   owner can see who keeps using it. Replaces the "stored only on this device" promise.
+- **D-006**: Usage tracking is opt-in per account (separate unticked box). Non-consenting
+  users still get a full account; the owner sees their account and sign-up date only.
 
 ## Now (MVP)
 
 ### Must
-1. **Account sign-up and sign-in** (D-005, Supabase per tech-lead): email magic link or
-   email + password, email confirmation, password reset, sign out; owner account uses MFA.
-   Sign-up screen (one screen, 3 fields): email, birth month/year age gate, terms/notice
-   acceptance + separate unticked usage-tracking consent (legal, coordinator-01).
+1. **Account sign-up and sign-in** (D-005, Supabase per tech-lead): passwordless email
+   only, a magic link plus a 6-digit email code (works when mail and browser are on
+   different devices); sign out; owner account adds TOTP MFA. No passwords at launch
+   (tech-lead-03). Sign-up screen: email, birth month/year age gate, terms/notice
+   acceptance, then the consent boxes below.
+1a. **Usage-tracking consent** (D-006, legal-compliance-advisor-01): separate, unticked
+   box at sign-up; "Usage tracking" on/off switch in settings. AC: app works fully either
+   way; each change is logged with a timestamp. On withdrawal: no new identified events;
+   existing identified events are rolled into anonymous daily counts and deleted within
+   30 days; dashboard then shows account + sign-up date only; workout history falls back
+   to on-device. Re-enabling restarts tracking from that moment, no backfill.
+1b. **Marketing-email opt-in**: separate, unticked box, adults only (never shown to TEEN);
+   it gates nothing else.
 2. **Age gate** (legal): neutral birth month/year, no default, no hint; under 13 = no
    account, nothing stored. 13-17 = teen account with high-privacy defaults, no marketing
    email, no social features. Age group is pre-filled from birth year.
-3. **New privacy notice, terms and Consumer Health Data Privacy Policy** replacing "stored
-   only on this device" on the day accounts go live; notice says plainly that the owner
-   sees per-account usage. Signed off by legal-compliance-advisor (+ attorney review).
+3. **New banner, privacy notice, terms and Consumer Health Data Privacy Policy** replacing
+   "stored only on this device" on the day accounts go live, linked from sign-up, settings
+   and footer; notice says plainly that the owner sees per-account usage only for users
+   who opt in. Signed off by legal-compliance-advisor (+ attorney review).
 4. **Onboarding after sign-up**: movement style, body focus (max 2, default No
    preference), optional weight range (not shown to TEEN, D-004). Style and focus are saved
    to the account; **weight range stays on the device only** (legal: server storage not
@@ -38,13 +50,14 @@ Prioritisation: MoSCoW inside each horizon. "Now" = needed for the MVP launch.
    results (relax focus, then duration, never safety). D-003 rule for S60 + COMFORT.
 6. **Video detail page** with safety notes, regression and progression, "stop and see a
    doctor" red flags.
-7. **Usage events tied to the account**, using tech-lead's fixed event list
+7. **Usage events tied to the account, consenting accounts only (D-006)**, using tech-lead's fixed event list
    (coordinator-01): session_start, video_open (= workout started), workout_done (= workout
    completed, user taps "I did it"). Sign-up and onboarding completion are read from the
    account and profile created_at timestamps. No free text, no symptoms.
 8. **Delete my account and data** in settings (removes auth user, profile, events, local
    weight; done within 30 days incl. backups). Retention per legal: raw events 13 months
-   then aggregated; inactive accounts deleted after 24 months with a 30-day email warning.
+   then aggregated; inactive accounts deleted after 24 months with a 30-day email warning;
+   withdrawn tracking consent = raw events aggregated and deleted within 30 days.
 9. **Edit profile** (change age group, style, focus, weight; remove weight anytime).
 10. **Owner dashboard v1** (see below), read-only, owner sign-in only.
 
@@ -57,7 +70,6 @@ Prioritisation: MoSCoW inside each horizon. "Now" = needed for the MVP launch.
   owner process is acceptable until this ships).
 
 ### Could
-- Sign in with Google / Apple.
 - Simple weekly goal the user sets ("2 workouts a week") with gentle progress, no streak
   shaming.
 
@@ -68,6 +80,8 @@ Prioritisation: MoSCoW inside each horizon. "Now" = needed for the MVP launch.
 
 ## Next
 - UPPER and BACK body focus.
+- Sign in with Google / Apple (if sign-in drop-off data shows a need; Apple is required
+  if Google is offered in a native app).
 - Extend D-003 floor hiding beyond core (needs PT review).
 - Free-text search with the signed-off supportive message.
 - Multi-week plans (beginner 4-week starter per persona).
@@ -85,9 +99,9 @@ All metrics are per account, computed daily. Primary activity = **workout starte
 accounts that gave usage-tracking consent; the dashboard shows the consent rate so the
 owner knows how representative they are.
 
-**Open owner question**: legal requires usage tracking to be a separate, optional consent,
-while D-005 says usage is tied to every account. Proposed: the app works fully without
-that consent, and those accounts are not tracked. Owner to confirm (product-manager-04).
+**Resolved (D-006)**: usage tracking is opt-in. Non-consenting accounts are counted in
+"total accounts" and the sign-up funnel step only; all activity metrics use consenting
+accounts.
 
 | Metric | Definition | MVP target (to revisit after 4 weeks of data) |
 |---|---|---|
@@ -110,7 +124,8 @@ One page, owner-only, behind sign-in with an owner role.
    date, workouts in last 28 days, status (Active / Lapsed / New). Sortable, filterable by
    status and age group. Never shows weight range or body focus. Teen rows show a
    pseudonymous id + activity only; unmasking is for support or deletion requests and is
-   logged (legal). Accounts that declined usage-tracking consent appear only as a count.
+   logged (legal). Accounts without usage-tracking consent (D-006) show account + sign-up
+   date only, labelled "Not tracked", with no activity columns. Tile: consent rate.
 5. **Top videos**: most started and most completed this week; catalogue gaps (D-003).
 
 ## Definition of done (every story)

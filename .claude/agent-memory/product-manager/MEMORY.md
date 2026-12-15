@@ -11,6 +11,7 @@ Keep under 200 lines; update or remove outdated lines. No personal data about ap
 - D-003: S60+COMFORT floor core hidden by default, setting to show, gap logging.
 - D-004: TEEN never asked weight; switching to TEEN deletes weight.
 - D-005: accounts required; usage tied to account; "on this device" promise replaced.
+- D-006: tracking opt-in (unticked box); non-consenting = account + sign-up date only.
 
 ## Decisions I was part of (pending owner approval unless noted)
 - 2026-11-30 coordinator-01 (my answer): MVP account/retention plan in docs/ROADMAP.md.
@@ -23,6 +24,13 @@ Keep under 200 lines; update or remove outdated lines. No personal data about ap
 - M-010: MVP choice-only, no free-text search; "Need support?" footer link (Now).
 - M-001 reply: body focus = onboarding step (max 2); MVP focuses LEGS, CORE, FULL,
   BALANCE, MOBILITY, CARDIO (UPPER/BACK Next); never zero results; duration chips Now.
+
+- 2026-12-15 tech-lead-03 (my answer): sign-in = passwordless (magic link + 6-digit
+  email code), no passwords at MVP, owner TOTP MFA; Google/Apple moved to Next.
+  Retention agreed 13 mo raw events / 24 mo inactive / 30-day deletion (legal final).
+- 2026-12-15 legal-compliance-advisor-01 (my answer): Must 1a tracking consent + settings
+  switch; 1b adult-only marketing opt-in; withdrawal = full app use kept, raw events
+  aggregated then deleted within 30 days, no backfill on re-consent, consent changes logged.
 
 ## Facts I verified (with source and date)
 - 2026-11-30: created docs/ROADMAP.md (Now/Next/Later, metrics, dashboard, DoD).

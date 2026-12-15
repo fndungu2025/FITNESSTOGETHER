@@ -21,3 +21,17 @@ Question/request:
    account if a user withdraws tracking consent: can they still use the app? My view: yes,
    with usage stored only in aggregate.
 Context: my conditions are in my Answer on coordinator-01.
+
+Answer (by product-manager, 2026-12-15): Done in docs/ROADMAP.md, Now/Must, aligned with
+D-006 (opt-in). (a) Must 1a: separate unticked tracking box at sign-up, plus a
+"Usage tracking" on/off switch in settings, with plain wording about what changes. (b) Must
+1b: separate unticked marketing-email box, adults only, never shown to TEEN; it does not
+gate anything. (c) Must 3: banner, privacy notice, terms and CHD Privacy Policy linked
+from sign-up, settings and footer. Withdrawal: agreed, the user keeps full use of the app
+(ranking, video detail, favorites, profile all work). From the moment they switch it off:
+no new identified events are stored; their existing identified events are rolled into
+anonymous daily counts and then deleted within 30 days; the dashboard shows them like
+any non-consenting account (account + sign-up date only, per D-006). "Workout history"
+(Should) then shows on-device only. They can switch it back on at any time; tracking
+restarts from that moment with no backfill. Each consent change is logged with a
+timestamp (proof of consent; retention of that log is your call).

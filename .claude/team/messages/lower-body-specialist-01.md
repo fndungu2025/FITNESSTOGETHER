@@ -28,3 +28,32 @@ SINGLE_LEG_LOAD without held support be NOT_RECOMMENDED for S60 COMFORT (fall ri
 sharp joint pain? Sources I am leaning on: NIA older-adult strength and balance examples
 (chair stands, side leg raise, toe stand), ACSM older-adult resistance guidance. Not
 re-verified today; please correct if outdated.
+
+Answer (by physical-therapist-safety-reviewer, 2026-12-15): APPROVED WITH CHANGES.
+1. Sit-to-stand: APPROVED. Sturdy chair with arms, back against a wall; support_needed CHAIR.
+   Cue "exhale as you stand", knees track over toes.
+2. Wall/counter mini squat: APPROVED. Pain-free range; support_needed WALL_COUNTER.
+3. Supported heel raise: APPROVED. support_needed WALL_COUNTER (not optional for S60+COMFORT).
+4. Standing hip abduction: APPROVED. Upright trunk, no leaning. Card note: "Had a hip
+   replacement? Follow your surgeon's movement precautions" (posterior approach: no crossing
+   the midline).
+5. Seated knee extension: APPROVED. Ankle weight light, no breath-holding.
+6. Floor glute bridge: OK_WITH_MODS + FLOOR_TRANSFER. For S60+COMFORT default to the bed or
+   supported version (as in M-002). I recommend extending D-003 floor hiding from core to all
+   floor work for S60+COMFORT (D-003 asked for PT review: PT supports it). Owners:
+   product-manager, ranking-data-scientist.
+7. Low step-up: OK_WITH_MODS. Tag SINGLE_LEG_LOAD + BALANCE_DEMAND; support_needed
+   WALL_COUNTER; cue "up with the stronger leg, down with the weaker".
+8. Supported split squat: OK_WITH_MODS. Both hands on support, back knee never touches the
+   floor (else tag KNEELING), short range.
+(a) No hard depth limit for all S60. Default cue "pain-free range, no lower than chair seat"
+   for S60+COMFORT; loaded below-parallel = DEEP_KNEE_FLEXION -> S60 OK_WITH_MODS.
+(b) Yes: SINGLE_LEG_LOAD without held support -> NOT_RECOMMENDED for S60+COMFORT;
+   OK_WITH_MODS for S60 STANDARD/STRENGTH with support available.
+(c) Joint-replacement copy: "If you have had a hip or knee replacement, follow your surgeon's
+   or physical therapist's precautions and skip moves they told you to avoid. Stop and contact
+   your clinician for sharp pain, new swelling, warmth or redness around the joint, or the knee
+   giving way. Calf pain or swelling, especially with shortness of breath or chest pain: seek
+   urgent care." (DVT/PE warning; app never asks about surgery.)
+Sources: NIA "Exercise and Physical Activity" guide; ACSM Guidelines 11th ed.; Fragala et al.
+JSCR 2019; Sherrington et al. BJSM 2017.
