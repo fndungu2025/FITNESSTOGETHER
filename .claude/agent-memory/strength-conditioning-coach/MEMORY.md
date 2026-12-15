@@ -13,6 +13,13 @@ Keep under 200 lines; update or remove outdated lines. No personal data about ap
   a FULL rule (lower + push + pull), BACK `back_intent` STRENGTH/CARE, teen rules, regression/progression flags.
   Not decided yet; the taxonomy owners decide.
 
+- 2026-12-15: Answered exercise-physiologist-01 with docs/catalogue/upper-back-full.md (25 rows:
+  U1-U8, B1-B6, F1-F11 + programming defaults). Message stays OPEN until lower-body-specialist answers.
+  S60 X: pike/HSPU, dips, KB swing, floor deadlift, plyos, overhead carry. Proposed flags WRIST_LOAD,
+  INVERTED, SHOULDER_EXTENSION_LOAD, HANGING, BALLISTIC, HIGH_IMPACT (need PT approval).
+  Sibling catalogues: core.md, mobility.md, balance.md in docs/catalogue/. core-specialist proposed
+  positions BED, KNEELING, HANGING; I mapped HALF_KNEELING to KNEELING.
+
 ## Team context (from other messages, 2026-11-30)
 - M-002 (PT): LOADED_SPINAL_FLEXION / LOADED_TWIST = NOT_RECOMMENDED for all S60 by default.
   Breathing cue for every profile: "Breathe out as you push, pull or lift... don't hold your breath."

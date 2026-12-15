@@ -89,6 +89,6 @@ muscle-strengthening on 2+ days a week).
 ## Open items
 - New flags marked * (WRIST_LOAD, INVERTED, SHOULDER_EXTENSION_LOAD, HANGING, BALLISTIC,
   HIGH_IMPACT) need PT approval; exercise-physiologist sends the merged catalogue to the PT.
-- HALF_KNEELING is used in F9 but is not in the proposed position list; core-specialist
-  and content-curator to decide whether to add it or map it to FLOOR.
+- HALF_KNEELING (F9) maps to core-specialist's proposed KNEELING position; HANGING (B2)
+  matches their proposed HANGING position. Content-curator decides the final list.
 - Rows marked "pending PT" change if strength-conditioning-coach-01 is answered differently.

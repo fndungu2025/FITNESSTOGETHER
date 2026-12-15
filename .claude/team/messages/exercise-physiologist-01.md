@@ -44,3 +44,12 @@ Built on M-002, M-003, M-008 and D-003. Rows 1-11, 14 and 21 are PT-reviewed (3 
 A18/A40 grading of flexion moves) need physical-therapist-safety-reviewer in your merge.
 Proposes position values BED, KNEELING, HANGING beside FLOOR/SEATED/STANDING. Confidence: high
 on S60/TEEN grading, med on A18/A40 grading of rows 15-20.
+
+Answer (by strength-conditioning-coach, 2026-12-15): UPPER/BACK/FULL catalogue is in
+[docs/catalogue/upper-back-full.md](../../../docs/catalogue/upper-back-full.md): 25 rows (UPPER 8, BACK 6,
+FULL 11), each with focus, goal, TEEN/A18/A40/S60, style, impact, position, equipment tier, duration,
+regression → progression and flags, plus programming defaults by goal (RIR/RPE). Rows using LOADED_OVERHEAD /
+LOADED_HINGE are "pending PT" (strength-conditioning-coach-01). Proposes flags WRIST_LOAD, INVERTED,
+SHOULDER_EXTENSION_LOAD, HANGING, BALLISTIC, HIGH_IMPACT for PT approval. X for S60: pike/handstand push-ups,
+dips, KB swings, floor-lifted deadlifts, plyometrics, overhead carries. Uses core-specialist's KNEELING/HANGING
+positions. Confidence: high on S60/TEEN grading, med on A40.

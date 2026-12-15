@@ -60,7 +60,10 @@ No weight, BMI, birth date, free text, symptoms or display name.
 
 ### `public.consent_log` (audit of consent changes, insert via RPC only)
 user_id (FK, cascade), kind (`TERMS`/`TRACKING`/`MARKETING`), granted boolean,
-policy_version, created_at.
+policy_version, created_at. Kept for the life of the account (proof of consent); deleted
+with the account.
+
+Later (Should): `public.favorites` (user_id, video_id, created_at), select/insert/delete own.
 
 ### `private.usage_daily_agg` (no user id)
 day, type, video_id, age_group, n. Filled from raw events before they are deleted.
@@ -111,7 +114,7 @@ and have no grants for `anon`/`authenticated`.
 | Job | Runs | What it does |
 |---|---|---|
 | `aggregate_and_purge_events` | pg_cron, daily | Adds events older than 13 months to `usage_daily_agg`, then deletes them |
-| `on_tracking_withdrawn` | Inside `set_tracking_consent(false)` | Adds that user's raw events to `usage_daily_agg` and deletes them; no new events accepted (proposal, legal to confirm) |
+| `on_tracking_withdrawn` | Inside `set_tracking_consent(false)` | Adds that user's raw events to `usage_daily_agg` and deletes them; no new events accepted (matches product-manager on legal-compliance-advisor-01) |
 | `teen_birthday` | pg_cron, daily | TEEN to A18 when `teen_until` <= today |
 | `inactive_accounts` | Netlify scheduled function, daily | `last_active_on` older than 23 months and no warning: send a warning email, set `deletion_warning_sent_at`. Warning 30+ days old and still inactive: delete via the Auth admin API, write `deletion_log`. Any activity clears the warning |
 | `delete_my_account` | Netlify function, on request | Verifies the user's token, deletes the auth user (cascades profile, events, consent log), writes `deletion_log`. The app clears localStorage. Immediate in the database; backups roll off within 7 days (Pro) |
@@ -129,7 +132,7 @@ shown so the owner knows how representative they are. "Started" = `video_open`.
 | `dash.v_funnel` | signed up (created_at) -> onboarding completed -> first started -> first completed, per sign-up week |
 | `dash.v_cohort_retention` | per sign-up week (consenting): cohort size, % with >= 1 started in days 1-7, 8-14, 15-21, 22-28 |
 | `dash.v_people` | consenting accounts only: label, sign-up date, age group, last started, started in last 28 days, status (New < 7 days; Lapsed = no start for 14+ days; else Active). Label = email for adults, `T-` + 8-character hash for TEEN. Never weight, body focus or style |
-| `dash.v_people_count_nonconsenting` | count only |
+| `dash.v_people_nonconsenting` | accounts without tracking consent: label (teen masked) and sign-up date only (D-006), plus a count |
 | `dash.v_top_videos` | per week: video_id, started, completed |
 
 Teen email unmask: `dash.unmask_email(user_id, reason)` returns the email only for
