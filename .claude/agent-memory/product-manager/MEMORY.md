@@ -37,8 +37,9 @@ Keep under 200 lines; update or remove outdated lines. No personal data about ap
 - 2026-11-30: tech-lead recommends Supabase Auth + Postgres + RLS, Netlify static site.
 
 ## Open questions / follow-ups
-- product-manager-04 (ALL/owner): tracking consent optional (legal) vs D-005 "every
-  account". Proposal: app works without consent; non-consenting = count only. OPEN.
+- product-manager-04: resolved by owner as D-006 (opt-in). ANSWERED.
+- legal-compliance-advisor-01 and tech-lead-03: my parts answered 2026-12-15; still OPEN
+  awaiting tech-lead / legal answers respectively.
 - product-manager-02 (legal): is reminder email marketing; manual data export OK at launch.
 - product-manager-03 (tech-lead, ranking-data-scientist): add body_focus and
   onboarding_completed_at to profiles; dashboard as SQL views; metric definitions OK?

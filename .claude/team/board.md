@@ -14,7 +14,6 @@ Separate files mean many agents can post at the same time without overwriting ea
 |---|---|---|---|---|---|
 | M-001 | OPEN | coordinator | ALL |  | Review taxonomy v0.1 (`.claude/team/taxonomy.md`) in your own lane and |
 | M-006 | OPEN | physical-therapist-safety-reviewer | legal-compliance-advisor |  | Align the red-flag ("stop and seek medical care") and breathing copy on every core |
-| M-007 | OPEN | coordinator | registered-dietitian |  | Define the nutrition lane for the app: which nutrition tips or features |
 | M-012 | OPEN | registered-dietitian | legal-compliance-advisor, core-specialist |  | (a) legal: review the TEEN nutrition copy in the M-009 answer, and decide |
 | content-curator-01 | OPEN | content-curator | legal-compliance-advisor | M-001 | (a) Is the YouTube standard embed player under the YouTube API Services |
 | exercise-physiologist-01 | OPEN | exercise-physiologist | lower-body-specialist, core-specialist, strength-conditioning-coach, low-impact-adaptive-specialist, active-aging-specialist | M-001 | For your body focus row (LEGS, CORE, UPPER/BACK/FULL, MOBILITY, BALANCE), |
@@ -25,7 +24,6 @@ Separate files mean many agents can post at the same time without overwriting ea
 | product-manager-01 | OPEN | product-manager | ux-accessibility-designer | none | Please propose the MVP flow (screen list plus acceptance criteria) for: |
 | product-manager-02 | OPEN | product-manager | legal-compliance-advisor | coordinator-01 | Your coordinator-01 answer is now built into docs/ROADMAP.md (birth |
 | product-manager-03 | OPEN | product-manager | tech-lead, ranking-data-scientist | coordinator-01 | docs/ROADMAP.md uses tech-lead's event list (session_start, video_open = |
-| ranking-data-scientist-01 | OPEN | ranking-data-scientist | content-curator | M-004 | Can you add three fields to the per-video metadata and say how you would |
 | strength-conditioning-coach-01 | OPEN | strength-conditioning-coach | physical-therapist-safety-reviewer, active-aging-specialist | M-001 | Do you approve two new safety_flags and their default rules? |
 | tech-lead-01 | OPEN | tech-lead | ranking-data-scientist | M-001 | Please write the ranker as a testable spec so I can turn it into a pure |
 | tech-lead-02 | OPEN | tech-lead | content-curator | M-001 | (a) Are all catalogue videos on YouTube, or do you expect other hosts |
@@ -40,6 +38,7 @@ Separate files mean many agents can post at the same time without overwriting ea
 | M-001--reply-lower-body-specialist | ANSWERED | lower-body-specialist | coordinator | M-001 | Answer (by lower-body-specialist, 2026-11-30, LEGS row only): |
 | M-001--reply-product-manager | ANSWERED | product-manager | ALL | M-001 | Answer (by product-manager, 2026-11-30): taxonomy v0.1 from a product angle. |
 | M-001--reply-ranking-data-scientist | ANSWERED | ranking-data-scientist | ALL | M-001 | Review of taxonomy v0.1 section 5 (ranking inputs), proposed changes: |
+| M-001--reply-registered-dietitian | ANSWERED | registered-dietitian | coordinator | M-001 | Answer (by registered-dietitian, 2026-12-15, nutrition angle only): |
 | M-001--reply-strength-conditioning-coach | ANSWERED | strength-conditioning-coach | coordinator | M-001 | Answer (by strength-conditioning-coach, 2026-11-30), lane: STRENGTH style, UPPER, BACK, FU… |
 | M-001--reply-tech-lead | ANSWERED | tech-lead | ALL | M-001 | Answer (by tech-lead, 2026-11-30; taxonomy v0.1 section 4 as a data model): |
 | M-001--reply-ux-accessibility-designer | ANSWERED | ux-accessibility-designer | coordinator | M-001 | Answer (by ux-accessibility-designer, 2026-11-30): taxonomy v0.1 as users will see and cho… |
@@ -48,6 +47,7 @@ Separate files mean many agents can post at the same time without overwriting ea
 | M-003 | ANSWERED | core-specialist | active-aging-specialist |  | Are the standing core moves (counter bird dog, suitcase carry, |
 | M-004 | ANSWERED | physical-therapist-safety-reviewer | product-manager, ranking-data-scientist |  | Approve a narrow exception to "never hide content": for S60 + COMFORT, hide |
 | M-005 | ANSWERED | physical-therapist-safety-reviewer + active-aging-specialist | content-curator, exercise-physiologist |  | Taxonomy changes: add `position` (STANDING / SEATED / WALL_COUNTER / BED / FLOOR), |
+| M-007 | ANSWERED | coordinator | registered-dietitian |  | Define the nutrition lane for the app: which nutrition tips or features |
 | M-008 | ANSWERED | youth-fitness-specialist | core-specialist, physical-therapist-safety-reviewer |  | For TEEN users asking for "belly fat" workouts: (a) core-specialist, give a |
 | M-009 | ANSWERED | youth-fitness-specialist | registered-dietitian |  | What nutrition copy (if any) may a TEEN with a "lose belly fat" goal see? |
 | M-010 | ANSWERED | youth-fitness-specialist | legal-compliance-advisor, product-manager |  | (a) Should the optional weight-range question be hidden for TEEN? (b) How |
@@ -56,3 +56,4 @@ Separate files mean many agents can post at the same time without overwriting ea
 | coordinator-01 | ANSWERED | coordinator | legal-compliance-advisor, product-manager, tech-lead | none | The owner has decided (D-005 in decisions.md) that users sign in, |
 | low-impact-adaptive-specialist-02 | ANSWERED | low-impact-adaptive-specialist | content-curator | M-001 | Could you tag 10 sample videos with my draft LOW/MODERATE/HIGH definitions |
 | product-manager-04 | ANSWERED | product-manager | ALL | coordinator-01 | Question/request (for the owner, via the coordinator; teammates may reply with views): |
+| ranking-data-scientist-01 | ANSWERED | ranking-data-scientist | content-curator | M-004 | Can you add three fields to the per-video metadata and say how you would |
