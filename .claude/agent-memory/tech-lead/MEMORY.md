@@ -53,6 +53,14 @@ Keep under 200 lines; update or remove outdated lines. No personal data about ap
   warn/delete; Netlify fn delete-my-account. Withdrawal = roll up + delete raw events now.
 - Owner to-do: US project on Pro, sign DPAs (Supabase, Netlify, SMTP), owner MFA.
 
+## Architecture (docs/architecture.md v0.1, 2026-12-15; my design)
+- ASCII diagram + boundary list (A-G), file tree (src/, catalogue/, netlify/functions/,
+  supabase/migrations+tests, scripts/, tests/, CI), top 3 risks: data leak/boundary,
+  sign-up friction for 60+, unsafe results. Dashboard calls dash.get_*() with owner
+  session; Netlify fn only for service-key actions.
+- Inconsistency flagged: roadmap = passwordless; mvp-flow S3 and data-model.md 1 still
+  mention passwords. Needs aligning (ux + me).
+
 ## Facts I verified (with source and date)
 - 2026-11-30: Netlify Identity deprecated 2025, reversed Feb 2026 (still supported, new
   pkg @netlify/identity); no database included. Source: netlify.com changelog/blog.
