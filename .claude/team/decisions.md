@@ -11,6 +11,40 @@ Format:
 - Affects: taxonomy section / feature / doc
 ```
 
+## D-008 2026-12-15: Publishable key only; the secret key is never used
+- Decided by: owner (request), supabase-auth-engineer, tech-lead
+- Decision: The browser and every Netlify Function use only the Supabase project URL and the
+  publishable key. The secret (service_role) key is never stored in Netlify, the repo or
+  anywhere else. Work that needed it is done instead with the caller's own token plus RLS
+  or security-definer functions: account deletion = `rpc('delete_my_account')`; owner
+  dashboard and approvals = functions that check `is_super_admin()`; retention jobs = pg_cron
+  inside the database.
+- Why: A leaked secret key bypasses every RLS rule. Without it, a compromised function can
+  do no more than the signed-in caller.
+- Affects: data-model.md (replaces "service-role key in Netlify env" and "role set with the
+  service key"), architecture.md, security.md, ROADMAP items 1 and 10
+
+## D-007 2026-12-15: Login = email+password and Continue with Google; profiles.role
+- Decided by: owner, supabase-auth-engineer (new agent), tech-lead; legal review requested
+- Decision:
+  - Users register and log in with **email + password** (sign up with email confirmation,
+    log in, log out, forgot password) and with **Continue with Google**
+    (`signInWithOAuth`, provider `google`). This replaces the passwordless magic-link plan
+    in ROADMAP item 1.
+  - `public.profiles` (one row per `auth.users` row, created by trigger) holds `role`:
+    `user` (default) or `super_admin`. RLS: people read and edit only their own row and can
+    never change `role` (column grant + trigger). `super_admin` is set by hand in the SQL
+    editor.
+  - Only `super_admin` can open owner pages: the dashboard, video/catalogue **Approve**
+    actions and any future Agents/chat page. Every Netlify Function verifies the Supabase
+    access token and the role on every request (`requireRole`).
+  - The under-13 age gate and teen rules (D-004) apply before both login methods.
+  - The owner's super_admin account turns on MFA (TOTP) and the guard then requires aal2.
+- Why: Owner request; Google sign-in lowers sign-up friction; a single role column with
+  server checks is simple and testable (14 RLS tests and 10 guard tests pass).
+- Affects: ROADMAP item 1 and owner dashboard, mvp-flow S1-S3, data-model.md section 1 and
+  owner role, docs/security.md, docs/knowledge/supabase-auth/
+
 ## D-006 2026-11-30: Usage tracking is opt-in per account
 - Decided by: owner, following legal-compliance-advisor and product-manager (product-manager-04)
 - Decision: Sign-up has a separate, unticked box to agree to usage tracking tied to the

@@ -20,11 +20,14 @@ Prioritisation: MoSCoW inside each horizon. "Now" = needed for the MVP launch.
 ## Now (MVP)
 
 ### Must
-1. **Account sign-up and sign-in** (D-005, Supabase per tech-lead): passwordless email
-   only, a magic link plus a 6-digit email code (works when mail and browser are on
-   different devices); sign out; owner account adds TOTP MFA. No passwords at launch
-   (tech-lead-03). Sign-up screen: email, birth month/year age gate, terms/notice
-   acceptance, then the consent boxes below.
+1. **Account sign-up and log-in** (D-005, D-007, D-008; owner: supabase-auth-engineer):
+   email + password (sign up with email confirmation, log in, log out, forgot password)
+   and **Continue with Google**. Sign-up screen: birth month/year age gate first (under-13
+   blocked, applies to Google too), then email+password or Google, terms/notice acceptance,
+   then the consent boxes below. `profiles.role` (`user` / `super_admin`) with RLS; owner
+   account adds TOTP MFA. Publishable key only, never the secret key. AC: the 14 RLS tests
+   and 10 function-guard tests in docs/knowledge/supabase-auth pass in CI.
+   *(Replaces the earlier passwordless plan, tech-lead-03.)*
 1a. **Usage-tracking consent** (D-006, legal-compliance-advisor-01): separate, unticked
    box at sign-up; "Usage tracking" on/off switch in settings. AC: app works fully either
    way; each change is logged with a timestamp. On withdrawal: no new identified events;
@@ -114,7 +117,8 @@ accounts.
 | Lapsed | accounts with no workout_started for 14+ days | trend down |
 
 ## Owner dashboard v1
-One page, owner-only, behind sign-in with an owner role.
+One page, `super_admin` only (D-007): the page and every function behind it check the
+access token and role on each request.
 1. **Headline tiles**: total accounts, new this week, WAU, 4-week retention, workouts
    completed this week.
 2. **Funnel**: signed up -> onboarding completed -> first workout started -> first
@@ -136,3 +140,19 @@ One page, owner-only, behind sign-in with an owner role.
 - Legal check (legal-compliance-advisor) for anything touching personal data, minors,
   health claims or video licensing.
 - Event tracking added where the story affects a metric above.
+
+
+## Build plan: login (D-007), not started
+Order when building starts (do not build before the owner says go):
+1. Create the Supabase project (US region); Auth settings: email confirmation on, leaked-
+   password protection on, min password length 10, custom SMTP before launch.
+2. Google Cloud OAuth client (Web); redirect URI `https://<ref>.supabase.co/auth/v1/callback`;
+   enable Google in Supabase; add site and deploy-preview callback URLs to the allow list.
+3. Apply `docs/knowledge/supabase-auth/examples/001_profiles_roles.sql`; promote the owner to
+   `super_admin` by hand; enrol owner MFA.
+4. Netlify env: `SUPABASE_URL`, `SUPABASE_PUBLISHABLE_KEY` only.
+5. Screens (ux): age gate, sign up, log in, forgot/reset password, Continue with Google,
+   account settings, delete account.
+6. Wrap every Netlify Function with `requireRole`; owner functions `role: 'super_admin'`.
+7. CI: run the RLS and guard tests; `grep` for `sb_secret`/`service_role` fails the build.
+8. Legal sign-off (privacy notice mentions Google sign-in), then launch.

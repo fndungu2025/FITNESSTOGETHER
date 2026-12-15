@@ -9,7 +9,7 @@ conditions (coordinator-01, legal-compliance-advisor-01) and `docs/ROADMAP.md`.
 | Data | Where | Notes |
 |---|---|---|
 | Catalogue (videos, tags, safety flags) | Static JSON in the repo, served by Netlify | Unchanged; ranker runs in the browser |
-| Account (email, password hash, sessions) | Supabase Auth (`auth.users`) | Magic link or email+password; owner needs MFA |
+| Account (email, password hash, sessions) | Supabase Auth (`auth.users`) | Email+password or Google (D-007); owner needs MFA |
 | Profile (age group, style, focus, consents) | Supabase Postgres `public.profiles` | Row-level security (RLS) |
 | Usage events | `public.usage_events` | Only for users who gave tracking consent (D-006) |
 | Weight range | **Browser localStorage only** | Never sent to the server (legal); never for TEEN (D-004) |
@@ -25,7 +25,7 @@ conditions (coordinator-01, legal-compliance-advisor-01) and `docs/ROADMAP.md`.
   through a custom SMTP provider with a DPA and log retention set to 30 days or less.
 - No third-party analytics, ad pixels or session replay. YouTube via
   `youtube-nocookie.com`, loaded only on click.
-- Secrets (service-role key, SMTP key) live only in Netlify environment variables.
+- No Supabase secret key anywhere (D-008). SMTP and Google client secrets live only in Supabase Auth settings.
 
 ## 2. Tables
 
@@ -93,7 +93,7 @@ and have no grants for `anon`/`authenticated`.
   MVP (the Should "my history" adds a select-own policy later).
 - **consent_log**: select own; writes only through security-definer functions
   `set_tracking_consent(bool)` and `set_marketing_opt_in(bool)` (the latter refuses TEEN).
-- **Owner**: identified by `app_metadata.role = 'owner'` (set only with the service key)
+- **Owner** (superseded by D-007/D-008): identified by `public.profiles.role = 'super_admin'` (set by hand in the SQL editor; see docs/knowledge/supabase-auth)
   **and** an MFA session (`auth.jwt()->>'aal' = 'aal2'`), checked by `private.is_owner()`.
 - Tests: pgTAP/SQL tests in CI for every policy (user A cannot read or write user B; no
   events without consent; teen cannot opt into marketing; non-owner cannot call `dash`).

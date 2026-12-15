@@ -24,6 +24,8 @@ You (the main session) are the **coordinator**. The specialists are subagents in
    - Money, market: business-strategist; audience, launch, copy: growth-marketer.
    - Nutrition, hydration, fueling, weight or belly-fat questions: registered-dietitian.
    - Ranking: ranking-data-scientist; videos: content-curator; code: tech-lead.
+   - Login, accounts, roles, RLS, Supabase keys, protecting functions:
+     supabase-auth-engineer (+ tech-lead; + legal-compliance-advisor for consent/teens).
 
 3. **Round 1, in parallel.** Spawn every panel agent in one message with the Agent tool
    (`subagent_type` = agent name). Give each the owner's exact question, the relevant

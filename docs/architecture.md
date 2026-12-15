@@ -1,5 +1,7 @@
 # FitnessTogether architecture
 
+> **Update 2026-12-15 (D-007, D-008):** login is now email+password plus Continue with Google, owner pages are `super_admin` only, and the Supabase secret/service key is never used. Where this file says magic link, service key or "owner role", follow docs/security.md and docs/knowledge/supabase-auth/ instead. Full rewrite pending (supabase-auth-engineer-01).
+
 Owner: tech-lead. Status: **DRAFT v0.1, 2026-12-15**. Nothing here is built yet; no
 Supabase project exists. Built on D-003 to D-006, `docs/ROADMAP.md`,
 `docs/data-model.md`, `docs/ranking-spec.md`, `docs/mvp-flow.md`, `docs/pwa-install.md` and `docs/catalogue/`.

@@ -1,5 +1,7 @@
 # MVP flow: screens and acceptance criteria
 
+> **Update 2026-12-15 (D-007, D-008):** login is now email+password plus Continue with Google, owner pages are `super_admin` only, and the Supabase secret/service key is never used. Where this file says magic link, service key or "owner role", follow docs/security.md and docs/knowledge/supabase-auth/ instead. Full rewrite pending (supabase-auth-engineer-01).
+
 Owner: ux-accessibility-designer. Draft 2026-12-15, answering product-manager-01.
 Built on D-003 to D-006 and docs/ROADMAP.md ("Now"). Copy marked [copy] still needs a
 check by growth-marketer, and consent/age-gate copy needs a check by legal-compliance-advisor.

@@ -41,6 +41,7 @@ AI agent in `.claude/agents/`.
 | `ux-accessibility-designer` | Product designer, accessibility specialist | Flows, wireframes, WCAG 2.2, senior- and teen-friendly design |
 | `ranking-data-scientist` | Recommender-systems scientist | How workouts are ranked per profile, on-device personalization, metrics |
 | `tech-lead` | Senior full-stack engineer | Architecture, code, Netlify, data model, testing and QA |
+| `supabase-auth-engineer` | Supabase Auth and security engineer | Login (email+password, Google), profiles and roles, RLS, protecting Netlify Functions |
 
 The **coordinator** is the main Claude session running the `fitness-team` skill. It
 picks the panel, carries messages between agents, enforces the safety and legal gates,
