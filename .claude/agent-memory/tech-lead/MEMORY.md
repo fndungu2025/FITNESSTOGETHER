@@ -11,6 +11,11 @@ Keep under 200 lines; update or remove outdated lines. No personal data about ap
 - D-004: no weight question for TEEN; switching to TEEN deletes saved weight.
 - D-005: accounts required; usage tied to account; owner wants to see who keeps using it.
   Replaces the on-device-only plan.
+- D-006: usage tracking is a separate unticked opt-in; non-consenting = account + sign-up
+  date only on dashboard; metrics cover consenting users.
+- Legal (coordinator-01): weight range device-only at launch; teens pseudonymous on
+  dashboard, logged unmask; events 13 mo then aggregate; inactive 24 mo + 30-day warning;
+  US region; DPAs; no analytics pixels.
 
 ## My proposals (2026-11-30, M-001--reply-tech-lead; not yet decided)
 - catalogue.json + schema_version + JSON Schema validated in CI; stable slug ids.
@@ -37,14 +42,28 @@ Keep under 200 lines; update or remove outdated lines. No personal data about ap
 - localStorage = cache; "Delete my account"; CSP connect-src + Supabase; staging project
   for deploy previews; RLS tests + Playwright sign-in. Ranker/catalogue unchanged.
 
+## Data model (docs/data-model.md v0.1, 2026-12-15; my design)
+- profiles: age_group, teen_until (no birth date), style, body_focus[] max 2,
+  floor_opt_in, onboarding_completed_at, terms, tracking_consent, marketing (never TEEN),
+  last_active_on (only for 24-mo rule), deletion_warning_sent_at. No weight.
+- usage_events insert-only, RLS requires tracking_consent; consent_log; private
+  usage_daily_agg (no user id), owner_audit_log, deletion_log.
+- Owner = app_metadata.role owner + aal2; dash views via security-definer functions.
+- Jobs: pg_cron aggregate/purge 13 mo, teen birthday; Netlify scheduled inactive
+  warn/delete; Netlify fn delete-my-account. Withdrawal = roll up + delete raw events now.
+- Owner to-do: US project on Pro, sign DPAs (Supabase, Netlify, SMTP), owner MFA.
+
 ## Facts I verified (with source and date)
 - 2026-11-30: Netlify Identity deprecated 2025, reversed Feb 2026 (still supported, new
   pkg @netlify/identity); no database included. Source: netlify.com changelog/blog.
+- 2026-12-15: Supabase Pro daily backups 7 days (Team 14, Ent 30); PITR is a paid
+  add-on. Source: supabase.com/docs/guides/platform/backups. DPA signing steps not verified.
 - 2026-11-30: repo has only README + .claude team files + docs/TEAM.md; no site source.
 
 ## Open questions / follow-ups
 - tech-lead-01 -> ranking-data-scientist: ranker spec, hard filters vs scores, fixtures.
 - tech-lead-02 -> content-curator: video hosts, embeddability, first batch in schema.
-- tech-lead-03 -> legal + PM: weight on server?, teen dashboard view/parental consent,
-  retention, sign-in method.
+- tech-lead-03 -> legal + PM: mostly answered via coordinator-01/legal-01; still OPEN
+  in file (sign-in method, parental notice) as of 2026-12-15.
+- product-manager-03: I answered; waits on ranking-data-scientist.
 - Ask owner (via coordinator) where the live site source lives (Netlify deploy only?).

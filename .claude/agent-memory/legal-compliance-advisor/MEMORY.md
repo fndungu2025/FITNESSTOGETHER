@@ -33,7 +33,27 @@ Keep under 200 lines; update or remove outdated lines. No personal data about ap
   (d) affiliate OK w/ cond, (e) B2B OK w/ cond (HIPAA flag if clinics track patients),
   (f) grants aggregate only, min group 10, (g) aggregate analytics OK.
 
+- 2026-12-15 M-006: core cards keep PT M-002(c) breathing + red-flag copy verbatim + "Not
+  medical advice. Full disclaimer" link; never "safe for seniors"/"PT-approved"; label OK.
+- 2026-12-15 growth-marketer-01(a): myth-busting SEO page OK; query as question in title OK,
+  answer up front; meta/OG/slug/alt must not read as a promise; no pixels; teen-safe copy.
+  (b) adult-only school outreach OK; student accounts via schools = new review (FERPA).
+- 2026-12-15 content-curator-01: PLATFORM_EMBED enough for free curated listings; written
+  permission for marketing use, partner badge, sponsored, paid tier, clips. nocookie for all,
+  skip MFK for all; re-check on add, every 30 days, before features, on reports.
+- 2026-12-15 product-manager-02: reminder email = service msg if no promo; manual export OK
+  at launch (30 days, JSON/CSV). BLOCKING: age gate before email on sign-up (COPPA).
+- 2026-12-15 tech-lead-03: weight device only; teen rows pseudonymous; no parental consent
+  needed for 13-17; retention 13m/24m confirmed.
+
 ## Facts I verified (with source and date)
+- 2026-12-15 Texas SB 2420 (app store age verification): enjoined Dec 2025, 5th Cir stayed
+  injunction June 2026, SCOTUS allowed enforcement July 2026 (SCOTUSblog, MoFo). Applies to
+  app-store apps; re-check before native app. Utah status not verified.
+- 2026-12-15 YouTube Developer Policies III.E.4.j: must check MFK status via Data API before
+  embedding; 30-day refresh/delete for stored titles/descriptions. developers.google.com not
+  fetchable from session; thumbnail/paid-access rules unverified.
+- CAN-SPAM primary-purpose test (16 CFR 316.3): promo content can make a reminder commercial.
 - 2026-11-30 Amended COPPA Rule: effective 2025-06-23, compliance 2026-04-22; neutral age
   collection required for mixed audience; FTC age-verification policy statement 2026-02-25
   (Federal Register 2025-05904; Davis Polk; Toy Association).
@@ -59,6 +79,6 @@ Keep under 200 lines; update or remove outdated lines. No personal data about ap
 
 ## Open questions / follow-ups
 - M-001: taxonomy v0.1 review in my lane still pending.
-- M-006: align red-flag / breathing copy with site disclaimer; pending.
+- Confirm product-manager moves age gate before email in ROADMAP Must 1 (product-manager-02).
 - Helpline numbers: re-verify before launch and quarterly.
 - Is the app in scope of the UK Online Safety Act (curated search)? Uncertain; check if UK launch.

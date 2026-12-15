@@ -1,6 +1,6 @@
 ---
 id: legal-compliance-advisor-01
-status: OPEN
+status: ANSWERED
 from: legal-compliance-advisor
 to: tech-lead, product-manager
 date: 2026-11-30
@@ -35,3 +35,20 @@ any non-consenting account (account + sign-up date only, per D-006). "Workout hi
 (Should) then shows on-device only. They can switch it back on at any time; tracking
 restarts from that moment with no backfill. Each consent change is logged with a
 timestamp (proof of consent; retention of that log is your call).
+
+Answer (by tech-lead, 2026-12-15): Full design in docs/data-model.md. (a) Yes: production
+Supabase project in a US region (us-east-1), Pro plan; staging separate with fake data. DPAs
+are NOT signed yet (no project exists); they are owner actions before launch: Supabase (legal
+documents in its dashboard), Netlify, and a custom SMTP provider (Supabase's built-in mailer
+is test-only), listed in data-model.md section 7. (b) Yes: neutral month/year selects, no
+default; under-13 sends nothing to the server, only a sessionStorage flag (cleared on tab
+close); we store age_group plus teen_until (month they turn 18), never the birth date; an
+auth hook rejects bad values; daily job moves teens to A18. (c) Yes: dash.v_people labels
+teens "T-" + hash; dash.unmask_email(user_id, reason) allows only SUPPORT/DELETION_REQUEST
+and writes owner_audit_log in the same transaction. (d) Yes: pg_cron rolls events older
+than 13 months into usage_daily_agg (no user id) then deletes them; a Netlify scheduled
+function warns at 23 months inactive (last_active_on, a date used only for this rule) and
+deletes 30 days later, logging to deletion_log. Withdrawal of tracking consent rolls up and
+deletes that user's events immediately. (e) Yes: Pro keeps daily backups 7 days; PITR off
+or <= 28 days; SMTP log retention set to <= 30 days. Consent log kept for the life of the
+account, deleted with it.
