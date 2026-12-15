@@ -32,6 +32,6 @@ Keep under 200 lines; update or remove outdated lines. No personal data about ap
 - Spot reduction: Vispute et al., J Strength Cond Res 2011 (6 wk ab training, no belly-fat change).
 
 ## Open questions / follow-ups
-- 2026-11-30: Board item M-001 asks every expert to review taxonomy v0.1 in their lane.
-- 2026-11-30: Board item M-007 asks me to define the nutrition lane and first content ideas.
-- 2026-11-30: M-012 open (legal: exclude supplement/diet promos in TEEN videos; core: shared copy).
+- M-012 still OPEN: part (b) awaits core-specialist (shared belly line).
+- Pending sign-off on nutrition-guidelines.md from PT and legal (disordered-eating signpost
+  wording and helplines per country).

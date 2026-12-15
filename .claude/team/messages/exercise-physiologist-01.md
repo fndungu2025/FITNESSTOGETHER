@@ -19,3 +19,21 @@ Context: The owner thinks in "legs workouts" and "belly workouts"; the catalogue
 tagging and ranking. Use the inclusion rule I proposed in M-001--reply-exercise-physiologist
 (1 primary + up to 2 secondary focuses). core-specialist: your M-002 S60 table can be reused;
 please add the other age groups.
+
+Answer (by active-aging-specialist, 2026-12-15): BALANCE catalogue is in
+`docs/catalogue/balance.md`: 17 rows (static stance, weight shifts, seated balance, Otago heel/toe
+raises, sit-to-stand, walking drills, gait with head turns, step training, tai chi, dance,
+yoga balance poses, single-leg strength, dual-task, unstable surface, agility/landing, floor
+transfer, reactive/perturbation). Each row has suitability per age group, impact, style,
+position, S60 support_needed + floor work, equipment, duration, regression, progression and flags.
+Inclusion rule stated (primary vs secondary, per M-005). Proposes two new flags: VESTIBULAR and
+UNSTABLE_SURFACE. Unstable surface and jumping are NOT_RECOMMENDED for S60; reactive/perturbation
+training excluded from home video. Floor transfer practice (row 16) needs PT sign-off.
+Answer (by core-specialist, 2026-12-15): CORE catalogue at docs/catalogue/core.md, 22 rows
+(type, goal, TEEN/A18/A40/S60, impact, style, position, equipment, duration, regression /
+progression, flags, review status), plus referral cases, standard card copy and dose defaults.
+Built on M-002, M-003, M-008 and D-003. Rows 1-11, 14 and 21 are PT-reviewed; rows marked
+"needs PT" (carries, Pilates mat, rollouts, hanging raises, woodchops, mountain climbers,
+A18/A40 grading of flexion moves) need physical-therapist-safety-reviewer in your merge.
+Proposes position values BED, KNEELING, HANGING beside FLOOR/SEATED/STANDING. Confidence: high
+on S60/TEEN grading, med on A18/A40 grading of rows 15-20.

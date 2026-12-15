@@ -31,6 +31,18 @@ Keep under 200 lines; update or remove outdated lines. No personal data about ap
   (max 2x10-12, bodyweight, no anchored feet, LOADED_SPINAL_FLEXION tag), teen back-pain red flag
   (widened: worse on arching, >1-2 wk, night pain, leg symptoms).
 - BLOCKED: high-rep / timed / streak crunch, sit-up or plank "challenges" for TEEN (M-008).
+- S60+COMFORT legs (lower-body-specialist-01, 2026-12-15): APPROVED sit-to-stand (CHAIR),
+  wall mini squat, supported heel raise (WALL_COUNTER), standing hip abduction (hip-replacement
+  precaution copy), seated knee extension. OK_WITH_MODS floor bridge (bed default), low step-up
+  (SINGLE_LEG_LOAD+BALANCE_DEMAND, rail), supported split squat (no KNEELING). Unsupported
+  SINGLE_LEG_LOAD = NR for S60+COMFORT. Joint-replacement + DVT red-flag copy written.
+- strength-conditioning-coach-01 (2026-12-15): LOADED_OVERHEAD APPROVED (overhead carry NR
+  S60+COMFORT). LOADED_HINGE: raised start MODS; swings NR (new BALLISTIC flag); I disagreed
+  (med conf) on floor start: NR only S60+COMFORT, MODS for S60 STRENGTH (LIFTMOR).
+  S60 power: safe after 2+ wk slow version, controlled lowering, stop when speed drops.
+- M-001 reply filed: full safety_flags table per profile, SPINAL_FLEXION_REPEATED rename +
+  cut-off (5+ reps or 20+ s), BED cue, MAX_EFFORT_LIFT, INVERSION, BREATH_HOLD rules.
+  Recommended extending D-003 floor hiding to all floor work for S60+COMFORT (needs PM/RDS).
 
 ## Facts I verified (with source and date)
 - Too Fit to Fracture (Giangregorio et al., Osteoporos Int 2014; 2015): avoid loaded/

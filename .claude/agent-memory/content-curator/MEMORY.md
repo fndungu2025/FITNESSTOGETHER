@@ -27,12 +27,28 @@ Keep under 200 lines; update or remove outdated lines. No personal data about ap
 - quality_score + 6 sub-scores; instructor_credential + verified; regression/progression_shown.
 - language, captions (NONE/AUTO/HUMAN), verbal_cueing; rpe_min/rpe_max.
 
+## Answered 2026-12-15
+- low-impact-adaptive-specialist-02: no test-tagging (0 videos verified). Gave the two-tagger
+  pilot procedure (20 videos, kappa >= 0.8). Fields: wheelchair_accessible stored;
+  standing_supported derived from support_needed; no_jumping derived from stored has_jumps;
+  mobility_type[] closed enum, required when MOBILITY.
+- ranking-data-scientist-01: quality_score = mean((sub-1)/4) over 6 sub-scores; claims=1 or
+  technique=1 blocks publishing. alternative_id is checked in CI (not floor, same primary focus, S60 ok).
+  published_date + added_date + last_checked. Gap count unknown (empty catalogue).
+- tech-lead-02: YouTube only for now (youtube-nocookie frame-src), VIMEO reserved; embed
+  check via Data API status.embeddable/madeForKids; CSV/JSON column list given.
+
 ## Facts I verified (with source and date)
-- None yet (no videos sourced yet).
+- None yet (no videos sourced yet). 2026-12-15: WebFetch could not reach yogawithadriene.com
+  or retiree.uhc.com (outside the session's allowed network domains). WebSearch gives no YouTube IDs.
+  Sourcing needs youtube.com (and the Data API) allowed, or the owner's video export.
 
 ## Open questions / follow-ups
 - content-curator-01 to legal: does the YouTube embed alone count as permission; TEEN
   youtube-nocookie and "made for kids"; permission field values and when to re-check.
 - PT: cut-off for repeated spinal flexion; confirm BED position use.
-- To do: tagging guide, coverage matrix (first gaps: S60 x COMFORT and TEEN).
+- To do: tagging guide, coverage matrix (first gaps: S60 x COMFORT and TEEN); source S60
+  CORE floor and non-floor videos in pairs; get the live site's video list from the owner.
+- Ambiguities to settle with low-impact specialist: number for "occasional" jumps, cut-off for
+  "deep/fast", jogging in place, lead performer vs swap performer.
 - Next message id: content-curator-02.
