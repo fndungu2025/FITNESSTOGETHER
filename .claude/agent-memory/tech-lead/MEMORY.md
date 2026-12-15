@@ -61,7 +61,19 @@ Keep under 200 lines; update or remove outdated lines. No personal data about ap
 - Inconsistency flagged: roadmap = passwordless; mvp-flow S3 and data-model.md 1 still
   mention passwords. Needs aligning (ux + me).
 
+## PWA install (docs/pwa-install.md v0.1, 2026-12-15; my design)
+- Manifest + apple-touch-icon 180 + maskable 512; small SW caching app shell + catalogue
+  only; never Supabase, /.netlify/functions, /owner/, YouTube. Sign-out clears caches.
+- iOS: magic link opens Safari, separate storage -> email must carry 6-digit code; S2
+  leads with code in standalone. Asked ux in tech-lead-04 (also iOS install help page).
+- Most common mistake: relying on beforeinstallprompt, which iOS never fires.
+
 ## Facts I verified (with source and date)
+- 2026-12-15 (search summaries only): Chrome menu install needs no SW since 108/112;
+  prompt documented as still needing fetch handler; iOS 26 opens every Home Screen site
+  as web app by default; no beforeinstallprompt on iOS; manifest icons iOS 15.4+.
+  Blocked hosts here: web.dev, developer.chrome.com, MDN, supabase.com.
+  Unverified: Supabase OTP template variable/defaults.
 - 2026-11-30: Netlify Identity deprecated 2025, reversed Feb 2026 (still supported, new
   pkg @netlify/identity); no database included. Source: netlify.com changelog/blog.
 - 2026-12-15: Supabase Pro daily backups 7 days (Team 14, Ent 30); PITR is a paid
@@ -71,6 +83,7 @@ Keep under 200 lines; update or remove outdated lines. No personal data about ap
 ## Open questions / follow-ups
 - tech-lead-01 -> ranking-data-scientist: ranker spec, hard filters vs scores, fixtures.
 - tech-lead-02 -> content-curator: video hosts, embeddability, first batch in schema.
+- tech-lead-04 -> ux: S2 code box, iOS install help (OPEN).
 - tech-lead-03 -> legal + PM: mostly answered via coordinator-01/legal-01; still OPEN
   in file (sign-in method, parental notice) as of 2026-12-15.
 - product-manager-03: I answered; waits on ranking-data-scientist.

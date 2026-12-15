@@ -2,7 +2,7 @@
 
 Owner: tech-lead. Status: **DRAFT v0.1, 2026-12-15**. Nothing here is built yet; no
 Supabase project exists. Built on D-003 to D-006, `docs/ROADMAP.md`,
-`docs/data-model.md`, `docs/ranking-spec.md`, `docs/mvp-flow.md` and `docs/catalogue/`.
+`docs/data-model.md`, `docs/ranking-spec.md`, `docs/mvp-flow.md`, `docs/pwa-install.md` and `docs/catalogue/`.
 
 ## 1. System diagram
 
@@ -69,7 +69,12 @@ A Netlify function is added only for actions needing the service key (export, de
   .nvmrc                       Node version for local + Netlify + CI
   .env.example                 names of env vars only, no values
   src/
-    index.html                 S0 welcome, app shell
+    index.html                 S0 welcome, app shell; manifest + apple-touch-icon links
+    manifest.webmanifest       name, short_name, id, start_url, scope, display, icons
+    sw.js                      service worker: app shell + catalogue only (pwa-install.md)
+    icons/                     icon-192.png, icon-512.png, icon-maskable-512.png,
+                               apple-touch-icon.png (180, opaque)
+    install-help.html          iOS "Add to Home Screen" steps
     app.js                     router, screen wiring
     styles.css                 senior-friendly tokens, focus styles
     screens/                   one module per screen S1-S9 (mvp-flow.md)
@@ -78,7 +83,8 @@ A Netlify function is added only for actions needing the service key (export, de
     lib/storage.js             ft.profile.v1 localStorage, weight device-only, TEEN wipe
     lib/supabase.js            client with publishable key; auth, profile, events
     lib/events.js              3 fixed event types; no-op without consent
-    lib/embed.js               youtube-nocookie iframe on click, lazy
+    lib/embed.js               youtube-nocookie iframe on click, lazy; offline message
+    lib/install.js             beforeinstallprompt (Android), iOS help, standalone detect
     owner/index.html           owner dashboard v1 (noindex)
     owner/dashboard.js         calls dash.get_*(); renders tiles, funnel, people
   catalogue/
@@ -100,6 +106,8 @@ A Netlify function is added only for actions needing the service key (export, de
     storage.test.js            weight never serialized to network payloads, TEEN wipe
     e2e/smoke.spec.ts          Playwright: sign-up (staging), setup, results, delete
     e2e/a11y.spec.ts           axe on every screen
+    e2e/pwa.spec.ts            manifest valid, SW caches no Supabase or /owner/ entries
+    sw.test.js                 cache allow-list unit test
   lighthouserc.json            Lighthouse CI budgets (a11y >= 95, perf)
   .github/workflows/ci.yml     lint, unit, catalogue, pgTAP, e2e on deploy preview
   .github/dependabot.yml       weekly dependency updates
