@@ -1,0 +1,1824 @@
+{
+ "slots": {
+  "S60-01": {
+   "segment": "S60 COMFORT CORE",
+   "type": "C2 seated core (seated march, reach, Pallof)",
+   "min": 8,
+   "max": 15,
+   "queries": [
+    "seated core exercises for seniors chair",
+    "chair core workout older adults 10 minutes"
+   ]
+  },
+  "S60-02": {
+   "segment": "S60 COMFORT CORE",
+   "type": "C3 standing core (marches with brace, side reaches)",
+   "min": 8,
+   "max": 15,
+   "queries": [
+    "standing core exercises for seniors",
+    "standing core workout no floor older adults"
+   ]
+  },
+  "S60-03": {
+   "segment": "S60 COMFORT CORE",
+   "type": "C21 bed-based core (heel slides, bridge, breathing on bed)",
+   "min": 8,
+   "max": 15,
+   "queries": [
+    "core exercises in bed for seniors",
+    "bed exercises older adults gentle core"
+   ]
+  },
+  "S60-04": {
+   "segment": "S60 COMFORT CORE",
+   "type": "C6 wall/counter plank + C1 breath and brace",
+   "min": 5,
+   "max": 12,
+   "queries": [
+    "wall plank exercises for seniors",
+    "kitchen counter core exercises seniors"
+   ]
+  },
+  "S60-05": {
+   "segment": "S60 COMFORT CORE (floor, opt-in only)",
+   "type": "C4 dead bug / C10 glute bridge on mat; `alternative_id` -> S60-03",
+   "min": 8,
+   "max": 15,
+   "queries": [
+    "beginner dead bug and glute bridge for seniors",
+    "gentle floor core exercises older adults"
+   ]
+  },
+  "S60-06": {
+   "segment": "S60 COMFORT BALANCE",
+   "type": "B1 static stance progression + B4 Otago heel/toe raises",
+   "min": 8,
+   "max": 20,
+   "queries": [
+    "otago exercise programme balance exercises",
+    "balance exercises for seniors holding a chair"
+   ]
+  },
+  "S60-07": {
+   "segment": "S60 COMFORT BALANCE",
+   "type": "B9 tai chi (Tai Ji Quan style)",
+   "min": 15,
+   "max": 30,
+   "queries": [
+    "tai chi for seniors beginners",
+    "tai ji quan moving for better balance"
+   ]
+  },
+  "S60-08": {
+   "segment": "S60 COMFORT BALANCE",
+   "type": "B6 dynamic walking drills / B8 step training (rail or counter)",
+   "min": 5,
+   "max": 15,
+   "queries": [
+    "walking balance exercises for seniors heel to toe",
+    "step training balance exercises older adults"
+   ]
+  },
+  "S60-09": {
+   "segment": "S60 COMFORT LEGS",
+   "type": "L01 sit-to-stand / box squat",
+   "min": 8,
+   "max": 20,
+   "queries": [
+    "sit to stand exercise for seniors leg strength",
+    "chair squat workout for seniors"
+   ]
+  },
+  "S60-10": {
+   "segment": "S60 COMFORT LEGS",
+   "type": "L25 seated leg routine (+ L20 calf raises)",
+   "min": 10,
+   "max": 20,
+   "queries": [
+    "seated leg exercises for seniors",
+    "chair leg strengthening workout older adults"
+   ]
+  },
+  "S60-11": {
+   "segment": "S60 COMFORT MOBILITY",
+   "type": "M8 chair yoga",
+   "min": 15,
+   "max": 30,
+   "queries": [
+    "chair yoga for seniors",
+    "gentle chair yoga for beginners"
+   ]
+  },
+  "S60-12": {
+   "segment": "S60 COMFORT MOBILITY",
+   "type": "M1 joint mobility circuit (seated or standing-supported)",
+   "min": 5,
+   "max": 15,
+   "queries": [
+    "seated joint mobility routine seniors",
+    "gentle morning mobility routine older adults"
+   ]
+  },
+  "S60-13": {
+   "segment": "S60 COMFORT FULL",
+   "type": "F11 seated full-body strength (or F6 everyday function)",
+   "min": 15,
+   "max": 30,
+   "queries": [
+    "seated full body strength workout for seniors",
+    "chair exercises full body resistance band older adults"
+   ]
+  },
+  "S60-14": {
+   "segment": "S60 COMFORT CARDIO",
+   "type": "(provisional) low-impact walking / seated cardio",
+   "min": 10,
+   "max": 25,
+   "queries": [
+    "low impact indoor walking workout for seniors",
+    "seated cardio workout for seniors"
+   ]
+  },
+  "TEEN-01": {
+   "segment": "TEEN STANDARD CORE",
+   "type": "C4 dead bug, C5 bird dog, C7 plank, C8 side plank (anti-movement first)",
+   "min": 10,
+   "max": 15,
+   "queries": [
+    "core stability workout for athletes dead bug bird dog plank",
+    "beginner core stability routine for young athletes"
+   ]
+  },
+  "TEEN-02": {
+   "segment": "TEEN STRENGTH LEGS",
+   "type": "L02 bodyweight squat, L07 reverse lunge, L27 landing skills",
+   "min": 10,
+   "max": 20,
+   "queries": [
+    "bodyweight leg strength workout for young athletes",
+    "landing mechanics drills youth athletes"
+   ]
+  },
+  "TEEN-03": {
+   "segment": "TEEN STRENGTH FULL",
+   "type": "F1 bodyweight full-body strength, technique-led",
+   "min": 20,
+   "max": 30,
+   "queries": [
+    "youth strength training bodyweight technique full body",
+    "beginner bodyweight strength workout for teen athletes"
+   ]
+  },
+  "TEEN-04": {
+   "segment": "TEEN STANDARD CARDIO",
+   "type": "(provisional) neuromuscular warm-up (FIFA 11+ style), low jump volume with swaps",
+   "min": 10,
+   "max": 20,
+   "queries": [
+    "FIFA 11+ warm up full programme",
+    "dynamic warm up for youth athletes"
+   ]
+  },
+  "TEEN-05": {
+   "segment": "TEEN STANDARD MOBILITY",
+   "type": "M2 dynamic warm-up mobility / M16 recovery cool-down",
+   "min": 8,
+   "max": 15,
+   "queries": [
+    "mobility routine for young athletes",
+    "post practice stretching routine athletes"
+   ]
+  },
+  "TEEN-06": {
+   "segment": "TEEN STANDARD BALANCE",
+   "type": "B15 agility and landing / B12 single-leg stability",
+   "min": 10,
+   "max": 20,
+   "queries": [
+    "balance and agility drills for youth athletes",
+    "single leg balance exercises for athletes ankle stability"
+   ]
+  },
+  "TEEN-07": {
+   "segment": "TEEN COMFORT FULL",
+   "type": "L24 / F10 low-impact no-jump circuit",
+   "min": 15,
+   "max": 25,
+   "queries": [
+    "low impact full body workout no jumping beginner"
+   ]
+  },
+  "TEEN-08": {
+   "segment": "TEEN COMFORT MOBILITY",
+   "type": "M7 gentle / beginner yoga (no extreme flexibility)",
+   "min": 15,
+   "max": 25,
+   "queries": [
+    "beginner yoga for teens",
+    "yoga for athletes beginners flexibility"
+   ]
+  },
+  "A40-01": {
+   "segment": "A40 COMFORT LEGS",
+   "type": "L24 low-impact standing leg circuit",
+   "min": 15,
+   "max": 30,
+   "queries": [
+    "low impact leg workout no jumping standing"
+   ]
+  },
+  "A40-02": {
+   "segment": "A40 COMFORT CORE",
+   "type": "C3 standing core / C9 Pallof",
+   "min": 10,
+   "max": 15,
+   "queries": [
+    "standing core workout no floor low impact",
+    "standing core exercises with resistance band"
+   ]
+  },
+  "A40-03": {
+   "segment": "A40 COMFORT CARDIO",
+   "type": "(provisional) low-impact walking cardio",
+   "min": 15,
+   "max": 30,
+   "queries": [
+    "low impact walking workout 20 minutes no jumping"
+   ]
+  },
+  "A40-04": {
+   "segment": "A40 COMFORT MOBILITY",
+   "type": "M7 gentle hatha yoga (low floor transitions)",
+   "min": 20,
+   "max": 30,
+   "queries": [
+    "gentle yoga for beginners stiff body",
+    "gentle hatha yoga 20 minutes beginners"
+   ]
+  },
+  "A40-05": {
+   "segment": "A40 COMFORT BALANCE",
+   "type": "B11 yoga balance poses / B1 stance progression with wall",
+   "min": 10,
+   "max": 20,
+   "queries": [
+    "balance exercises for adults over 40",
+    "standing balance workout with wall support"
+   ]
+  },
+  "A40-06": {
+   "segment": "A40 STANDARD FULL",
+   "type": "F10 strength-endurance circuit, low impact",
+   "min": 20,
+   "max": 35,
+   "queries": [
+    "low impact full body dumbbell workout 30 minutes"
+   ]
+  },
+  "A40-07": {
+   "segment": "A40 STRENGTH LEGS",
+   "type": "L04 goblet squat + L14 Romanian deadlift",
+   "min": 20,
+   "max": 40,
+   "queries": [
+    "dumbbell leg workout goblet squat romanian deadlift"
+   ]
+  },
+  "A40-08": {
+   "segment": "A40 STRENGTH FULL",
+   "type": "F2 dumbbell full-body strength",
+   "min": 30,
+   "max": 45,
+   "queries": [
+    "dumbbell full body strength workout beginners",
+    "strength training over 40 dumbbells full body"
+   ]
+  },
+  "A40-09": {
+   "segment": "A40 STANDARD CORE",
+   "type": "C13 beginner Pilates-style mat work (neutral spine)",
+   "min": 10,
+   "max": 30,
+   "queries": [
+    "beginner pilates core workout neutral spine"
+   ]
+  },
+  "A40-10": {
+   "segment": "A40 STANDARD CARDIO",
+   "type": "(provisional) low-impact dance cardio with options",
+   "min": 15,
+   "max": 30,
+   "queries": [
+    "low impact cardio dance workout beginner"
+   ]
+  },
+  "A18-01": {
+   "segment": "A18 STANDARD CARDIO",
+   "type": "(provisional) HIIT with low-impact swaps shown",
+   "min": 15,
+   "max": 25,
+   "queries": [
+    "HIIT workout with low impact modifications"
+   ]
+  },
+  "A18-02": {
+   "segment": "A18 COMFORT CARDIO",
+   "type": "(provisional) no-jump cardio, larger-body-friendly cueing (M20 cues)",
+   "min": 15,
+   "max": 30,
+   "queries": [
+    "low impact cardio workout no jumping beginner",
+    "beginner friendly low impact cardio all bodies"
+   ]
+  },
+  "A18-03": {
+   "segment": "A18 STANDARD CORE",
+   "type": "C22 mixed core session (anti-movement led)",
+   "min": 10,
+   "max": 20,
+   "queries": [
+    "core workout plank dead bug side plank"
+   ]
+  },
+  "A18-04": {
+   "segment": "A18 STRENGTH CORE",
+   "type": "C9 Pallof press, C11/C12 carries, C17 ball rollout",
+   "min": 10,
+   "max": 20,
+   "queries": [
+    "core strength workout pallof press carries"
+   ]
+  },
+  "A18-05": {
+   "segment": "A18 STRENGTH LEGS",
+   "type": "L06 split squat, L07 reverse lunge, L09 Bulgarian split squat",
+   "min": 20,
+   "max": 40,
+   "queries": [
+    "dumbbell leg workout lunges split squats"
+   ]
+  },
+  "A18-06": {
+   "segment": "A18 STANDARD LEGS",
+   "type": "L28 plyometric legs with low-impact swaps shown",
+   "min": 15,
+   "max": 25,
+   "queries": [
+    "lower body plyometric workout with low impact options"
+   ]
+  },
+  "A18-07": {
+   "segment": "A18 STRENGTH FULL",
+   "type": "F2 dumbbell full-body strength",
+   "min": 30,
+   "max": 45,
+   "queries": [
+    "full body dumbbell strength workout 40 minutes"
+   ]
+  },
+  "A18-08": {
+   "segment": "A18 STANDARD FULL",
+   "type": "F1 bodyweight full body (includes a pull)",
+   "min": 20,
+   "max": 30,
+   "queries": [
+    "bodyweight full body workout no equipment beginner"
+   ]
+  },
+  "A18-09": {
+   "segment": "A18 COMFORT FULL",
+   "type": "F3 band full-body strength",
+   "min": 20,
+   "max": 30,
+   "queries": [
+    "resistance band full body workout"
+   ]
+  },
+  "A18-10": {
+   "segment": "A18 STANDARD MOBILITY",
+   "type": "M9 vinyasa / flow yoga",
+   "min": 20,
+   "max": 40,
+   "queries": [
+    "vinyasa flow yoga 30 minutes all levels"
+   ]
+  },
+  "A18-11": {
+   "segment": "A18-S60 COMFORT MOBILITY",
+   "type": "M5 wheelchair mobility and stretch (adaptive, all ages)",
+   "min": 10,
+   "max": 20,
+   "queries": [
+    "wheelchair mobility exercises upper body stretch",
+    "seated stretching routine wheelchair users"
+   ]
+  },
+  "A18-12": {
+   "segment": "A18 STANDARD BALANCE",
+   "type": "B12 single-leg strength and stability",
+   "min": 15,
+   "max": 25,
+   "queries": [
+    "single leg strength and balance workout"
+   ]
+  },
+  "UP-01": {
+   "segment": "S60 COMFORT UPPER",
+   "type": "U6 arm isolation / U2 chest press, seated",
+   "min": 10,
+   "max": 20,
+   "queries": [
+    "seated arm exercises for seniors with dumbbells"
+   ]
+  },
+  "UP-02": {
+   "segment": "A18 STRENGTH UPPER",
+   "type": "U1 push-up ladder (wall -> incline -> knee -> full)",
+   "min": 10,
+   "max": 20,
+   "queries": [
+    "push up progression workout wall incline knee"
+   ]
+  },
+  "UP-03": {
+   "segment": "A40 STRENGTH UPPER",
+   "type": "U2 / U3 / U7 dumbbell upper body",
+   "min": 20,
+   "max": 30,
+   "queries": [
+    "dumbbell upper body workout beginners"
+   ]
+  },
+  "BK-01": {
+   "segment": "S60 COMFORT BACK",
+   "type": "B6k upper-back and posture care (CARE, PT review)",
+   "min": 10,
+   "max": 15,
+   "queries": [
+    "seated posture exercises for seniors upper back"
+   ]
+  },
+  "BK-02": {
+   "segment": "A40 STRENGTH BACK",
+   "type": "B1k rows (band, supported dumbbell)",
+   "min": 15,
+   "max": 25,
+   "queries": [
+    "resistance band back workout rows"
+   ]
+  },
+  "BK-03": {
+   "segment": "TEEN STRENGTH BACK",
+   "type": "B1k rows + B3k hip-hinge technique (dowel drills, RIR 3+)",
+   "min": 15,
+   "max": 25,
+   "queries": [
+    "hip hinge technique dowel drill beginners",
+    "beginner back strength workout rows technique"
+   ]
+  }
+ },
+ "candidates": {
+  "S60-01": [
+   {
+    "id": "pwwISeTzCc4",
+    "title": "Seated Core Workout for Seniors, Beginners",
+    "channel": "Yes2Next",
+    "min": 9.5,
+    "published": "2023-10-10",
+    "desc": "This 10 minute Seated Core Workout for Seniors, Beginners will strengthen your core so you can do any daily activity with strength and ease. This exercise for seniors over 60 features 5  chair exercises, targeting your abdominals, back muscles, and obliques.   These senior exercises at home can be d"
+   },
+   {
+    "id": "-_1Sy1S2y2A",
+    "title": "Seated Core Exercises | Chair Workout | Decrease Back Pain!",
+    "channel": "Improved Health",
+    "min": 9.6,
+    "published": "2020-05-14",
+    "desc": "This video demonstrates and explains seated core strengthening exercises in a short, yet effective workout.  Start slow and work at a pace that is best for you.  All of these exercises are done safely in a chair and would be suitable for beginners, seniors, and anyone needing chair exercises rather "
+   },
+   {
+    "id": "6Ts-deSDnRM",
+    "title": "Simple Seated Core Strengthening Workout For Seniors | More Life Health",
+    "channel": "More Life Health Seniors",
+    "min": 10.6,
+    "published": "2018-08-06",
+    "desc": "In this video, I will guide you through a gentle and effective seated workout designed specifically for seniors. These core strengthening exercises can be done from the comfort of your chair, making them perfect for beginners or those looking to maintain fitness. The movements focus on improving sta"
+   }
+  ],
+  "S60-02": [
+   {
+    "id": "pwwISeTzCc4",
+    "title": "Seated Core Workout for Seniors, Beginners",
+    "channel": "Yes2Next",
+    "min": 9.5,
+    "published": "2023-10-10",
+    "desc": "This 10 minute Seated Core Workout for Seniors, Beginners will strengthen your core so you can do any daily activity with strength and ease. This exercise for seniors over 60 features 5  chair exercises, targeting your abdominals, back muscles, and obliques.   These senior exercises at home can be d"
+   },
+   {
+    "id": "cqvG7Tm9yok",
+    "title": "5 Standing Core Exercises for Seniors | SilverSneakers",
+    "channel": "SilverSneakers",
+    "min": 11.8,
+    "published": "2021-03-09",
+    "desc": "Join us today, as SilverSneakers Master Trainer Sharlyn guides us through 5 exercises that will work your core from every angle. Your core which extends from your rib cage to your hips and around to the muscles that support your spine is the inner support system that helps you stay upright. Strength"
+   },
+   {
+    "id": "iMRs5SYUKrA",
+    "title": "The 3 Best Core Exercises (to Do Every Day)",
+    "channel": "Will Harlow \u2013\u00a0Over-Fifties Specialist Physio",
+    "min": 11.8,
+    "published": "2023-09-18",
+    "desc": "*Free Stronger for Life Roadmap Exercise Plan for 50+:* Click here for a free exercise plan tailored to your level: https://roadmap.lifelongmobility.co/?video=iMRs5SYUKrA  *Other Ways I Can Help:* \u2022 Join my Lifelong Mobility Program (12\u2011week follow\u2011along plans + support community):  https://lifelong"
+   }
+  ],
+  "S60-03": [
+   {
+    "id": "iMRs5SYUKrA",
+    "title": "The 3 Best Core Exercises (to Do Every Day)",
+    "channel": "Will Harlow \u2013\u00a0Over-Fifties Specialist Physio",
+    "min": 11.8,
+    "published": "2023-09-18",
+    "desc": "*Free Stronger for Life Roadmap Exercise Plan for 50+:* Click here for a free exercise plan tailored to your level: https://roadmap.lifelongmobility.co/?video=iMRs5SYUKrA  *Other Ways I Can Help:* \u2022 Join my Lifelong Mobility Program (12\u2011week follow\u2011along plans + support community):  https://lifelong"
+   },
+   {
+    "id": "2LFpdBdwk5g",
+    "title": "Core Exercises On Your Bed For Seniors",
+    "channel": "SKILLS AND WELLNESS",
+    "min": 11.1,
+    "published": "2022-05-01",
+    "desc": "Have you ever wondered why you still have poor balance even though you feel you have been doing your therapy diligently?  In this video I am going to tell you the missing component and hopefully you will soon be able to stand up and walk again.  Even though you have been doing your therapy diligentl"
+   },
+   {
+    "id": "Uqov33fu7Gw",
+    "title": "3 Core Strength Exercises to Do in Bed (Ages 50+)",
+    "channel": "Will Harlow \u2013\u00a0Over-Fifties Specialist Physio",
+    "min": 10.6,
+    "published": "2024-06-09",
+    "desc": "\u2022 Get Will's Sunday Times Bestseller, Thriving Beyond Fifty, here: https://hayhs.com/TBF_pp_pb_az \u2022 Find the Lifelong Mobility Program here: https://lifelongmobility.co/lifelongmobility?video=Uqov33fu7Gw \u2022 Get the \u201cUltimate Guide to Building Muscle & Strength Over Age 50\u201d video bonus FREE here: http"
+   },
+   {
+    "id": "2HI549Rwpq0",
+    "title": "The ONLY 2 Core Exercises You Need After 60 (No Planks)",
+    "channel": "Will Harlow \u2013\u00a0Over-Fifties Specialist Physio",
+    "min": 9.2,
+    "published": "2026-03-17",
+    "desc": "*Free Stronger for Life Roadmap Exercise Plan for 50+:* Click here for a free exercise plan tailored to your level: https://roadmap.lifelongmobility.co/?video=2HI549Rwpq0  Get my NEW book, Independence for Life, here: https://hayhs.com/ifl_pp_pb_az  *Other Ways I Can Help:* \u2022 Join my Lifelong Mobili"
+   }
+  ],
+  "S60-04": [
+   {
+    "id": "2HI549Rwpq0",
+    "title": "The ONLY 2 Core Exercises You Need After 60 (No Planks)",
+    "channel": "Will Harlow \u2013\u00a0Over-Fifties Specialist Physio",
+    "min": 9.2,
+    "published": "2026-03-17",
+    "desc": "*Free Stronger for Life Roadmap Exercise Plan for 50+:* Click here for a free exercise plan tailored to your level: https://roadmap.lifelongmobility.co/?video=2HI549Rwpq0  Get my NEW book, Independence for Life, here: https://hayhs.com/ifl_pp_pb_az  *Other Ways I Can Help:* \u2022 Join my Lifelong Mobili"
+   },
+   {
+    "id": "4ob2pdBH5TA",
+    "title": "5 min Kitchen Counter Workout",
+    "channel": "BoneSmart Pilates\u00ae",
+    "min": 6.3,
+    "published": "2017-07-12",
+    "desc": "Short, time-efficient standing workout you can do in your kitchen between lattes!  Targets hip and leg strength, core, flexibility, and balance - great for when you're tight on time and want a quick fix. Let me know in the comments section below, how you did!   Safe for osteoporosis, disc issues, ba"
+   },
+   {
+    "id": "nSbrmxxTYxY",
+    "title": "10 Minute Kitchen Counter Workout",
+    "channel": "Sarah Pyper Lifestyle",
+    "min": 9.3,
+    "published": "2021-05-18",
+    "desc": "If you've got 10 minutes, you can workout your lower body, upper body and abs in your kitchen-no equipment necessary  *do a second set of the abs for full 10 mins!"
+   },
+   {
+    "id": "96u40xZKAi8",
+    "title": "5 Minute Kitchen Counter Workout | Simple Exercises for Seniors",
+    "channel": "Yes2Next",
+    "min": 7.6,
+    "published": "2023-04-18",
+    "desc": "This 5 minute kitchen counter workout will build strength without fancy equipment .Get improved health with these simple exercises for seniors and beginners! Incorporate these 7 moves while you cook!   00:00 Introduction 00:39 Warm Up 01:20 Plank with arm challenge 02:06 Push Up 02:38 Mini Squat 03:"
+   }
+  ],
+  "S60-05": [
+   {
+    "id": "pwwISeTzCc4",
+    "title": "Seated Core Workout for Seniors, Beginners",
+    "channel": "Yes2Next",
+    "min": 9.5,
+    "published": "2023-10-10",
+    "desc": "This 10 minute Seated Core Workout for Seniors, Beginners will strengthen your core so you can do any daily activity with strength and ease. This exercise for seniors over 60 features 5  chair exercises, targeting your abdominals, back muscles, and obliques.   These senior exercises at home can be d"
+   },
+   {
+    "id": "6Ts-deSDnRM",
+    "title": "Simple Seated Core Strengthening Workout For Seniors | More Life Health",
+    "channel": "More Life Health Seniors",
+    "min": 10.6,
+    "published": "2018-08-06",
+    "desc": "In this video, I will guide you through a gentle and effective seated workout designed specifically for seniors. These core strengthening exercises can be done from the comfort of your chair, making them perfect for beginners or those looking to maintain fitness. The movements focus on improving sta"
+   },
+   {
+    "id": "iMRs5SYUKrA",
+    "title": "The 3 Best Core Exercises (to Do Every Day)",
+    "channel": "Will Harlow \u2013\u00a0Over-Fifties Specialist Physio",
+    "min": 11.8,
+    "published": "2023-09-18",
+    "desc": "*Free Stronger for Life Roadmap Exercise Plan for 50+:* Click here for a free exercise plan tailored to your level: https://roadmap.lifelongmobility.co/?video=iMRs5SYUKrA  *Other Ways I Can Help:* \u2022 Join my Lifelong Mobility Program (12\u2011week follow\u2011along plans + support community):  https://lifelong"
+   },
+   {
+    "id": "2HI549Rwpq0",
+    "title": "The ONLY 2 Core Exercises You Need After 60 (No Planks)",
+    "channel": "Will Harlow \u2013\u00a0Over-Fifties Specialist Physio",
+    "min": 9.2,
+    "published": "2026-03-17",
+    "desc": "*Free Stronger for Life Roadmap Exercise Plan for 50+:* Click here for a free exercise plan tailored to your level: https://roadmap.lifelongmobility.co/?video=2HI549Rwpq0  Get my NEW book, Independence for Life, here: https://hayhs.com/ifl_pp_pb_az  *Other Ways I Can Help:* \u2022 Join my Lifelong Mobili"
+   }
+  ],
+  "S60-06": [
+   {
+    "id": "pwwISeTzCc4",
+    "title": "Seated Core Workout for Seniors, Beginners",
+    "channel": "Yes2Next",
+    "min": 9.5,
+    "published": "2023-10-10",
+    "desc": "This 10 minute Seated Core Workout for Seniors, Beginners will strengthen your core so you can do any daily activity with strength and ease. This exercise for seniors over 60 features 5  chair exercises, targeting your abdominals, back muscles, and obliques.   These senior exercises at home can be d"
+   },
+   {
+    "id": "Ecx5sm9rrHE",
+    "title": "OTAGO EXERCISE PROGRAMME",
+    "channel": "Physio Support.",
+    "min": 13.4,
+    "published": "2025-02-23",
+    "desc": "Home exercise program for strength and balance improvement to reduce the risk of fall and improve walking confidence."
+   },
+   {
+    "id": "uth_9K3EmDI",
+    "title": "10 Minute Balance Exercises - To Do Everyday for Improved Balance!",
+    "channel": "Jessica Valant",
+    "min": 12.5,
+    "published": "2023-06-05",
+    "desc": "Jessica Valant, physical therapist and Pilates Teacher, takes you through these 10 Minute Balance Exercises you can do everyday to improve balance! These exercises for better balance can be done anywhere and will help with balance, strength and preventing falls. Everyone could benefit from doing the"
+   },
+   {
+    "id": "t2SCv3fhxYs",
+    "title": "How to Improve Balance | Senior Exercises for Balance",
+    "channel": "Yes2Next",
+    "min": 16.4,
+    "published": "2024-04-23",
+    "desc": "This How to Improve Balance | Senior Exercises for Balance video features 9 exercises to prevent falls. These exercises for seniors over 50 are designed to strengthen your lower body muscles, including the glutes, hamstrings, calves, back, and abdominals, helping you stay steady on your feet.   This"
+   }
+  ],
+  "S60-07": [
+   {
+    "id": "zEfbLtJErJc",
+    "title": "Tai Chi Walking to Improve Balance & Prevent Falls | Seniors 50+",
+    "channel": "Yes2Next",
+    "min": 28.1,
+    "published": "2026-06-16",
+    "desc": "Tai Chi Walking to Improve Balance & Prevent Falls | Seniors 50+ is a gentle walking workout designed to help improve balance, coordination, stability, and confidence while moving. This Tai Chi-inspired walking workout combines mindful movement, forward and backward walking, weight shifting, and coo"
+   },
+   {
+    "id": "W4SneqcSNFM",
+    "title": "Tai Ji Quan; Moving For Better Balance",
+    "channel": "&settle",
+    "min": 19.0,
+    "published": "2021-03-31",
+    "desc": "Intro, Forms 1-8, Outro   ~We move through twice, first with, and then without cues!  Join me for Part 2 classes begin April 27th, 2021!! 10:45-11:45 Tuesday/Thursday  Post a comment if you would like more information on taking a live Zoom class with me."
+   }
+  ],
+  "S60-08": [
+   {
+    "id": "uJZk7jafw-o",
+    "title": "10 Exercises for Balance and Fall Prevention // Full Follow Along Workout",
+    "channel": "SeniorShape Fitness",
+    "min": 13.6,
+    "published": "2023-04-24",
+    "desc": "Please join me for this important video to have better balance. I will not only tell you the best balance exercises to do, but I will also walk you through the entire workout. These exercises were specifically designed to strengthen the supporting muscle groups that all play an important role in bal"
+   },
+   {
+    "id": "uth_9K3EmDI",
+    "title": "10 Minute Balance Exercises - To Do Everyday for Improved Balance!",
+    "channel": "Jessica Valant",
+    "min": 12.5,
+    "published": "2023-06-05",
+    "desc": "Jessica Valant, physical therapist and Pilates Teacher, takes you through these 10 Minute Balance Exercises you can do everyday to improve balance! These exercises for better balance can be done anywhere and will help with balance, strength and preventing falls. Everyone could benefit from doing the"
+   },
+   {
+    "id": "wcZDEmP2Ruo",
+    "title": "Most Balance Exercises DON\u2019T WORK! What to Do Instead (50+)",
+    "channel": "Will Harlow \u2013\u00a0Over-Fifties Specialist Physio",
+    "min": 6.0,
+    "published": "2024-11-25",
+    "desc": "\u2022 Get Will's Sunday Times Bestseller, Thriving Beyond Fifty, here: https://hayhs.com/TBF_pp_pb_az \u2022 Find the Lifelong Mobility Program here: https://lifelongmobility.co/lifelongmobility?video=wcZDEmP2Ruo \u2022 Get the \u201cUltimate Guide to Building Muscle & Strength Over Age 50\u201d video bonus FREE here: http"
+   },
+   {
+    "id": "piWwMqJ7CjY",
+    "title": "Most Balance Exercises Fail \u2014 Do THIS for 10 Days (60+)",
+    "channel": "Will Harlow \u2013\u00a0Over-Fifties Specialist Physio",
+    "min": 9.3,
+    "published": "2025-06-27",
+    "desc": "\u2022 Get your 100% free Stronger for Life Roadmap exercise guide here: https://roadmap.lifelongmobility.co/?video=piWwMqJ7CjY \u2022 Find the Lifelong Mobility Program here: https://lifelongmobility.co/lifelongmobility?video=piWwMqJ7CjY \u2022 Get Will's Sunday Times Bestseller, Thriving Beyond Fifty, here: http"
+   }
+  ],
+  "S60-09": [
+   {
+    "id": "rv-vv0t_U-0",
+    "title": "THIS #1 Chair Exercise That Rebuilds Leg Strength Without Standing (Doctor Explains)",
+    "channel": "Seniors Circle",
+    "min": 18.9,
+    "published": "2026-09-08",
+    "desc": "Most people over 60 don't realize how fast leg strength disappears. Studies show you can lose up to 3% of your leg muscle every single year after 60 \u2014 and weak legs are the number 1 reason older adults lose their independence. But here's what most doctors won't tell you: you don't need to stand, you"
+   },
+   {
+    "id": "8BcPHWGQO44",
+    "title": "Seated Exercises for Older Adults",
+    "channel": "Dartmouth Health",
+    "min": 9.7,
+    "published": "2012-08-13",
+    "desc": "As we age, physical activity helps us attain our goals, maintain our functioning and promote comfort. In addition, routine exercise can help reduce arthritis pain, improve mood, sleep and blood sugar control, as well as affect memory.   This video includes both balance and strengthening exercises, w"
+   },
+   {
+    "id": "w2jbtOQ_bdM",
+    "title": "Increase Hip Strength: Modified Chair Squats for Seniors",
+    "channel": "Margaret Martin, Physical Therapist",
+    "min": 10.4,
+    "published": "2021-08-14",
+    "desc": "Physical Therapist Margaret Martin demonstrates chair squats for seniors. When I say \"seniors\" I mean anyone over the age of 55 (I don't mean to offend anyone). I find that I have clients who have lost considerable strength by the age of 50 and 55 because they have not been strength training on a re"
+   },
+   {
+    "id": "IkIEA5pJkeM",
+    "title": "5 Best Chair Exercises for Ages 65+",
+    "channel": "Will Harlow \u2013\u00a0Over-Fifties Specialist Physio",
+    "min": 12.9,
+    "published": "2024-03-27",
+    "desc": "\u2022 Get Will's Sunday Times Bestseller, Thriving Beyond Fifty, here: https://hayhs.com/TBF_pp_pb_az \u2022 Find the Lifelong Mobility Program here: https://lifelongmobility.co/lifelongmobility?video=IkIEA5pJkeM \u2022 Get the \u201cUltimate Guide to Building Muscle & Strength Over Age 50\u201d video bonus FREE here: http"
+   }
+  ],
+  "S60-10": [
+   {
+    "id": "ZNZXBDdJWns",
+    "title": "Transform Weak Knees: 5 Chair Exercises for Seniors",
+    "channel": "Yes2Next",
+    "min": 12.5,
+    "published": "2024-02-20",
+    "desc": "Welcome to our Transform Weak Knees: Chair Exercises for Seniors video. Strengthening muscles around your knees can help lessen knee pain. This resistance band workout, featuring 5 exercises for seniors over 60, will help provide more support for this important joint.  Aim for 2 to 3 sets of these k"
+   },
+   {
+    "id": "z4uaQIfNNZw",
+    "title": "10-Minute Seated Leg Workout (With a Chair for Beginners and Seniors)",
+    "channel": "Vive Health",
+    "min": 10.5,
+    "published": "2022-04-15",
+    "desc": "Watch and follow along with Coach O, CPT,  while he walks us through an awesome 10-minute leg workout that you can do completely from your chair at home! This is perfect for seniors and those with limited mobility or balance. Doing a leg workout is important because it improves form and athleticism."
+   }
+  ],
+  "S60-11": [
+   {
+    "id": "1DYH5ud3zHo",
+    "title": "Gentle Chair Yoga for Beginners and Seniors",
+    "channel": "Yoga with Kassandra",
+    "min": 18.1,
+    "published": "2019-07-11",
+    "desc": "Chair yoga is a wonderful practice for every body, suitable for beginners and seniors. FULL CHAIR YOGA COURSE: https://www.udemy.com/chair-yoga/?couponCode=KRCHAIR  Hey yogis, this week I'm offering you an easy chair yoga sequence that's suitable for all experience levels, a great yoga class for beg"
+   },
+   {
+    "id": "cgaDPZ8UdZY",
+    "title": "Chair Yoga for Seniors & Beginners // Energizing Seated Stretches",
+    "channel": "SeniorShape Fitness",
+    "min": 21.7,
+    "published": "2022-07-25",
+    "desc": "Thank you for joining me for this all seated gentle yet invigorating chair yoga video! In this session we will focus more on breathing through traditional yoga poses that are gentle and will leave you feeling taller and energized. Please use a sturdy chair that doesn't have arms/sides. Also grab a s"
+   },
+   {
+    "id": "-rBDxFKJtlE",
+    "title": "Energizing Chair Yoga for Seniors & Beginners // 25 minute Dynamic Flow",
+    "channel": "SeniorShape Fitness",
+    "min": 25.8,
+    "published": "2023-12-26",
+    "desc": "Thank you for joining me for this seated chair yoga class. You will feel energized yet relaxed after completing these dynamic movements. This is a great 25 minute workout that is perfect for seniors and beginners or for anyone who is not comfortable getting on the floor. There are several exercises "
+   },
+   {
+    "id": "pciXaO4wtug",
+    "title": "Chair Yoga Stretch for Beginners, Seniors & Everyone || 30 minutes",
+    "channel": "SeniorShape Fitness",
+    "min": 29.1,
+    "published": "2021-04-19",
+    "desc": "Unwind, stretch and feel amazing with this great yoga workout all done in the comfort of a chair at home.   This video is easy to follow and is perfect for all fitness levels.  In 30 minutes you will decrease stress and relieve sore and achy muscles and joints.  As always, please go at a pace you ar"
+   }
+  ],
+  "S60-12": [
+   {
+    "id": "sl1Q0elcJP0",
+    "title": "THE BEST Full Body Workout For Arthritis Or Inflammation | All Seated | Beginner Level | 10Min",
+    "channel": "Senior Fitness With Meredith",
+    "min": 10.8,
+    "published": "2022-08-14",
+    "desc": "Visit Us Online https://www.SeniorFitnessWithMeredith.com  Sign Up for our Newsletter http://www.SeniorFitnessWithMeredith.com/Subscribe  Get Your Custom Workout Plan From Meredith! https://www.seniorfitnesswithmeredith.com/product/your-custom-7-day-workout-plan/  Shop\u00a0 https://www.SeniorFitnessWith"
+   },
+   {
+    "id": "N4-SqO2IRfQ",
+    "title": "10 minute Standing Stretches // Mobility Exercises, Osteoporosis Friendly!",
+    "channel": "SeniorShape Fitness",
+    "min": 10.9,
+    "published": "2025-03-17",
+    "desc": "Start your day off right with this morning (or anytime) 10 minute stretch and mobility routine. It's the perfect amount of activity to wake up your muscles and increase your range of motion. You'll enjoy these pilates inspired moves that will leave you feeling great! This video would also be great u"
+   },
+   {
+    "id": "gDIa8DfsBFw",
+    "title": "Healthy Joint Exercises For Seniors | Gentle Chair Exercises For Seniors | More Life Health",
+    "channel": "More Life Health Seniors",
+    "min": 13.5,
+    "published": "2019-02-22",
+    "desc": "In this video, I\u2019ll guide you through gentle chair exercises specifically designed to promote healthy joints in seniors. These low-impact movements are perfect for improving mobility, flexibility, and reducing discomfort in the joints. Whether you're looking to enhance your daily activities or stay "
+   },
+   {
+    "id": "6Zncnylsb6s",
+    "title": "Gentle Seated Tai Chi | Joint Mobility | Seniors & Beginners",
+    "channel": "Itstimefitness",
+    "min": 11.7,
+    "published": "2026-09-14",
+    "desc": "Enjoy this 10 min gentle seated Tai Chi modified and designed to encourage shoulder and joint mobility, especially if you experience stiffness or feel tight through the joints. This is a gentle, chair-based practice suitable for older adults, beginners and anyone who prefers to exercise while seated"
+   }
+  ],
+  "S60-13": [
+   {
+    "id": "gXB3NhOAalk",
+    "title": "Chair Yoga Stretch & Strength // Seated Exercises for Seniors & Beginners",
+    "channel": "SeniorShape Fitness",
+    "min": 28.7,
+    "published": "2022-03-14",
+    "desc": "This delightful seated workout incorporates both yoga to improve mobility and flexibility as well as the use of one hand weight to improve strength and build bone mass.   30 minute chair yoga will leave you feeling great, both relaxed and energized throughout your entire body.  I'm using one 3 pound"
+   },
+   {
+    "id": "sSnWkSh-9K0",
+    "title": "Seated Strength Training Exercises! Arms & Abs // Chair Workout for Seniors & Beginners",
+    "channel": "SeniorShape Fitness",
+    "min": 25.3,
+    "published": "2025-02-03",
+    "desc": "You'll love this chair workout that builds strength, mobility and flexibility all in the comfort of a seated position. This seated workout focuses on our upper body and core. It's the perfect video if you are new to strength training and want to build muscle mass and improve bone density.  You can d"
+   },
+   {
+    "id": "VulVBKeDi5A",
+    "title": "15 min. FULL BODY SEATED STRENGTH WORKOUT!",
+    "channel": "Jenny McClendon",
+    "min": 20.1,
+    "published": "2022-08-12",
+    "desc": "This is a 15 minute full body strengthening workout you can do in a seated position.  This is perfect for beginners and seniors.  This workout will be fun and easy to follow.  You will need a pair of hand weights for this.  If you don't have hand weights, you can hold two soup cans or two full water"
+   },
+   {
+    "id": "UrZxuZRt-a4",
+    "title": "SEATED Upper Body Strength Exercises | Chair Exercises for Seniors and Beginners",
+    "channel": "Improved Health Chair Workouts",
+    "min": 29.6,
+    "published": "2023-09-14",
+    "desc": "Today is all about working the upper body to get stronger. We'll slow down to really feel the muscles working, and go through two sets to challenge the muscles in order to see progress. Doing upper body strength exercises is crucial to building and maintaining strength, especially for seniors. If yo"
+   }
+  ],
+  "S60-14": [
+   {
+    "id": "Hfdajt9lWFo",
+    "title": "20-minute Indoor Walking Workout for Seniors, Beginner Exercisers",
+    "channel": "Yes2Next",
+    "min": 22.7,
+    "published": "2020-10-05",
+    "desc": "This 20-minute indoor walking workout will help improve your cardiovascular health by getting your heart rate up with exercises that work your entire body including your legs, glutes, core, and upper body. Perfect for seniors and beginner exercisers. There are about 2400 steps in this video.  Marchi"
+   },
+   {
+    "id": "bO6NNfX_1ns",
+    "title": "10-minute Indoor Walking Workout for Seniors, Beginner Exercisers",
+    "channel": "Yes2Next",
+    "min": 13.1,
+    "published": "2020-08-17",
+    "desc": "This 10-minute indoor walking workout will help improve your cardiovascular health by getting your heart rate up and increasing strength with exercises that work your legs, glutes, core and upper body. Perfect for seniors and beginner exercisers. This workout is about 1200 steps, more or less depend"
+   },
+   {
+    "id": "jgmwEuteZp8",
+    "title": "Walk at Home | Low Impact Walking Exercise for Seniors | Gentle Moves",
+    "channel": "Improved Health",
+    "min": 10.5,
+    "published": "2021-01-12",
+    "desc": "Walk at home with this gentle 10 minute low impact walking workout designed for seniors and those new to exercise.  It is purposely designed with gentle moves for seniors and beginners with no complicated moves.    Wishing you improved health, Jules  **IMPORTANT HEALTH & SAFETY DISCLAIMER**  The wor"
+   }
+  ],
+  "TEEN-01": [
+   {
+    "id": "iMRs5SYUKrA",
+    "title": "The 3 Best Core Exercises (to Do Every Day)",
+    "channel": "Will Harlow \u2013\u00a0Over-Fifties Specialist Physio",
+    "min": 11.8,
+    "published": "2023-09-18",
+    "desc": "*Free Stronger for Life Roadmap Exercise Plan for 50+:* Click here for a free exercise plan tailored to your level: https://roadmap.lifelongmobility.co/?video=iMRs5SYUKrA  *Other Ways I Can Help:* \u2022 Join my Lifelong Mobility Program (12\u2011week follow\u2011along plans + support community):  https://lifelong"
+   },
+   {
+    "id": "MO7w7ojcEck",
+    "title": "10-Minute Core Workout For Runners (No Repeat, No Equipment)",
+    "channel": "nourishmovelove",
+    "min": 11.2,
+    "published": "2025-04-30",
+    "desc": "The best, no equipment core exercises for runners!  \ud83c\udfc3\u200d\u2640\ufe0f FREE 2-Week Strength + Running Workout Plan: https://nourishmovelove.kit.com/strength-training-for-runners \ud83d\uddd3\ufe0f FREE 30-Day Abs Challenge: https://nourishmovelove.kit.com/30-day-abs-challenge/   \ud83d\udc9c Become a member of Team NML (for exclusive worko"
+   },
+   {
+    "id": "Jc75w4ksvLg",
+    "title": "10 Minute Core Workout For Footballers | Follow Along Workout For Athletes",
+    "channel": "7mlc",
+    "min": 12.0,
+    "published": "2023-01-23",
+    "desc": "In today's video, I take you through a full 10 minute core workout to strengthen the entire core. Core strength is vita for all footballers to help boost performance and reduce overuse injuries. Complete this workout 2-3 times per week for maximum benefits.   Links to my equipment:  Rebounder: https"
+   },
+   {
+    "id": "8oG7U22sEjg",
+    "title": "10 Minute CORE Workout for Athletes (FOLLOW ALONG)",
+    "channel": "Soheil Var",
+    "min": 10.3,
+    "published": "2023-01-31",
+    "desc": "This workout targets your entire core - front/back & left/right - so it's great for athletes! Come back to this video whenever you want to work out your core   Creative Director: https://www.instagram.com/princealli/  Follow the Journey: https://www.instagram.com/soheil.var/ https://www.tiktok.com/@"
+   }
+  ],
+  "TEEN-02": [
+   {
+    "id": "_nnE3QrlsHk",
+    "title": "Lower Body Workout For Footballers | Leg Strength With Conditioning/No Equipment",
+    "channel": "Futbol Fit",
+    "min": 11.9,
+    "published": "2025-05-31",
+    "desc": "Link to FREE programs coming soon!   In today's session, Calvin and I will be doing a 10 minute leg workout tailored specifically for footballers. We have 10 different bodyweight exercises to build leg strength, power, and endurance. In between each strength exercise we have conditioning (stationary"
+   },
+   {
+    "id": "DK3PDkcTnGc",
+    "title": "15 MINUTE FULL BODY STRENGTH || At home workout for athletes and soccer players || No equipment!",
+    "channel": "Brittany Wilson Isenhour",
+    "min": 16.4,
+    "published": "2024-01-10",
+    "desc": "I hope you enjoy this 15 minute full body at home strength workout for athletes and soccer players. Congrats on taking another step towards your goals!   Follow me: www.instagram.com/Brittany1Wilson https://www.tiktok.com/@brittany1wilson  DISCLAIMER: Please consult your doctor or health care profes"
+   }
+  ],
+  "TEEN-03": [
+   {
+    "id": "Q2cMMnUuKYQ",
+    "title": "20 Minute Full Body Strength Workout (No Equipment/No Repeat)",
+    "channel": "Juice & Toya",
+    "min": 25.0,
+    "published": "2021-04-05",
+    "desc": "Tap in with us for a 20 minute FULL BODY strength building workout that requires no equipment! This workout focuses on 'time under tension'---meaning each exercises will be performed slow and controlled to ensure your muscles are fully engaged. This is a great workout for beginners who want to build"
+   },
+   {
+    "id": "1IJorUVTwWw",
+    "title": "20-Minute Follow Along Bodyweight Workout (No Equipment) | Military Fitness",
+    "channel": "Gritty Soldier",
+    "min": 20.7,
+    "published": "2026-04-16",
+    "desc": "This is 20 minutes of WORK. No equipment, no fluff, just a full-body bodyweight workout designed to build strength, burn fat, and test your conditioning. Do your absolute best to keep up with me as we go through this workout. If you need to stop at anytime, that's fine, just pause the video to catch"
+   },
+   {
+    "id": "rSohL4gWm9A",
+    "title": "20-Minute Total Arms Workout - No Equipment With Warm Up at Home | Sweat with SELF",
+    "channel": "SELF",
+    "min": 21.2,
+    "published": "2021-02-11",
+    "desc": "Fitness instructors LaToya and Julius guide us in a 20 minute arm workout and warm-up focusing on opening up your shoulders and arms, including both standard and modified versions of each exercise. This workout consists of arm circles, chest openers/arm pulls, supermans, downward dog planks, in and "
+   },
+   {
+    "id": "tvqtiJIcnvs",
+    "title": "Injury Prevention: 20 Min Strengthening Routine for Runners",
+    "channel": "Run Better with Ash",
+    "min": 22.0,
+    "published": "2023-12-06",
+    "desc": "Stop guessing why it hurts. Map your weaknesses in 2 minutes. \ud83d\udccd \ud83d\udcf2 Join the App Waitlist & Get the Free Scan: https://runbetterwithash.com/run-better-app-landing-page  Build a Bulletproof Body:  \ud83c\udfcb\ufe0f 12-Week System: https://runbetterwithash.com/injury-proof-your-runs-page \ud83e\udd1d 1-on-1 Coaching: https://run"
+   }
+  ],
+  "TEEN-04": [
+   {
+    "id": "X5YyunLZzBc",
+    "title": "FIFA 11+ Injury Prevention Program (Plus FREE Handouts)",
+    "channel": "E3 Rehab",
+    "min": 11.6,
+    "published": "2020-11-19",
+    "desc": "\ud83d\udcaa Get the FIFA 11+ Program for free: https://e3rehab.com/newsletter/  The FIFA 11+ is effective in reducing the risk of injuries by about 40% when performed at least twice per week. Compliance to the program is key, and this can be aided by performing the running exercises before the training sessio"
+   },
+   {
+    "id": "joRg1_9bsNI",
+    "title": "Fifa 11 the only warm up you will every need",
+    "channel": "Session Share",
+    "min": 16.8,
+    "published": "2025-10-22",
+    "desc": "In todays session we are going to look at the recommend dynamic warm up recommended by the governing bodies the Fifa 11 plus. In this video I will show you stages 1 and stages 3. In a future video I will show all parts of the Fifa 11 plus however I feel the exercises are good for pre season not for "
+   }
+  ],
+  "TEEN-05": [
+   {
+    "id": "6lZOHgfq7tQ",
+    "title": "5 Stretches Every Youth Athlete Must Do Daily!",
+    "channel": "Jon White",
+    "min": 8.9,
+    "published": "2023-08-28",
+    "desc": "Are you a youth athlete\u2014or a coach, parent, or manager of one? In this video, Jon, a specialist in sports injuries and physiotherapy, shares *5 stretches every youth athlete must do daily* to stay active, prevent injuries, and avoid common growth-related conditions like Osgood-Schlatter Disease and "
+   },
+   {
+    "id": "A5pZbUI5Uuk",
+    "title": "5 Mobility Exercises EVERY Athlete Should Do!",
+    "channel": "Garage Strength",
+    "min": 14.0,
+    "published": "2021-01-21",
+    "desc": "Sign Up for FREE for 7 Days of our Athlete Strength Training App - Peak Strength \ud83d\udc49   https://www.peakstrength.app/?utm_source=YT&utm_medium=Video&utm_campaign=APP&utm_content=MobilityAthletes  Strength Coach Dane Miller breaks down the 5 best mobility exercises that every athlete should do to improv"
+   },
+   {
+    "id": "bg5ltVL3fok",
+    "title": "The Only MOBILITY Routine you need for Flexibility",
+    "channel": "Strength Side",
+    "min": 11.8,
+    "published": "2023-03-25",
+    "desc": "If you're looking to prioritize your flexibility this year this routine is perfect for you. This is a weekly mobility routine that you can use whether you are a beginner or fitness regular. We have found these stretching exercises to be the most effective if done consistently. Get ready for a more m"
+   }
+  ],
+  "TEEN-06": [
+   {
+    "id": "mr0YhNAc4a8",
+    "title": "Chronic Ankle Instability | Recurrent Lateral Sprains (Strength | Plyometrics | Balance Exercises)",
+    "channel": "E3 Rehab",
+    "min": 12.8,
+    "published": "2021-08-29",
+    "desc": "\ud83d\udcaa Get our Ankle Resilience program here: https://e3rehab.com/programs/resilience/ankle-resilience/  Do you have lingering issues from an old ankle sprain? Are you confident in your ability to quickly hop back and forth? How\u2019s your dynamic balance? Can you perform both of these tests on your injured "
+   },
+   {
+    "id": "8_37SPJ_x6g",
+    "title": "Stability Balance Workout for Runners: Unlock Your Potential",
+    "channel": "Run Better with Ash",
+    "min": 15.2,
+    "published": "2023-05-20",
+    "desc": "Stop guessing why it hurts. Map your weaknesses in 2 minutes. \ud83d\udccd \ud83d\udcf2 Join the App Waitlist & Get the Free Scan: https://runbetterwithash.com/run-better-app-landing-page  Build a Bulletproof Body:  \ud83c\udfcb\ufe0f 12-Week System: https://runbetterwithash.com/injury-proof-your-runs-page \ud83e\udd1d 1-on-1 Coaching: https://run"
+   },
+   {
+    "id": "S5xKokqeOb4",
+    "title": "Build Strong Feet: Exercises To Strengthen Your Foot & Ankle",
+    "channel": "E3 Rehab",
+    "min": 17.9,
+    "published": "2024-01-14",
+    "desc": "\ud83d\udcaa Get our programs here: https://e3rehab.com/programs/  Whether you are recovering from an injury, or are simply looking to maximize performance, I am going to show you exercises that will improve your range of motion, control, and strength of the muscles around your feet and ankles.  \ud83e\udde0 Membership: "
+   }
+  ],
+  "TEEN-07": [
+   {
+    "id": "H38ach0TmWM",
+    "title": "20 Min Full Body Workout (No Equipment)",
+    "channel": "MadFit",
+    "min": 19.1,
+    "published": "2026-01-30",
+    "desc": "This full body workout requires no equipment and can be done anywhere. A 20-minute at-home workout designed to strengthen your entire body using controlled, functional movements. Perfect for anyone looking for a simple, effective full body routine without weights.  \ud83d\udcf7 *Follow me on Instagram:* [madfi"
+   },
+   {
+    "id": "tPSOmm7hD3w",
+    "title": "Intense No Jumping TABATA Workout // Low Impact Exercises",
+    "channel": "Heather Robertson",
+    "min": 18.0,
+    "published": "2021-10-28",
+    "desc": "Get ready for an intense No Jumping Tabata! These low impact exercises are still high in intensity and will get that heart rate up and have you sweating even without jumping! No equipment needed today so all you need to do is clear some space, follow along and do YOUR best! Let's get it team :)  #wo"
+   },
+   {
+    "id": "XzLMr7qz6UE",
+    "title": "15 min LOW IMPACT HIIT WORKOUT | Full Body | No Jumping | No Repeats",
+    "channel": "fitbymik",
+    "min": 15.7,
+    "published": "2022-03-02",
+    "desc": "Join me for a 15 minute LOW IMPACT HIIT WORKOUT to work the whole body. There is no jumping but it's still high intensity. Intervals will be 45 seconds on and 15 seconds rest. So grab your mat and let's get sweating! \ud83d\udc9e xox Mik  EQUIPMENT: - Mat (optional)  \ud83d\udc9e WOMEN'S BEST LEGGINGS (affiliate link): \ud83d\udc9e"
+   },
+   {
+    "id": "UZ3U0X5fb1Y",
+    "title": "20 MIN NO REPEATS Full Body HIIT Workout (With Weights)",
+    "channel": "Heather Robertson",
+    "min": 19.9,
+    "published": "2025-09-09",
+    "desc": "Welcome to today's No Repeats FULL BODY HIIT Workout with dumbbells! One full body HIIT circuit to power through and just one round of each compound exercise -  dig deep and give it your all! This is a quick and effective workout that you can do at home or the gym for a total body sweat \ud83d\udd25    #strong"
+   }
+  ],
+  "TEEN-08": [
+   {
+    "id": "J8Z-qnvCP2o",
+    "title": "Yoga For Teens - Beginners Class 20 Minutes",
+    "channel": "Raynourish Wellness ",
+    "min": 19.0,
+    "published": "2019-09-03",
+    "desc": "Yoga for teens is an introductory style class, great for someone just starting out on their yoga journey. With teens in mind for this class, it can still be beneficial for all ages.   If you like these yoga classes, consider subscribing to my channel: http://bit.ly/2Ss8pQ9  Stay connected -- Instagr"
+   },
+   {
+    "id": "6kJgTouHHeE",
+    "title": "Yoga for Beginners | Teens Yoga Class with Yoga Ed.",
+    "channel": "Yoga Ed.",
+    "min": 16.1,
+    "published": "2019-07-18",
+    "desc": "A 15-minute teens yoga class for beginners with Yoga Ed, created for ages 13-18.  Discover more classes for children and teens: https://academy.yogaed.com/p/subscription-pass"
+   }
+  ],
+  "A40-01": [
+   {
+    "id": "w35fj6FhitU",
+    "title": "20 Minute STANDING Knee Friendly Lower Body Workout with Dumbbells - NO squats NO lunges workout",
+    "channel": "Audrey Koomar - Home Workouts",
+    "min": 25.3,
+    "published": "2023-07-17",
+    "desc": "Today I am taking you through a 20 minute knee-friendly lower body workout with dumbbells! It is a no squats no lunges workout making it safe for your knees. It is also an apartment friendly leg workout since there are no jumping exercises. This low impact leg workout will strengthen your entire low"
+   },
+   {
+    "id": "Cq8xjqDLPKg",
+    "title": "15 MIN LEG/BOOTY/THIGH WORKOUT (No Equipment Killer Legs)",
+    "channel": "MadFit",
+    "min": 16.6,
+    "published": "2023-05-16",
+    "desc": "Try this killer at home LEG/BUTT/THIGH workout with NO EQUIPMENT! Get ready to feel the burn \ud83d\udd25  #LegWorkout #Fitness #Workout   \ud83d\udc49\ud83c\udffc DOWNLOAD THE MADFIT APP HERE: https://madfit.app.link/e/store \ud83d\udc49\ud83c\udffc DONATE TO LEARNING FOR HUMANITY: https://learningforhumanity.org/madfit/  \u2b50\ufe0f WARM UP FIRST! : https://yo"
+   }
+  ],
+  "A40-02": [
+   {
+    "id": "nV50KXgcgDo",
+    "title": "10 Minute Standing Abs HIIT Workout [NO REPEAT/ LOW IMPACT]",
+    "channel": "Juice & Toya",
+    "min": 13.3,
+    "published": "2023-06-13",
+    "desc": "Tired of doing those boring crunches and sit ups on the floor? Tap in with us for a 10 Minute low impact HIIT workout focused on activating your abs and turning up the heart rate. Even though this was made to target the core, we're getting the arms and legs active through 10 different standing movem"
+   },
+   {
+    "id": "DNqkPbglnjU",
+    "title": "10 min STANDING ABS Workout (No Equipment, No Repeats)",
+    "channel": "MadFit",
+    "min": 11.9,
+    "published": "2024-02-07",
+    "desc": "No sitting, laying down, or crunches in this Standing Abs Workout. 10 minutes of core work. No equipment needed in this bodyweight ab workout! No repeats! #fitness #homeworkout #workout  \ud83d\udc49\ud83c\udffc DOWNLOAD THE MADFIT APP HERE: https://madfit.app.link/e/store  \u2b50\ufe0f WARM UP FIRST! : https://youtube.com/playlis"
+   },
+   {
+    "id": "mEq49IuMKto",
+    "title": "10 MIN STANDING ABS Workout (No Equipment, No Repeats)",
+    "channel": "MadFit",
+    "min": 12.1,
+    "published": "2025-04-30",
+    "desc": "No sitting, laying down, or crunches in this Standing Abs Workout. 10 minutes of core work. No equipment needed in this bodyweight ab workout! No repeats!  \ud83d\udcf7 *Follow me on Instagram:* [madfit.ig](https://www.instagram.com/madfit.ig)   \ud83d\udcf1 *Download the MadFit App:* https://madfit.app.link/e/store \ud83c\udfb6 *M"
+   }
+  ],
+  "A40-03": [
+   {
+    "id": "Hfdajt9lWFo",
+    "title": "20-minute Indoor Walking Workout for Seniors, Beginner Exercisers",
+    "channel": "Yes2Next",
+    "min": 22.7,
+    "published": "2020-10-05",
+    "desc": "This 20-minute indoor walking workout will help improve your cardiovascular health by getting your heart rate up with exercises that work your entire body including your legs, glutes, core, and upper body. Perfect for seniors and beginner exercisers. There are about 2400 steps in this video.  Marchi"
+   },
+   {
+    "id": "Q8ono-PyE0I",
+    "title": "Weight training workout over 40 female FULL BODY 20min FB7",
+    "channel": "Cheryl Coulombe",
+    "min": 18.3,
+    "published": "2022-10-30",
+    "desc": "Weight training workout over 40 female. 20min full body all standing workout with dumbbells.  #weighttraining #homeworkout #dumbbell  ____  Warm Up     Triset ONE  15 reps each | back-to-back exercises 1. Goblet squat, 40lbs / 18kg (my dumbbell weight for reference only)  2. Horizontal chest press, "
+   },
+   {
+    "id": "4YinNlKvrcA",
+    "title": "These 7 Exercises Build Muscle FASTEST for Ages 50+",
+    "channel": "Will Harlow \u2013\u00a0Over-Fifties Specialist Physio",
+    "min": 18.3,
+    "published": "2025-07-14",
+    "desc": "*Free Stronger for Life Roadmap Exercise Plan for 50+:* Click here for a free exercise plan tailored to your level: https://roadmap.lifelongmobility.co/?video=4YinNlKvrcA  *Other Ways I Can Help:* \u2022 Join my Lifelong Mobility Program (12\u2011week follow\u2011along plans + support community): https://lifelongm"
+   }
+  ],
+  "A40-04": [
+   {
+    "id": "bHDdKDPFUmE",
+    "title": "Yoga for Sore Muscles - Easy Stretches for Stiffness",
+    "channel": "Yoga with Kassandra",
+    "min": 29.0,
+    "published": "2018-02-15",
+    "desc": "A 30 minute yoga class for sore muscles to relieve stiffness and tension. \ud83c\udf1e Join the 30-Day Yoga & Pilates Morning Challenge: https://bit.ly/30dayyogalates \u2705FREE WEEKLY YOGA CLASSES http://bit.ly/ywkassandra  Hey yogis, by popular request here's a 30 minute yoga class for sore muscles! This sequence"
+   },
+   {
+    "id": "2IcWJobNDck",
+    "title": "Morning Mobility Yoga | Wake Up and Stretch!",
+    "channel": "Yoga With Adriene",
+    "min": 22.4,
+    "published": "2024-09-21",
+    "desc": "Circulate Synovial Fluid with this well-rounded 22-minute morning mobility practice. It is designed for you to tune into your body and enhance your range of motion so that you can take on daily activities with strength and grace. Morning Mobility practice is also an excellent way to reduce stiffness"
+   }
+  ],
+  "A40-05": [
+   {
+    "id": "uJZk7jafw-o",
+    "title": "10 Exercises for Balance and Fall Prevention // Full Follow Along Workout",
+    "channel": "SeniorShape Fitness",
+    "min": 13.6,
+    "published": "2023-04-24",
+    "desc": "Please join me for this important video to have better balance. I will not only tell you the best balance exercises to do, but I will also walk you through the entire workout. These exercises were specifically designed to strengthen the supporting muscle groups that all play an important role in bal"
+   },
+   {
+    "id": "uth_9K3EmDI",
+    "title": "10 Minute Balance Exercises - To Do Everyday for Improved Balance!",
+    "channel": "Jessica Valant",
+    "min": 12.5,
+    "published": "2023-06-05",
+    "desc": "Jessica Valant, physical therapist and Pilates Teacher, takes you through these 10 Minute Balance Exercises you can do everyday to improve balance! These exercises for better balance can be done anywhere and will help with balance, strength and preventing falls. Everyone could benefit from doing the"
+   }
+  ],
+  "A40-06": [
+   {
+    "id": "XnkZkRkRysg",
+    "title": "30 Minute Full Body Dumbbell Workout and Mobility!",
+    "channel": "Sydney Cummings Houdyshell",
+    "min": 31.8,
+    "published": "2026-11-14",
+    "desc": "Follow along with the full VELOCITY Program calendar (exercises, sets, and progress tracking space for you) \ud83d\udc49 https://shop.royalchange.fit/collections/workout-calendars  Crush this 30-minute full body workout to focus on compound lifting and mobility! Three rounds of 40 seconds of work, 7 exercises,"
+   },
+   {
+    "id": "XVQd3CBwbiM",
+    "title": "30 Minute Full Body Dumbbell Workout NO REPEAT + NO JUMPING",
+    "channel": "Dan the HIIT Man",
+    "min": 30.5,
+    "published": "2025-08-26",
+    "desc": "Join me for a 30 minute FULL BODY dumbbell workout that will push you from start to finish, improving your overall strength and conditioning. This is a no repeat format that targets every muscle group in your body, plus there's no jumping \u2013 so it's apartment friendly and low impact on your joints.  "
+   },
+   {
+    "id": "-vGcK_1glIk",
+    "title": "30 Minute Full Body Dumbbell Strength Workout [All Standing/No Repeat]",
+    "channel": "Juice & Toya",
+    "min": 33.1,
+    "published": "2024-06-03",
+    "desc": "Tap in with us for another Full Body Strength Workout that will leave you feeling pumped! We will take you through 3 groups of 7 exercises that are  different but similar variations of each other. All you'll need for this workout is a pair or multiple sets of dumbbells to challenge you with each exe"
+   },
+   {
+    "id": "KIcAjq0MuoI",
+    "title": "30 MIN KILLER Full Body Workout - With Weights - No Jumping - No Repeat Home Workout",
+    "channel": "growingannanas",
+    "min": 33.2,
+    "published": "2022-06-18",
+    "desc": "30 min Killer Full Body Workout which is APARTMENT FRIENDLY! You can do this dumbbell workout anywhere Team! Improve your Strength and Stamina and work your whole body in just 30 minutes \ud83d\udcaa Are you ready? Let's do it!  \u25b8 Muscles Worked: Full Body \u25b8 Time: 30 Min \u25b8 Equipment: Medium Dumbbells (I'm usin"
+   }
+  ],
+  "A40-07": [
+   {
+    "id": "ZZI__bqlBkQ",
+    "title": "20 Minute Dumbbell Leg Workout at Home - Squats, RDLs | Caroline Girvan",
+    "channel": "Caroline Girvan",
+    "min": 26.4,
+    "published": "2021-12-07",
+    "desc": "It\u2019s time for some squats and RDLs!   Yes\u20262 main exercises with lots of variations to make this 20 minute leg workout intense yet incorporating a lot of work!  All you will need is a pair of dumbbells! The dumbbells I am using throughout are 15kg each!   It is important with Romanian Deadlifts (RDLs"
+   },
+   {
+    "id": "N9_11gKQGqM",
+    "title": "15 Minute HARD-WORKING Hamstrings | RDL Dumbbell Workout",
+    "channel": "Caroline Girvan",
+    "min": 20.1,
+    "published": "2021-03-26",
+    "desc": "Hamstrings, glutes, lower back and adductors all targeted in this 15 minute Romanian deadlift focused session!   For this workout you will need a pair of dumbbells or one heavier dumbbell/barbell/kettlebell. I also use a mat to set my dumbbells on and for cool down.  The dumbbells I am using for you"
+   },
+   {
+    "id": "x5PAjQrG_UM",
+    "title": "20-Min Dumbbell Workout To Build Stronger Leg Muscles!",
+    "channel": "Midas Movement",
+    "min": 23.5,
+    "published": "2025-06-02",
+    "desc": "Target Muscles: Quads, Glutes, Hamstrings & Calves Length: approx. 20-25 mins Equipment Needed: Dumbbells  Full program: https://www.midasmvmt.com/programs/split-build-30-ii  Free workouts and programs on the MIDASMVMT platform: https://www.midasmvmt.com  Instagram - @midasmvmt  00:00 Intro 01:14 Wa"
+   }
+  ],
+  "A40-08": [
+   {
+    "id": "XnkZkRkRysg",
+    "title": "30 Minute Full Body Dumbbell Workout and Mobility!",
+    "channel": "Sydney Cummings Houdyshell",
+    "min": 31.8,
+    "published": "2026-11-14",
+    "desc": "Follow along with the full VELOCITY Program calendar (exercises, sets, and progress tracking space for you) \ud83d\udc49 https://shop.royalchange.fit/collections/workout-calendars  Crush this 30-minute full body workout to focus on compound lifting and mobility! Three rounds of 40 seconds of work, 7 exercises,"
+   },
+   {
+    "id": "0yYiErHenzs",
+    "title": "Full Body Beginner Dumbbell Workout",
+    "channel": "growwithjo",
+    "min": 30.3,
+    "published": "2021-10-05",
+    "desc": "Its time to get our sweat on, but with a STRENGTH workout this time!  This full body dumbbell workout at home is perfect to build lean muscle and see amazing changes in your physique.  This dumbbell workout is complete with a warm up (bodyweight) and cool down to make sure that your heart rate comes"
+   },
+   {
+    "id": "GViX8riaHX4",
+    "title": "30 Min FULL BODY DUMBBELL WORKOUT at Home | Muscle Building",
+    "channel": "Caroline Girvan",
+    "min": 36.5,
+    "published": "2020-08-03",
+    "desc": "This is a follow along 30 minute full body dumbbell workout that will target every muscle group with compound movement to help you become stronger, build lean muscle, burn energy for hours after completing and basically leave you feeling awesome!!   The exercises are performed for 30 seconds each, 3"
+   },
+   {
+    "id": "6Xr8EOWJrvY",
+    "title": "30 Minute Full Body Dumbbell Workout (Guided Audio Cues + Modifications)",
+    "channel": "Juice & Toya",
+    "min": 36.0,
+    "published": "2025-10-29",
+    "desc": "We're back to guide you through a solid strength training session. This workout is a great starting place for a beginner or someone who loves to stay mindful of form while working out. Drop a comment and let us know if you want more workouts like this!  Subscribe To Our App [7 DAYS FREE]: https://ww"
+   }
+  ],
+  "A40-09": [
+   {
+    "id": "iMRs5SYUKrA",
+    "title": "The 3 Best Core Exercises (to Do Every Day)",
+    "channel": "Will Harlow \u2013\u00a0Over-Fifties Specialist Physio",
+    "min": 11.8,
+    "published": "2023-09-18",
+    "desc": "*Free Stronger for Life Roadmap Exercise Plan for 50+:* Click here for a free exercise plan tailored to your level: https://roadmap.lifelongmobility.co/?video=iMRs5SYUKrA  *Other Ways I Can Help:* \u2022 Join my Lifelong Mobility Program (12\u2011week follow\u2011along plans + support community):  https://lifelong"
+   },
+   {
+    "id": "VX575lyjcmI",
+    "title": "Osteoporosis Safe Workout | Neutral Spine Pilates",
+    "channel": "Trifecta Pilates",
+    "min": 28.2,
+    "published": "2022-06-17",
+    "desc": "If you\u2019re looking for an Osteopenia or Osteoporosis Safe Workout with your Pilates practice, try this 30 minute mat Pilates class.  We\u2019ll maintain a neutral position with the spine during this entire class. As always if there\u2019s an exercise that feels too challenging or is not good for you, pick a di"
+   },
+   {
+    "id": "FPC0xK5TQoA",
+    "title": "Best Pilates Core & Total Body Workout | Yoga Dose",
+    "channel": "Yoga Dose",
+    "min": 25.4,
+    "published": "2017-06-13",
+    "desc": "The Pilates Introductory routine is a great all around total body workout. It's important to go slow and take time to learn to properly engage the core in all the exercises even if you're athletic or advanced in Yoga or other disciplines.  Even if you aren't a beginner you're going to get a great wo"
+   }
+  ],
+  "A40-10": [
+   {
+    "id": "7SUQzX4djtc",
+    "title": "Low impact Cardio Workout / Beginners / CARDIO SIN SALTOS PARA PRINCIPIANTES",
+    "channel": "CARDIO DANCE WITH CLAU & PATY",
+    "min": 25.4,
+    "published": "2022-01-19",
+    "desc": "\u2b07\ufe0f If you are new to exercise, you should understand that there is the possibility of physical injure. Please notice that if you performing any exercise o program, you agree that you do so at your own risk. This channel offers fitness workout and  is not intended to be a substitud for professional m"
+   },
+   {
+    "id": "ka4tN6RJvgQ",
+    "title": "Walk Off Belly Fat With Zumba\u250216 Min Dance Workout\u2502No Jumping, Beginners Welcome",
+    "channel": "Get Fit With Rick",
+    "min": 16.1,
+    "published": "2023-10-31",
+    "desc": "Alright, folks, it's Rick here, and if you've been on the hunt for a zumba walking workout that's gonna get your feet moving and heart pumping, you've hit the jackpot. Today's video is the real deal \u2013 a zumba dance walking workout that's just perfect for all my zumba dance workout for beginners walk"
+   }
+  ],
+  "A18-01": [
+   {
+    "id": "PByJ6khBeNk",
+    "title": "15-Minute Bodyweight Low Impact HIIT: Dynamic Full Body Exercises",
+    "channel": "FitnessBlender",
+    "min": 16.1,
+    "published": "2025-03-30",
+    "desc": "Learn more about this 15-Minute Bodyweight Low Impact HIIT workout @ https://gofb.info/15MinLowImpactHIIT  Upgrade your routine with FB Plus\u2014enjoy ad-free workouts, full access, and exclusive training programs @ https://gofb.info/FBPlus  NEW: Exclusive workout videos + 5, 10 & 30 Day Workout Challen"
+   },
+   {
+    "id": "uyxOhWTln_s",
+    "title": "15 Minute High Intensity Cardio Workout (With Modifications)",
+    "channel": "Juice & Toya",
+    "min": 16.7,
+    "published": "2021-01-24",
+    "desc": "Follow along with us for a quick 15 minute high intensity cardio workout that WILL work up a sweat in no time! You can do this workout anywhere and we have modifications so all fitness levels can do this. If you tried the workout and some of the modifications are too difficult for you, drop a questi"
+   },
+   {
+    "id": "NYrgex0VmiM",
+    "title": "15 min CARDIO PARTY HIIT WORKOUT | No Squats | High Impact + Low Impact Options (Pregnancy Friendly)",
+    "channel": "fitbymik",
+    "min": 15.9,
+    "published": "2025-02-19",
+    "desc": "Join in for a 15 minute CARDIO HIIT WORKOUT to get your sweat on! Get ready for a super fun and high intensity routine. Both high impact and low impact options will be provided throughout. We'll be moving to the beat of the music which will make it fly by! This routine is all standing and also has n"
+   }
+  ],
+  "A18-02": [
+   {
+    "id": "7SUQzX4djtc",
+    "title": "Low impact Cardio Workout / Beginners / CARDIO SIN SALTOS PARA PRINCIPIANTES",
+    "channel": "CARDIO DANCE WITH CLAU & PATY",
+    "min": 25.4,
+    "published": "2022-01-19",
+    "desc": "\u2b07\ufe0f If you are new to exercise, you should understand that there is the possibility of physical injure. Please notice that if you performing any exercise o program, you agree that you do so at your own risk. This channel offers fitness workout and  is not intended to be a substitud for professional m"
+   },
+   {
+    "id": "3oitzTfujXs",
+    "title": "15 MIN BEGINNER CARDIO WORKOUT (No Jumping, Small Space Friendly, No Equipment)",
+    "channel": "MadFit",
+    "min": 17.5,
+    "published": "2024-10-30",
+    "desc": "Do this 15 minute beginner, full body, cardio workout with me at home! This is a non-stop cardio routine with basic, low impact, NO JUMPING exercises for beginners. No equipment needed. Just yourself! \ud83d\udc49\ud83c\udffc DOWNLOAD THE MADFIT APP HERE: https://madfit.app.link/e/store \ud83d\udc49\ud83c\udffc MADFIT FITNESS ESSENTIALS (mats"
+   },
+   {
+    "id": "JKJ4g42mY0A",
+    "title": "Low Impact CARDIO (No Jumping, No Equipment Workout)",
+    "channel": "Heather Robertson",
+    "min": 25.7,
+    "published": "2024-04-17",
+    "desc": "Time to get in that CARDIO my friends!! This is a low impact cardio workout meaning there is no jumping - but remember low impact does NOT mean low intensity! We are bringing the heat and getting our sweat on with this one. No equipment needed so just clear some space and follow along! #lowimpactwor"
+   }
+  ],
+  "A18-03": [
+   {
+    "id": "iMRs5SYUKrA",
+    "title": "The 3 Best Core Exercises (to Do Every Day)",
+    "channel": "Will Harlow \u2013\u00a0Over-Fifties Specialist Physio",
+    "min": 11.8,
+    "published": "2023-09-18",
+    "desc": "*Free Stronger for Life Roadmap Exercise Plan for 50+:* Click here for a free exercise plan tailored to your level: https://roadmap.lifelongmobility.co/?video=iMRs5SYUKrA  *Other Ways I Can Help:* \u2022 Join my Lifelong Mobility Program (12\u2011week follow\u2011along plans + support community):  https://lifelong"
+   },
+   {
+    "id": "kMyMc7t-yDQ",
+    "title": "10-Minute Deep Core & Pelvic Floor Workout | No Repeat, No Equipment",
+    "channel": "nourishmovelove",
+    "min": 10.7,
+    "published": "2025-10-17",
+    "desc": "If you find it hard to engage your core, THIS deep core workout is for you! In just 10 minutes, we\u2019ll target the muscles that matter most \u2014 your deep core and pelvic floor. Perfect for postpartum recovery, diastasis recti healing, or just building serious strength from the inside out.  \ud83d\udc49 Download ou"
+   },
+   {
+    "id": "_K42-V9aQPQ",
+    "title": "Beginners 10 Minute Core and Lower Body Workout | Day 1 | No Weight",
+    "channel": "CoachDent",
+    "min": 12.8,
+    "published": "2026-12-15",
+    "desc": "*Beginners 10 Minute Core and Lower Body Workout | Day 1 | No Weight*  Start the year with this simple beginner workout from Coach Den. It uses body weight only, with no equipment or weights needed. You'll follow along with five exercises, working 30 seconds on and resting 30 seconds between each on"
+   },
+   {
+    "id": "BnolCvdbJ5A",
+    "title": "15 Minute Core Stability Workout   No Equipment",
+    "channel": "KoSer Fit",
+    "min": 14.8,
+    "published": "2026-12-13",
+    "desc": "Follow along with 15 rounds of bodyweight exercises for core control and stability. Includes dead bugs, planks, bird dogs and more.  Exercises and timestamps 00:00  Dead Bug 01:00  Bear Plank 02:00  Single-Leg Glute Bridge 03:00  Bird Dog 04:00  Forearm Plank 05:00  Bicycle Crunches 06:00  Vertical "
+   }
+  ],
+  "A18-04": [
+   {
+    "id": "FP4X1C3a_qI",
+    "title": "Build a Stronger Core: My Top 8 Exercises for Functional Strength",
+    "channel": "Jason and Lauren",
+    "min": 13.3,
+    "published": "2025-01-03",
+    "desc": "In this video, I\u2019m breaking down the 8 core patterns that every solid training program should cover. These aren\u2019t just about looking good\u2014they\u2019re the key to real strength, better movement, and helping you to become less injury prone.  0:00 - More than just \"abs\" 0:29 - 8 patterns of core training 1:"
+   },
+   {
+    "id": "qRAxMcjEYd4",
+    "title": "10 Core Exercises Most People Skip (BUILD A CORE OF IRON)",
+    "channel": "Squat University",
+    "min": 19.1,
+    "published": "2026-04-26",
+    "desc": "Looking to enhance your core workout? Dr. Aaron Horschig reveals 10 amazing ab / core exercises that can help you build stability and athletic performance!   My injury fix book: https://www.amazon.com/Rebuilding-Milo-Foundation-Enhancing-Performance/dp/1628604220  Timestamps:  0:00 Introduction  1:0"
+   },
+   {
+    "id": "h7lh7cpm1vc",
+    "title": "How to Build the Core for Back Pain | Full Workout",
+    "channel": "Low Back Ability",
+    "min": 19.7,
+    "published": "2024-02-27",
+    "desc": "360 Core Protocol!  Day 1 (Outer Layer)  3 Rounds: Front (ab wall): L-Sit Holds x 30 sec OR Garhammer Raise x 10 Sides (obliques/tranverse ab): Suitcase Carry x 30 sec OR Pallof Press x 10 each side Back (spinal erectors): Back Ext Iso Holds x 1 min  Day 2 (Inner Layer)  3 Rounds: Front (psoas): Rev"
+   },
+   {
+    "id": "IR_Tb8ICYV0",
+    "title": "Weighted Core Workout for Women Over 40 | 5 Moves for Stronger Abs",
+    "channel": "Healthy Life Balance",
+    "min": 12.9,
+    "published": "2026-09-22",
+    "desc": "Ready to challenge your core beyond basic crunches? \ud83d\udcaa This weighted core workout combines five exercises to train your abs, challenge your balance, and build strength you can use in your everyday life.  If you\u2019re a woman over 40 looking to add more intentional core training to your strength routine,"
+   }
+  ],
+  "A18-05": [
+   {
+    "id": "ZZI__bqlBkQ",
+    "title": "20 Minute Dumbbell Leg Workout at Home - Squats, RDLs | Caroline Girvan",
+    "channel": "Caroline Girvan",
+    "min": 26.4,
+    "published": "2021-12-07",
+    "desc": "It\u2019s time for some squats and RDLs!   Yes\u20262 main exercises with lots of variations to make this 20 minute leg workout intense yet incorporating a lot of work!  All you will need is a pair of dumbbells! The dumbbells I am using throughout are 15kg each!   It is important with Romanian Deadlifts (RDLs"
+   },
+   {
+    "id": "8rbPbPHHn8I",
+    "title": "Lots of Lunges 20 Minute Leg Workout | Dumbbells + Bodyweight",
+    "channel": "Caroline Girvan",
+    "min": 25.5,
+    "published": "2021-12-13",
+    "desc": "The quads, hamstrings, glutes and adductors will all be working hard during these 20 minutes! We will get a lot of work completed within these 20 minutes but that doesn\u2019t mean rushing\u2026 infact this workout is all about perfect form, depth and smoothness of the movement.   Each set will be a different"
+   },
+   {
+    "id": "UY6vVRtl1Yk",
+    "title": "20 Min DUMBBELL LEG WORKOUT | Step Ups, Lunges, Squats",
+    "channel": "Caroline Girvan",
+    "min": 26.1,
+    "published": "2020-09-09",
+    "desc": "For this leg workout you will need a pair of dumbbells (I am using 12.5kg each hand), a sturdy chair/bench, mat and optional is yoga block / book!   The exercises are all performed for 40 seconds each! Following each exercise below, we then go into step ups: single leg step ups switching sides half "
+   },
+   {
+    "id": "70Zd9yBQQig",
+    "title": "20 Min LEG WORKOUT | Bulgarian Split Squats / Lunges - Lower Body",
+    "channel": "Caroline Girvan",
+    "min": 24.0,
+    "published": "2020-09-01",
+    "desc": "Bulgarian Split squats.. definitely one of my favourites! Great way to make bodyweight lunges that bit more challenging for this 20 min leg workout!  This lower body workout with hit those quads, hamstrings, glutes and core! We will work through variations of the Bulgarian Split squat including diff"
+   }
+  ],
+  "A18-06": [
+   {
+    "id": "_2Ht_ECaqNU",
+    "title": "20 minute lower body agility & plyo workout - equipment free!",
+    "channel": "Ellie Daniels",
+    "min": 21.3,
+    "published": "2020-05-04",
+    "desc": "Today we're hitting plyometrics and agility for the lower body. Get ready to get your heart rate up!  2 rounds/10 exercises 30 seconds on/30 seconds off  1. up/back fast feet 2. burpee bounds 3. X-drill 4. split squat jumps 5. side to side shuffles 6. high knees 7. forward bound with backpedal 8. la"
+   },
+   {
+    "id": "sPA3OVv50EE",
+    "title": "Quick Low-Impact Tabata HIIT: No Squats, Lunges or Equipment",
+    "channel": "FitnessBlender",
+    "min": 17.3,
+    "published": "2026-07-24",
+    "desc": "Learn more about this Quick Low-Impact Tabata HIITE workout @ https://gofb.info/quicktabatahiit  Upgrade your routine with FB Plus\u2014enjoy ad-free workouts, full access, and exclusive training programs @ https://gofb.info/FBPlus  00:00 Intro 00:20 Warm Up 03:04 HIIT Workout 13:54 Water Break 14:18 Coo"
+   }
+  ],
+  "A18-07": [
+   {
+    "id": "Qwy_YdZNAM4",
+    "title": "40 Min Full Body Dumbbell Workout at Home | Build Muscle",
+    "channel": "TIFF x DAN",
+    "min": 39.2,
+    "published": "2026-07-13",
+    "desc": "\ud83d\udccb Exercise list and timing for this workout \u2192 https://tiffxdan.com/workouts/full-body-low-impact-dumbbell-strength  This is a follow along 40 minute full body dumbbell workout that targets every muscle group to help you become stronger, build lean muscle, burn energy for hours after the workout ends"
+   },
+   {
+    "id": "uU3C7_FftUU",
+    "title": "40 Min FULL BODY Dumbbell Strength Workout | Back, Glutes, Hamstrings & Arms",
+    "channel": "TIFF x DAN",
+    "min": 41.1,
+    "published": "2026-08-17",
+    "desc": "This one is all strength.  We\u2019re hitting the back, glutes, hamstrings and arms with dumbbells, with plenty of heavier work mixed in throughout. It\u2019s a great one for slowing things down, lifting with intention and really making the reps count.  \ud83d\udcaa Want a plan? The TIFFxDAN app has programs that tell y"
+   },
+   {
+    "id": "LYU7baSC49Q",
+    "title": "40 Min Full Body Strength Workout (Dumbbells at Home)",
+    "channel": "TIFF x DAN",
+    "min": 40.6,
+    "published": "2026-03-30",
+    "desc": "This 40 minute full body strength workout using dumbbells works all muscle groups in one session.  We have compound combos, strength focused blocks, dedicated abs, and timed complexes that keep the intensity high while building real strength.  \ud83d\udcaa Want a plan? The TIFFxDAN app has programs that tell y"
+   },
+   {
+    "id": "bQSgG9wuc8Y",
+    "title": "40-minute NO REPEAT Full Body Strength Training with Dumbbells",
+    "channel": "Kaleigh Cohen Strength",
+    "min": 43.6,
+    "published": "2024-01-02",
+    "desc": "Build a strong body with this fun and effective no-repeat strength workout! This workout is packed with compound and isolation exercises with a focus on building strength and definition! We will work through 7 rounds each round consisting of 4 exercises to target all of the major muscle groups! You "
+   }
+  ],
+  "A18-08": [
+   {
+    "id": "sjGmIChtuAE",
+    "title": "25 MIN CALISHTENICS Full Body Workout (All Levels) - Bodyweight Only, No Equipment",
+    "channel": "growingannanas",
+    "min": 28.7,
+    "published": "2025-04-21",
+    "desc": "\ud83d\udc96 Find the right workout plan for you in my fitness app \u2013 let's grow together! https://quiz.growwithanna.com/ A Full Body, No Jumping Home Workout to feel STRONGER! 25 min calisthenics inspired, strength training for all levels! Follow along and you'll build a stronger core foundation and work both "
+   },
+   {
+    "id": "MQ4W0cJzp34",
+    "title": "25 MIN Full Body Calisthenics Workout | No Equipment Strength & Burn",
+    "channel": "ArielYu_Fit",
+    "min": 26.4,
+    "published": "2026-08-22",
+    "desc": "Join me for a 25-minute full body calisthenics workout designed to help you build strength, improve control, and feel stronger from head to toe. This routine is bodyweight-focused and easy to follow, with movements that progress step by step so you can move at your own pace. Focus on good form, stay"
+   },
+   {
+    "id": "nFt7CtfFU3c",
+    "title": "25MIN FULL BODY PILATES WORKOUT | NO EQUIPMENT",
+    "channel": "Lidia Mera",
+    "min": 27.6,
+    "published": "2026-03-01",
+    "desc": ""
+   }
+  ],
+  "A18-09": [
+   {
+    "id": "9qqnYOcSpY8",
+    "title": "Full Body Mini RESISTANCE BAND Workout",
+    "channel": "Heather Robertson",
+    "min": 25.7,
+    "published": "2020-07-06",
+    "desc": "Today's full body mini resistance band workout will target all the major muscle groups giving you a total body workout with just one mini band! We will start things off with some lower body exercises, then move into upper body and then finish things off with some ab exercises utilizing that exercise"
+   },
+   {
+    "id": "sTueHjRCMaQ",
+    "title": "20 Min FULL BODY RESISTANCE BAND WORKOUT | Follow Along",
+    "channel": "Tom Peto Training",
+    "min": 21.4,
+    "published": "2023-05-15",
+    "desc": "This full body resistance band workout is perfect is you're looking to maintain muscle on vacation or just do a minimal equipment strength workout. Follow along for the best resistance band exercises to build muscle fast put into one complete band workout.  Try my BAND SERIES 30min Full Body Day 1 h"
+   }
+  ],
+  "A18-10": [
+   {
+    "id": "IemOaCINH6I",
+    "title": "30 Min Best Full Body Yoga Flow | Yoga For All Levels",
+    "channel": "Charlie Follows",
+    "min": 31.0,
+    "published": "2026-11-22",
+    "desc": "Programs: https://www.charliefollows.com/programs  Social Media: Instagram: https://www.instagram.com/ch3rlieflow/ Facebook: https://www.facebook.com/charliefollowsyoga TikTok: https://www.tiktok.com/@charlieefollows?_t=8jbfibQBEiO&_r=1  Charlie is a registered Yoga Teacher with over 500hrs of train"
+   },
+   {
+    "id": "WltkvVB_lfM",
+    "title": "Power And Balance | 30-Minute Yoga Practice",
+    "channel": "Yoga With Adriene",
+    "min": 29.8,
+    "published": "2024-07-01",
+    "desc": "Step into your power with this dynamic 30 minute yoga flow! Together we will turn inward, check in with ourselves, tune into our breath, then gradually build our way up to a fully active flow.   This balancing practice will have you releasing stagnant energy with the power of intentional movement. A"
+   },
+   {
+    "id": "_LvGTQ3Aq-g",
+    "title": "30 min Full Body Yoga - Intermediate Vinyasa Yoga",
+    "channel": "Yoga with Kassandra",
+    "min": 31.2,
+    "published": "2021-02-11",
+    "desc": "30 minute intermediate vinyasa flow yoga class with no props required. With Kitkat & Cleo! \ud83c\udf1e Join the 30-Day Yoga & Pilates Morning Challenge: https://bit.ly/30dayyogalates \u2705FREE WEEKLY YOGA CLASSES http://bit.ly/ywkassandra  Hey everyone, today's intermediate vinyasa flow class has a little bit of "
+   },
+   {
+    "id": "2eC7TlC2NLs",
+    "title": "30 MIN DAILY YOGA FLOW || Yoga Flow To Stretch & Feel Good",
+    "channel": "Move With Nicole",
+    "min": 33.4,
+    "published": "2025-01-23",
+    "desc": "Connect with your breath and your body in this 30 Minute Daily Yoga Flow. This class is perfect for anytime of the day and will hopefully leave you feeling good and your heart wide open. Enjoy!   \ud83c\udf38 A little thank-you for my Move With Nicole community: enjoy 30 days FREE at Bace, instead of our usual"
+   }
+  ],
+  "A18-11": [
+   {
+    "id": "alLO7fitqIk",
+    "title": "Flexibility Workout for Wheelchair Users | Seated Stretching Routine for Mobility & Range of Motion",
+    "channel": "National Center on Health, Physical Activity and Disability (NCHPAD)",
+    "min": 15.9,
+    "published": "2025-10-03",
+    "desc": "Join John Reams, exercise physiologist at NCHPAD, along with Ben and Clay, as they guide you through a seated flexibility workout designed for wheelchair users and individuals with spinal cord injuries.  This guided stretching routine focuses on improving mobility, range of motion, posture, and join"
+   },
+   {
+    "id": "_U-aDcpyplU",
+    "title": "Move More Every Day \u2013 Wheelchair Yoga for Energy and Circulation with Sherry Zak Morris, C-IAYT",
+    "channel": "Yoga Vista",
+    "min": 14.3,
+    "published": "2022-07-11",
+    "desc": "\ud83c\udf3f Get Targeted Classes to help you feel better! Therapeutic practices: yogavista.tv/wellness-hub  The more you move, the better you feel \u2014 it\u2019s how the body works. This energizing Wheelchair Yoga class is designed to help you move safely and comfortably while seated, whether you use a wheelchair, wa"
+   },
+   {
+    "id": "ZwJ9pGxJKGc",
+    "title": "Wheelchair Yoga For Beginners",
+    "channel": "Adapt To Perform",
+    "min": 15.7,
+    "published": "2018-09-18",
+    "desc": "Here's my second Yoga video, perfect for beginners or those with limited movement. Enjoy!  Like!: https://www.facebook.com/AdaptToPerform/  Follow!: https://www.instagram.com/adapttoperform/   #wheelchair #fitness #yoga"
+   },
+   {
+    "id": "jqooMm0rCe4",
+    "title": "Wheelchair Yoga",
+    "channel": "Adapt To Perform",
+    "min": 15.7,
+    "published": "2018-06-25",
+    "desc": "Hey everyone, in this video ill be showing you a quick and easy yoga routine that can be done in your wheelchair   Like!: https://www.facebook.com/AdaptToPerform/  Follow!: https://www.instagram.com/adapttoperform/   #wheelchair #fitness #yoga"
+   }
+  ],
+  "A18-12": [
+   {
+    "id": "IBUwgLEKeUc",
+    "title": "Train Like an Athlete: 5 Single Leg Exercises for Strength & Balance",
+    "channel": "Jason and Lauren",
+    "min": 15.7,
+    "published": "2025-01-10",
+    "desc": "In this video, I\u2019m going to walk you through five single-leg exercises that not only build strength but also improve stability, coordination, overall movement quality, and athleticism. You'll be able to easily add these 5 moves into your routine to build strength and improve your performance!  0:00 "
+   },
+   {
+    "id": "PLZZxmWReZw",
+    "title": "Get STRONGER with this Senior Balance and Leg Strength Routine",
+    "channel": "Taichi Workout",
+    "min": 18.8,
+    "published": "2025-09-23",
+    "desc": "\u6210\u4e3a\u6b64\u9891\u9053\u7684\u4f1a\u5458\u5373\u53ef\u83b7\u4eab\u4ee5\u4e0b\u798f\u5229\uff1a https://www.youtube.com/channel/UCTevR3O9zPf6R1nKStSXPoQ/join  Improve your overall health and reduce the risk of falls with this senior balance and leg strength routine. Designed specifically for seniors, this exercise routine focuses on strengthening the legs and improving balanc"
+   },
+   {
+    "id": "BMYZ8GkQnxI",
+    "title": "Single Leg Strength and Balance Workout // Follow Along // No Talking",
+    "channel": "Move With Mike (formerly EDR Fitness)",
+    "min": 15.9,
+    "published": "2023-01-04",
+    "desc": "This quick 16 minute workout focuses on single leg strength and balance! This makes great accessory work to a barbell strength training program or can be done on its own daily to improve strength, balance and flexibility one leg at a time!  EXERCISES 1. Split Squats 2. Shrimp Deadlifts 3. Cossack Sq"
+   }
+  ],
+  "UP-01": [
+   {
+    "id": "CLT0uDPsEQo",
+    "title": "10 minute UPPER BODY seated workout (with dumbbells) | DAY 5 - MOVE CHALLENGE.. Ashley Freeman",
+    "channel": "Ashley Freeman",
+    "min": 11.5,
+    "published": "2023-04-13",
+    "desc": "Welcome to the 10 Day MOVE challenge! Join me for just 10 minutes each day, exploring different types of movement through HIIT workouts and Pilates. This challenge is designed to reignite a love of movement, through short, accessible and achievable classes each day. All you\u2019ll need is a light set of"
+   },
+   {
+    "id": "5rUb3ythzIY",
+    "title": "10 Minute Seated Strength Training With Dumbbells Weights Over 50!",
+    "channel": "fabulous50s",
+    "min": 10.7,
+    "published": "2026-03-31",
+    "desc": "Feeling too tired, stiff, or unmotivated to exercise\u2026 but know you need to exercise? This 10-minute seated full body workout is designed for women over 50 and suitable for beginners You can do the entire routine sitting down, with simple, low impact movements that are gentle on your knees but still "
+   }
+  ],
+  "UP-02": [
+   {
+    "id": "N4TVYoXKk-8",
+    "title": "How to Get Your First 10 Push Ups (Beginner Guide From Zero)",
+    "channel": "Cara Kuykens",
+    "min": 10.1,
+    "published": "2026-03-14",
+    "desc": "If you can\u2019t do push-ups yet, or you\u2019re stuck at just a few reps, this video walks through a simple progression to help you build up to your first 10 push-ups.   These steps are beginner-friendly but still helpful for anyone who wants to improve their push-up strength and technique. Focus on good fo"
+   },
+   {
+    "id": "eiMOxvZKyvM",
+    "title": "10 Minute Push-Up Progression Workout [Beginner Strength Training]",
+    "channel": "Juice & Toya",
+    "min": 12.2,
+    "published": "2021-09-13",
+    "desc": "This 10 minute workout is made for people who struggle with push-ups and don't know how to progress to do them effectively. This workout will take you through 8 different exercises that will help build strength in the in the right areas (chest, triceps, shoulders, abs). Depending on your current str"
+   },
+   {
+    "id": "zkU6Ok44_CI",
+    "title": "You CAN do pushups, my friend! (2022 Version)",
+    "channel": "Hybrid Calisthenics",
+    "min": 10.7,
+    "published": "2022-05-25",
+    "desc": "You CAN do pushups... in better video quality.  I JUST uploaded this video, so no updates yet! Here's the information:  1.) Find a pushup variation you can do competently with good form.  2.) Practice this variation until you hit the Goal standards. Do 2-3 Sets once or twice a week.  3.) When you're"
+   }
+  ],
+  "UP-03": [
+   {
+    "id": "JZPzynsdYCE",
+    "title": "20 Minute Dumbbell Upper Body Circuit Workout | Caroline Girvan",
+    "channel": "Caroline Girvan",
+    "min": 24.9,
+    "published": "2021-12-14",
+    "desc": "Just over 20 minutes. Back. Shoulders. Chest. Arms\u2026 all worked but in a very slow and controlled format.   This is a PERFECT upper body session to save for those days when you just want to work hard for that shorter duration!   All you will need for this upper body workout is some dumbbells and your"
+   },
+   {
+    "id": "sAhnS8sQJkA",
+    "title": "25 Minute Upper Body Workout [Strength Training]",
+    "channel": "Juice & Toya",
+    "min": 27.0,
+    "published": "2026-05-27",
+    "desc": "Tap in with us for a heavy arm day workout that's focused on building muscle, strength and stability. We will start off this workout with a series of warm up and activation movements to get the legs prepped for the dumbbell portion of the workout. We recommend going relatively heavy with this workou"
+   }
+  ],
+  "BK-01": [
+   {
+    "id": "_ZA3DwNO0KQ",
+    "title": "5 Exercises to Fix Bad Posture | Gentle Stretches for Seniors",
+    "channel": "Yes2Next",
+    "min": 14.0,
+    "published": "2024-03-19",
+    "desc": "Welcome to our workout featuring 5 Gentle Exercises to Fix Bad Posture | Upper Body Strength and Stretch for Seniors. All of the exercises for seniors over 60 can be done in a chair or standing. Having good posture can reduce pain, increase mobility, and promote overall physical health. This workout"
+   },
+   {
+    "id": "NIrqQPiHxFs",
+    "title": "Posture Exercises For Seniors | Improve Your Posture",
+    "channel": "More Life Health Seniors",
+    "min": 11.7,
+    "published": "2017-08-06",
+    "desc": "In this video, I will guide you through a series of posture exercises designed to enhance your balance and mobility. Maintaining good posture is essential for independence and overall health as we age. These gentle, effective exercises will help improve stability, strengthen muscles, and increase fl"
+   },
+   {
+    "id": "83tNg1ZDYZ4",
+    "title": "GENTLE BACK WORKOUT | Seniors, Beginners",
+    "channel": "Yes2Next",
+    "min": 13.3,
+    "published": "2021-02-02",
+    "desc": "This Gentle Back Workout will stretch and strengthen muscles in your back, chest, and core, which are important for a strong and pain-free back. We recommend doing two sets of the exercises three times a week. Try pairing it with our Standing Core Workout. https://youtu.be/yfnSDihQsms  0:00 Introduc"
+   },
+   {
+    "id": "x_WJ5cotyfE",
+    "title": "1-Minute Exercises to Improve Posture and Reduce Back Pain",
+    "channel": "BRIGHT SIDE",
+    "min": 13.1,
+    "published": "2018-02-09",
+    "desc": "Quick 1-minute exercises that will work wonders for your back. It\u2019s not only good for your back; stretching exercises are good for relaxing muscle tension and making you more flexible.  It\u2019s not only good for your back; exercising makes you healthier, more energized, and maybe even more self-confide"
+   }
+  ],
+  "BK-02": [
+   {
+    "id": "dcKwz_C8pkg",
+    "title": "15 Min BEGINNER Full Bodyweight Strength Workout",
+    "channel": "Sunny Health & Fitness",
+    "min": 17.6,
+    "published": "2024-10-04",
+    "desc": "Join us for a fantastic beginner-friendly workout that requires no equipment\u2014just your body! This 15 - minute session is designed to target your glutes, core, shoulders, and back. Get ready for a full-body workout that will stretch and challenge your muscles, leaving you feeling accomplished and ene"
+   },
+   {
+    "id": "1hQ9t3rPbTw",
+    "title": "10 Best Resistance Band Back Exercises - NO ATTACHING BANDS  - Upper Back to Lower Back",
+    "channel": "ACHV PEAK",
+    "min": 16.7,
+    "published": "2018-06-30",
+    "desc": "\u2705 Join The ACHV PEAK Community to receive special discounts, private workouts, and more: https://bit.ly/APComSignUp   \ud83d\udca5\ud83d\udca5 Get a free 7-day Routine: http://bit.ly/Free7DayRoutine \ud83d\udca5\ud83d\udca5  \ud83d\udd25\ud83d\udd25 ACHV PEAK Resistance Bands: http://bit.ly/AP-ResistanceBands \ud83d\udd25\ud83d\udd25  \ud83d\udc49 Dumbbell Workout Program Here: http://bit.ly/DBCo"
+   }
+  ],
+  "BK-03": [
+   {
+    "id": "NkP6mMW8J4c",
+    "title": "GET A V SHAPE BACK - PULLUP vs AUSTRALIAN PULLUP (INVERTED ROW EXERCISE) Australian Pull Up Form",
+    "channel": "Jon Zhao - Binary Strength",
+    "min": 15.2,
+    "published": "2021-03-11",
+    "desc": "About me: software product manager hacking fitness to help professionals reach their fitness goals while having a full-time job and busy schedule. Lose fat, build muscle, and have more energy for work and life.   1) Dip bars (my fav, more versatile than dip station, both push + pull moves): https://"
+   }
+  ]
+ }
+}

@@ -38,6 +38,16 @@ Keep under 200 lines; update or remove outdated lines. No personal data about ap
 - tech-lead-02: YouTube only for now (youtube-nocookie frame-src), VIMEO reserved; embed
   check via Data API status.embeddable/madeForKids; CSV/JSON column list given.
 
+## Sourcing plan (2026-12-15, docs/catalogue/sourcing-plan.md)
+- Owner wants ~50 real YouTube videos via Data API v3, reviewed by the whole team. Never invent ids.
+- 50 slots: S60xCOMFORT 14 + TEEN 8 (P1), A40 10 + A18 12 (P2), UPPER/BACK 6 (P3).
+  MVP live focuses = LEGS, CORE, FULL, CARDIO, MOBILITY, BALANCE (mvp-flow S4, ROADMAP).
+- Intake: reject every banned-phrase hit (my stricter policy), MFK, non-embeddable, age-restricted,
+  US-blocked, live. Proposed quality minimum: all subs >= 2 and quality_score >= 0.50.
+- Pipeline: curator > specialists by focus/age > PT all 50 > teen screen > legal spot check > CI.
+- Quota (unverified): search 100, videos.list 1, 10k/day; whole batch worst case ~7,900.
+- S60-05 (floor CORE) pairs with S60-03 (bed) via alternative_id.
+
 ## Facts I verified (with source and date)
 - None yet (no videos sourced yet). 2026-12-15: WebFetch could not reach yogawithadriene.com
   or retiree.uhc.com (outside the session's allowed network domains). WebSearch gives no YouTube IDs.
@@ -51,4 +61,7 @@ Keep under 200 lines; update or remove outdated lines. No personal data about ap
   CORE floor and non-floor videos in pairs; get the live site's video list from the owner.
 - Ambiguities to settle with low-impact specialist: number for "occasional" jumps, cut-off for
   "deep/fast", jogging in place, lead performer vs swap performer.
-- Next message id: content-curator-02.
+- Open: content-curator-02 (EP: no CARDIO catalogue file; confirm 6 CARDIO slot types);
+  content-curator-03 (RDS quality minimum, PT floor pair, legal spot-check scope, tech-lead schema).
+- developers.google.com not reachable from session (2026-12-15): quota page unverified.
+- Next message id: content-curator-04.

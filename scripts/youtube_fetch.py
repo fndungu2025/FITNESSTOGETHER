@@ -58,6 +58,12 @@ def main(qpath, opath):
                 "embeddable": st.get("embeddable"),
                 "made_for_kids": st.get("madeForKids"),
                 "privacy": st.get("privacyStatus"),
+                "upload_status": st.get("uploadStatus"),
+                "age_restricted": v["contentDetails"].get("contentRating", {}).get("ytRating") == "ytAgeRestricted",
+                "region_blocked_us": ("US" in v["contentDetails"].get("regionRestriction", {}).get("blocked", []))
+                    or ("allowed" in v["contentDetails"].get("regionRestriction", {})
+                        and "US" not in v["contentDetails"]["regionRestriction"]["allowed"]),
+                "live": sn.get("liveBroadcastContent", "none") != "none",
                 "language": sn.get("defaultAudioLanguage") or sn.get("defaultLanguage"),
                 "tags": sn.get("tags", []),
                 "description": sn.get("description", "")[:1500],
