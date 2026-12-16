@@ -4,6 +4,7 @@
 // - /catalogue.json is served from catalogue/catalogue.json (dev) and emitted into dist
 //   (build). Missing file -> an empty catalogue, so the site still builds and shows
 //   "coming soon" instead of breaking.
+// - FT_CATALOGUE=<file> serves a QA fixture instead (never in production).
 // - Optional local mocks (QA): MOCK_SERVICES_URL=http://127.0.0.1:9999 proxies
 //   /mock-supabase/* to the mock so the browser stays same-origin under the CSP.
 import { defineConfig } from 'vite';
@@ -34,8 +35,16 @@ const input = Object.fromEntries(
 
 const EMPTY_CATALOGUE = JSON.stringify({ schema_version: null, generated_at: null, videos: [] });
 
+// FT_CATALOGUE (QA only) points at a test fixture such as
+// tests/fixtures/catalogue.published.json. Refused on Netlify production builds so test data
+// can never reach the live site.
+const override = process.env.FT_CATALOGUE;
+if (override && process.env.NETLIFY === 'true' && process.env.CONTEXT === 'production') {
+  throw new Error('FT_CATALOGUE is for local QA only and is not allowed in a production build.');
+}
+
 export function readCatalogue() {
-  const p = resolve(root, 'catalogue', 'catalogue.json');
+  const p = override ? resolve(root, override) : resolve(root, 'catalogue', 'catalogue.json');
   if (!existsSync(p)) return EMPTY_CATALOGUE;
   const text = readFileSync(p, 'utf8');
   JSON.parse(text); // fail the build on invalid JSON rather than ship it

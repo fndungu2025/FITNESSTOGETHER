@@ -243,6 +243,10 @@ form.addEventListener('submit', (e) => {
   navigate(resultsUrl(p));
 });
 
+function publishedCount() {
+  return catalogue ? catalogue.normalized.videos.filter((v) => v.ptApproved).length : 0;
+}
+
 /** Offer only focuses with at least one approved video; the rest go in one "Coming soon" line. */
 function updateFocusChips() {
   $('#focus-skeleton')?.remove();
@@ -430,9 +434,18 @@ async function renderResults(params, moveFocus) {
     parts.push(bar);
 
     if (results.length === 0) {
-      const empty = h('div', { class: 'empty-state stack' },
-        h('h2', {}, "We don't have workouts for this mix yet"),
-        h('p', {}, "We're adding more. Try a different focus, or see everything for your age group and style."));
+      // Honest wording when videos exist but have not passed the safety gate yet (PT gate:
+      // a person must watch each video before it is PUBLISHED).
+      const stillChecking = ranked.excluded.notApproved > 0 && !filters.under20 && !filters.noEquipment && !filters.chair;
+      const empty = stillChecking && publishedCount() === 0
+        ? h('div', { class: 'empty-state stack' },
+          h('h2', {}, 'Workouts for this choice are still being safety-checked'),
+          h('p', {}, 'Every workout is checked against our safety checklist before it appears. Check back soon.'))
+        : h('div', { class: 'empty-state stack' },
+          h('h2', {}, stillChecking ? "We don't have checked workouts for this mix yet" : "We don't have workouts for this mix yet"),
+          h('p', {}, stillChecking
+            ? 'Workouts for this choice are still being safety-checked. Check back soon, try a different focus, or see everything for your age group and style.'
+            : "We're adding more. Try a different focus, or see everything for your age group and style."));
       const actions = h('div', { class: 'cluster' });
       if (filters.under20 || filters.noEquipment || filters.chair) {
         actions.append(h('button', {
@@ -570,9 +583,10 @@ async function renderVideo(id, moveFocus) {
   const cc = hasCaptions(raw);
   const meta = h('ul', { class: 'video-meta result-card__meta' }, metaItems(v, raw).map((m) => h('li', {}, m)));
   const cues = listOf(raw.before_you_start ?? raw.safety_cues).slice(0, 3);
+  const catalogueNote = typeof raw.safety_note === 'string' && raw.safety_note.trim() ? raw.safety_note.trim() : null;
   const before = h('section', { class: 'before-start notice notice--warning', 'aria-labelledby': 'before-title' },
     h('h2', { class: 'notice__title', id: 'before-title' }, 'Before you start'),
-    h('ul', {}, (cues.length ? cues : BEFORE_START_FALLBACK).map((c) => h('li', {}, c))));
+    h('ul', {}, [...(catalogueNote ? [catalogueNote] : []), ...(cues.length ? cues : BEFORE_START_FALLBACK)].map((c) => h('li', {}, c))));
   const easier = listOf(raw.regression ?? raw.easier);
   const harder = listOf(raw.progression ?? raw.harder);
   const mods = h('div', { class: 'mods' },
@@ -626,8 +640,12 @@ async function start() {
     }));
     return;
   }
+  if (publishedCount() === 0) {
+    status.replaceChildren(h('p', { class: 'notice notice--info' },
+      'Workouts are still being safety-checked. Check back soon. You can still set your choices now.'));
+  }
   if (!navigator.onLine) {
-    status.replaceChildren(offlineNotice("You're offline. You can browse workouts you have loaded before, but videos need an internet connection."));
+    status.append(offlineNotice("You're offline. You can browse workouts you have loaded before, but videos need an internet connection."));
   }
   updateFocusChips();
 }
