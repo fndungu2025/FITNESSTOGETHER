@@ -1,0 +1,15 @@
+/* Bridge (owner: tech-lead): src/pages/login.js and reset.js add .alert*, .field-error
+   classes that are not in src/styles/app.css. These rules give them the app.css look until
+   the two files agree on one set of names (asked in tech-lead-05). Tokens from tokens.css. */
+.alert { border: 1px solid; border-left-width: 6px; border-radius: var(--radius-sm); padding: var(--space-4); }
+.alert[hidden] { display: none; }
+.alert-info    { background: var(--info-bg);    border-color: var(--info-border);    color: var(--info-text); }
+.alert-success { background: var(--success-bg); border-color: var(--success-border); color: var(--success-text); }
+.alert-error   { background: var(--error-bg);   border-color: var(--error-border);   color: var(--error-text); }
+.field-error {
+  color: var(--error-text); background: var(--error-bg);
+  border-left: 4px solid var(--error-border);
+  padding: var(--space-2) var(--space-3); font-weight: var(--fw-bold); margin: var(--space-2) 0 0;
+}
+.auth-tabs { display: flex; gap: var(--space-2); border-bottom: 1px solid var(--border-strong); }
+.auth-tabs [role="tab"][aria-selected="true"] { text-decoration: underline; text-decoration-thickness: 3px; text-underline-offset: 6px; }

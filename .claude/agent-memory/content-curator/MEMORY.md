@@ -64,4 +64,13 @@ Keep under 200 lines; update or remove outdated lines. No personal data about ap
 - Open: content-curator-02 (EP: no CARDIO catalogue file; confirm 6 CARDIO slot types);
   content-curator-03 (RDS quality minimum, PT floor pair, legal spot-check scope, tech-lead schema).
 - developers.google.com not reachable from session (2026-12-15): quota page unverified.
-- Next message id: content-curator-04.
+- Next message id: content-curator-05.
+
+## Intake 2026-12-15/16 (candidates.json from coordinator, YouTube API, A1-A9 passed)
+- 01-curator.json: 50-slot picks (48 filled; S60-05 and BK-03 empty). Kept as reference.
+- Owner scope change: catalogue ALL candidates for variety. 02-curator-all.json: 137 unique ids
+  (155 rows), 130 approve / 7 reject. Text-only judgement; every score provisional, pending_view.
+- Reject only for clear reasons (spot reduction, fat-loss/appearance framing, clickbait claims,
+  condition-treatment/rehab, no credibility). Description-only claims -> approve adults + flag.
+- Lint gaps to fix in banned-phrases.json: "belly fat", "burn fat", "lose fat"; afterburn claims.
+- content-curator-04 -> PT + youth-fitness-specialist for sign-off on 02.

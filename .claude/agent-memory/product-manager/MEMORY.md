@@ -32,6 +32,17 @@ Keep under 200 lines; update or remove outdated lines. No personal data about ap
   switch; 1b adult-only marketing opt-in; withdrawal = full app use kept, raw events
   aggregated then deleted within 30 days, no backfill on re-consent, consent changes logged.
 
+- 2026-12-15 supabase-auth-engineer-01 (my answer): confirmed ROADMAP item 1 =
+  email+password + Google (D-007/D-008); Google removed from Next (Apple stays). Build
+  order: requireRole+tests, auth pages, Console functions, CI; owner setup in parallel.
+  Legal conditions in same thread: age gate guards Google LOG-IN too (no age band ->
+  gate; under-13 -> delete, block retry), scopes openid email profile only, keep public
+  sign-ups off until /privacy/ and /terms/ live.
+- App build (owner approved, docs/build/app-build-brief.md): finder PUBLIC, login gates
+  only Agent Console /agents/. My PM call: D-005 account-required finder, consent, events
+  deferred to next release (flagged to owner). Acceptance: docs/build/acceptance.md,
+  78 items, 68 must / 10 nice, sections A-J, QA wave 3 desktop + 360px.
+
 ## Facts I verified (with source and date)
 - 2026-11-30: created docs/ROADMAP.md (Now/Next/Later, metrics, dashboard, DoD).
 - 2026-11-30: tech-lead recommends Supabase Auth + Postgres + RLS, Netlify static site.
@@ -40,6 +51,8 @@ Keep under 200 lines; update or remove outdated lines. No personal data about ap
 - product-manager-04: resolved by owner as D-006 (opt-in). ANSWERED.
 - legal-compliance-advisor-01 and tech-lead-03: my parts answered 2026-12-15; still OPEN
   awaiting tech-lead / legal answers respectively.
+- supabase-auth-engineer-01: PM + legal answered; awaiting ux and tech-lead.
+- Owner to confirm: public finder in this build vs D-005 (accounts required).
 - product-manager-02 (legal): is reminder email marketing; manual data export OK at launch.
 - product-manager-03 (tech-lead, ranking-data-scientist): add body_focus and
   onboarding_completed_at to profiles; dashboard as SQL views; metric definitions OK?

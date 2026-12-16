@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <!-- @head -->
+    <title>Sign in - FitnessTogether</title>
+    <script type="module" src="/src/entries/login.js"></script>
+  </head>
+  <body>
+    <!-- @header -->
+    <main id="main" class="site-main" tabindex="-1">
+      <div class="container container--narrow">
+        <div id="auth-app" class="auth-card card stack">
+          <h1>Sign in or create an account</h1>
+          <p>Accounts are only needed for the site owner's tools. You can use the
+            <a href="/">workout finder</a> without one.</p>
+
+          <div id="auth-status" role="status" aria-live="polite" hidden></div>
+
+          <section id="age-blocked" hidden tabindex="-1" aria-labelledby="age-blocked-title" class="stack">
+            <h2 id="age-blocked-title">Sorry, you can't create an account</h2>
+            <p>FitnessTogether accounts are for people aged 13 and over. You can still use the workout
+              finder without an account.</p>
+            <p><a href="/">Back to start</a></p>
+          </section>
+
+          <section id="signed-in" hidden class="stack" aria-labelledby="signed-in-title">
+            <h2 id="signed-in-title">You're signed in</h2>
+            <p>Signed in as <strong id="signed-in-email"></strong>.</p>
+            <div class="cluster">
+              <a id="continue-link" class="btn btn--primary" href="/agents/">Continue</a>
+              <button id="logout-btn" class="btn btn--secondary" type="button">Sign out</button>
+            </div>
+          </section>
+
+          <section id="age-section" class="stack" aria-labelledby="age-title">
+            <h2 id="age-title">First, your age</h2>
+            <form id="age-form" class="form stack" novalidate>
+              <fieldset class="fieldset">
+                <legend class="fieldset__legend">When were you born?</legend>
+                <div class="field-row cluster">
+                  <div class="field">
+                    <label class="field__label" for="birth-month">Month</label>
+                    <select class="select" id="birth-month"><option value="">Select</option></select>
+                  </div>
+                  <div class="field">
+                    <label class="field__label" for="birth-year">Year</label>
+                    <select class="select" id="birth-year"><option value="">Select</option></select>
+                  </div>
+                </div>
+              </fieldset>
+              <button id="age-continue" class="btn btn--primary" type="submit">Continue</button>
+            </form>
+            <p id="age-done" hidden>Thanks. We keep only your age group, not your birth date.</p>
+          </section>
+
+          <div id="auth-tabs" class="auth-tabs" role="tablist" aria-label="Sign in or create an account">
+            <button id="tab-login" class="btn btn--ghost" type="button" role="tab" aria-selected="true" aria-controls="panel-login">Sign in</button>
+            <button id="tab-signup" class="btn btn--ghost" type="button" role="tab" aria-selected="false" aria-controls="panel-signup" tabindex="-1">Create an account</button>
+          </div>
+
+          <div id="panel-login" role="tabpanel" aria-labelledby="tab-login" class="stack">
+            <form id="login-form" class="form stack" novalidate>
+              <div class="field">
+                <label class="field__label" for="login-email">Email</label>
+                <input class="input" id="login-email" type="email" autocomplete="email" required>
+              </div>
+              <div class="field">
+                <label class="field__label" for="login-password">Password</label>
+                <div class="password-field">
+                  <input class="input" id="login-password" type="password" autocomplete="current-password" required>
+                  <button type="button" class="password-toggle" data-toggle-password="login-password" aria-pressed="false">Show password</button>
+                </div>
+              </div>
+              <button type="button" id="show-forgot" class="link-button">Forgot password?</button>
+              <button id="login-submit" class="btn btn--primary btn--block" type="submit">Sign in</button>
+            </form>
+            <form id="forgot-form" class="form stack" hidden novalidate>
+              <h2>Reset your password</h2>
+              <div class="field">
+                <label class="field__label" for="forgot-email">Email</label>
+                <input class="input" id="forgot-email" type="email" autocomplete="email" required>
+              </div>
+              <button id="forgot-submit" class="btn btn--primary btn--block" type="submit">Send reset link</button>
+              <button type="button" id="back-to-login" class="link-button">Back to log in</button>
+            </form>
+          </div>
+
+          <div id="panel-signup" role="tabpanel" aria-labelledby="tab-signup" class="stack" hidden>
+            <p id="signup-needs-age">Answer the age question above first.</p>
+            <form id="signup-form" class="form stack" hidden novalidate>
+              <div class="field">
+                <label class="field__label" for="signup-email">Email</label>
+                <input class="input" id="signup-email" type="email" autocomplete="email" required>
+              </div>
+              <div class="field">
+                <label class="field__label" for="signup-password">Password</label>
+                <p class="field__hint" id="signup-password-hint">At least 10 characters. A short sentence you will remember works well.</p>
+                <div class="password-field">
+                  <input class="input" id="signup-password" type="password" autocomplete="new-password" minlength="10" required aria-describedby="signup-password-hint">
+                  <button type="button" class="password-toggle" data-toggle-password="signup-password" aria-pressed="false">Show password</button>
+                </div>
+              </div>
+              <div class="check">
+                <input id="signup-terms" type="checkbox" required>
+                <label class="check__label" for="signup-terms">By creating an account you confirm you are 13 or older and agree to our
+                  <a href="/terms/">Terms</a> and have read our <a href="/privacy/">Privacy notice</a>.</label>
+              </div>
+              <button id="signup-submit" class="btn btn--primary btn--block" type="submit">Create account</button>
+            </form>
+          </div>
+
+          <section id="google-section" class="stack" aria-label="Continue with Google">
+            <div class="divider">or</div>
+            <div id="privacy-short" class="notice notice--info">
+              <h2 class="notice__title">Your privacy, in short</h2>
+              <ul>
+                <li><strong>Age check first.</strong> We ask your birth month and year before you sign up. You must be
+                  13 or older. We keep only your age group, not your birth date.</li>
+                <li><strong>What we keep for your account:</strong> your email address, your age group, your sign-up
+                  date and your app settings.</li>
+                <li><strong>Continue with Google:</strong> Google shares your name, email address and profile picture
+                  with us. We use only your email address to run your account. Our sign-in provider
+                  (Supabase) may store the name and picture Google sends; we do not show, use or share
+                  them. We never ask Google for your contacts, calendar, files or birthday.</li>
+                <li><strong>Weight is never sent to us.</strong> If you choose to enter it, it stays on this device. We
+                  never ask teens for weight.</li>
+                <li><strong>No ads, no selling.</strong> We don't sell your data or use it for targeted ads. Teens never
+                  get marketing emails.</li>
+                <li><strong>Delete any time:</strong> Account settings &gt; Delete account removes your account and its data
+                  within 30 days. Questions: [FILL contact email].</li>
+              </ul>
+              <p><a href="/privacy/">Read the full privacy notice</a></p>
+            </div>
+            <button type="button" id="google-btn" class="btn btn--google btn--block" disabled>Continue with Google</button>
+            <p id="google-needs-age">Answer the age question above to use Continue with Google.</p>
+          </section>
+        </div>
+      </div>
+    </main>
+    <!-- @footer -->
+  </body>
+</html>

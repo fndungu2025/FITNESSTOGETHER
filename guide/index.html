@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <!-- @head -->
+    <title>Setup guide - FitnessTogether</title>
+    <meta name="robots" content="noindex">
+    <script type="module" src="/src/entries/guide.js"></script>
+  </head>
+  <body>
+    <!-- @header -->
+    <main id="main" class="site-main" tabindex="-1">
+      <div class="container container--narrow prose stack--lg">
+        <h1>Setup guide</h1>
+        <p>Steps for the site owner. Do them in order. Never paste a secret key, password or
+          Google client secret into the repository, a chat or a message. Names of dashboard menus
+          marked "(check on screen)" could not be confirmed from the build session.</p>
+
+        <ol class="guide-steps">
+          <li>
+            <h2>Step 1 Supabase project</h2>
+            <p>Project <code>fitnesstogether</code>, address
+              <code>https://bvfinlifuwmonxuuombm.supabase.co</code>. The database changes
+              (<code>profiles</code>, roles and age group) are already applied.</p>
+            <h3>Sign-in addresses</h3>
+            <p>Supabase dashboard → Authentication → URL Configuration (check on screen):</p>
+            <ul>
+              <li><strong>Site URL:</strong> <code>https://fitnesstogether.netlify.app</code></li>
+              <li><strong>Redirect URLs</strong> (add each): <code>https://fitnesstogether.netlify.app/**</code>,
+                <code>http://localhost:8888/**</code> (for <code>netlify dev</code>), and for deploy previews
+                <code>https://deploy-preview-*--fitnesstogether.netlify.app/**</code>.</li>
+            </ul>
+            <h3>Email and password</h3>
+            <p>Authentication → Sign In / Providers → Email (check on screen):</p>
+            <ul>
+              <li>Email provider on, <strong>Confirm email on</strong>.</li>
+              <li>Minimum password length <strong>10</strong>. Turn on leaked password protection if your plan has it.</li>
+              <li>Keep the confirm and reset email templates plain: no promotions, links or images, no age or workout data.</li>
+              <li>Before public launch, set up your own email sender (SMTP) with a data processing agreement.</li>
+            </ul>
+          </li>
+
+          <li>
+            <h2>Step 2 Google sign-in</h2>
+            <p>In the <a href="https://console.cloud.google.com/">Google Cloud Console</a>:</p>
+            <ol>
+              <li>Pick or create a project. Open the <strong>OAuth consent screen</strong> (Branding): app name
+                FitnessTogether, your support email, home page <code>https://fitnesstogether.netlify.app</code>,
+                privacy policy <code>https://fitnesstogether.netlify.app/privacy/</code>, terms
+                <code>https://fitnesstogether.netlify.app/terms/</code>.</li>
+              <li>Scopes: only <code>openid</code>, <code>email</code> and <code>profile</code>. Never birthday, contacts, calendar or Drive.</li>
+              <li>Credentials → Create credentials → <strong>OAuth client ID</strong> → Web application.
+                Authorized JavaScript origins: <code>https://fitnesstogether.netlify.app</code> and <code>http://localhost:8888</code>.
+                Authorized redirect URI:</li>
+            </ol>
+            <div class="code-block">
+              <pre><code>https://bvfinlifuwmonxuuombm.supabase.co/auth/v1/callback</code></pre>
+              <button class="btn btn--secondary code-block__copy" type="button">Copy<span class="visually-hidden"> Google redirect address</span></button>
+            </div>
+            <ol start="4">
+              <li>Copy the client ID and client secret. In Supabase → Authentication → Sign In / Providers →
+                <strong>Google</strong>: turn it on, paste both, save. The Google secret lives only in Supabase.</li>
+              <li>Publish the consent screen (in Testing mode only listed test users can sign in).</li>
+            </ol>
+          </li>
+
+          <li>
+            <h2>Step 3 Netlify environment variables</h2>
+            <p>Netlify → Site configuration → Environment variables. Values shown are examples or
+              placeholders; put real secrets only in Netlify.</p>
+            <div class="table-wrap">
+              <table class="table">
+                <thead>
+                  <tr><th scope="col">Name</th><th scope="col">Where to set it</th><th scope="col">Example</th></tr>
+                </thead>
+                <tbody>
+                  <tr><td><code>VITE_SUPABASE_URL</code></td><td>Netlify (build, browser)</td><td><code>https://bvfinlifuwmonxuuombm.supabase.co</code></td></tr>
+                  <tr><td><code>VITE_SUPABASE_PUBLISHABLE_KEY</code></td><td>Netlify (build, browser)</td><td><code>sb_publishable_…</code> (public by design)</td></tr>
+                  <tr><td><code>SUPABASE_URL</code></td><td>Netlify (functions)</td><td>same as <code>VITE_SUPABASE_URL</code></td></tr>
+                  <tr><td><code>SUPABASE_PUBLISHABLE_KEY</code></td><td>Netlify (functions)</td><td>same publishable key</td></tr>
+                  <tr><td><code>ANTHROPIC_API_KEY</code></td><td>Netlify (functions), secret</td><td><code>your-anthropic-key</code></td></tr>
+                  <tr><td><code>GITHUB_TOKEN</code></td><td>Netlify (functions), secret</td><td><code>your-github-token</code> (fine-grained, this repo only, Contents: read and write)</td></tr>
+                  <tr><td><code>GITHUB_REPO</code></td><td>Netlify (functions)</td><td><code>fndungu2025/FITNESSTOGETHER</code></td></tr>
+                  <tr><td><code>GITHUB_BRANCH</code></td><td>Netlify (functions)</td><td><code>main</code></td></tr>
+                </tbody>
+              </table>
+            </div>
+            <p><strong>Never</strong> add the Supabase secret key (<code>sb_secret_…</code>, also called the service role key) anywhere.
+              After saving, trigger a new deploy so the build picks the values up.</p>
+          </li>
+
+          <li>
+            <h2>Step 4 Make yourself super_admin</h2>
+            <ol>
+              <li>Open the site → Sign in → create your account (email and password, or Google) and answer the age question.</li>
+              <li>Supabase → SQL Editor. Run this with your own email in place of the placeholder:</li>
+            </ol>
+            <div class="code-block">
+              <pre><code>update public.profiles set role = 'super_admin'
+where id = (select id from auth.users where email = 'YOUR-EMAIL-HERE');
+
+select p.role, p.age_group from public.profiles p
+join auth.users u on u.id = p.id where u.email = 'YOUR-EMAIL-HERE';</code></pre>
+              <button class="btn btn--secondary code-block__copy" type="button">Copy<span class="visually-hidden"> SQL for step 4</span></button>
+            </div>
+            <ol start="3">
+              <li>The second query must show <code>super_admin</code>. The app itself can never do this.</li>
+              <li>Sign out and in again. <a href="/agents/">The Agent Console</a> now opens.</li>
+              <li>Until the privacy notice and terms are final, turn off new sign-ups: Authentication →
+                Sign In / Providers → <strong>Allow new users to sign up</strong> off (check on screen). Your account still works.</li>
+            </ol>
+          </li>
+
+          <li>
+            <h2>Step 5 Check it works</h2>
+            <ul>
+              <li>Sign up with a test email → confirmation email → the link opens the sign-in page → sign in.</li>
+              <li>Forgot password → email → reset page → the new password works.</li>
+              <li>Continue with Google stays unavailable until the birth month and year question is answered.</li>
+              <li>A normal account sees "This page is for the site owner only" at <a href="/agents/">/agents/</a>; yours sees the agent list.</li>
+              <li>In the Agent Console, ask an agent for a small change, read the diff, press Approve, and check the
+                commit on <a href="https://github.com/fndungu2025/FITNESSTOGETHER">GitHub</a>. Netlify rebuilds the site in a few minutes.</li>
+            </ul>
+            <p>Next step (not built yet): turn on an authenticator app (MFA) for the owner account, then the
+              console functions will require it.</p>
+          </li>
+        </ol>
+      </div>
+    </main>
+    <!-- @footer -->
+  </body>
+</html>

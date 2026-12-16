@@ -16,11 +16,23 @@ Owner: `supabase-auth-engineer`. Notes with sources (`sources.md`) and tested ex
    Google Cloud → OAuth client (Web) → authorized redirect URI
    `https://<ref>.supabase.co/auth/v1/callback`; paste client id + secret into Supabase →
    Auth → Providers → Google (that Google secret lives in Supabase, never in our code).
-   Add `https://fitnesstogether.netlify.app/auth/callback` (and deploy-preview pattern) to the
-   Supabase redirect allow list. Same email via password and Google links to one user when
+   App build: Google returns to `/login/?next=...` (age check first), confirmations to
+   `/login/?confirmed=1`, resets to `/reset-password/`; allow list `https://fitnesstogether.netlify.app/**`
+   and `http://localhost:8888/**` (see `dashboard-setup.md`). Scopes `openid email profile` only. Same email via password and Google links to one user when
    the email is verified.
 5. **Age gate first.** Birth month/year is asked before either button works; under-13 cannot
-   continue (legal, COPPA). This applies to Google too.
+   continue (legal, COPPA). This applies to Google too, on the log-in tab as well. Only the band
+   is kept: sessionStorage `ft_age_gate`, then `profiles.age_group` (migration 002: set from
+   sign-up metadata or once via `rpc('set_my_age_group')`; API can never change it after).
+   A session with no age group is sent to `/login/?gate=1` (`ensureAgeGroup()`); an under-13
+   answer there deletes the new account. [V] 12 tests in `examples/test/age_group_test.sql`.
+11. **PKCE.** supabase-js defaults to the implicit flow; the app sets `flowType: 'pkce'`. Reset
+   and confirm links then work only in the browser that asked for them. PKCE recovery emits
+   `PASSWORD_RECOVERY` and `getSession()` waits for the code exchange [V: read in
+   @supabase/auth-js 2.120.1 source, GoTrueClient `_initialize` / `getSession`].
+12. **Production files:** `src/lib/auth.js`, `src/pages/login.js`, `src/pages/reset.js`,
+   `netlify/functions/_shared/require-role.mjs`, `tests/require-role.test.mjs`,
+   `supabase/migrations/20261216000000_profiles_age_group.sql` (copy: `examples/002_...`).
 6. **Profiles + roles.** `public.profiles(id → auth.users, role default 'user')`, created by a
    trigger. RLS: read and update own row only; column grant allows `display_name` only; a
    trigger blocks any role change from API roles. `super_admin` is set by hand in the SQL

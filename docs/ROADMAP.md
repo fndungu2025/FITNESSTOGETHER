@@ -83,8 +83,10 @@ Prioritisation: MoSCoW inside each horizon. "Now" = needed for the MVP launch.
 
 ## Next
 - UPPER and BACK body focus.
-- Sign in with Google / Apple (if sign-in drop-off data shows a need; Apple is required
-  if Google is offered in a native app).
+- Sign in with Apple (required if Google sign-in is offered in a native app). Google
+  moved to Now item 1 (D-007).
+- Account-required finder (D-005) with consent boxes (1a/1b) and events (7): the
+  2026-12-15 app build ships the finder public and gates only the Agent Console.
 - Extend D-003 floor hiding beyond core (needs PT review).
 - Free-text search with the signed-off supportive message.
 - Multi-week plans (beginner 4-week starter per persona).
@@ -161,3 +163,12 @@ Order when building starts (do not build before the owner says go):
 6. Wrap every Netlify Function with `requireRole`; owner functions `role: 'super_admin'`.
 7. CI: run the RLS and guard tests; `grep` for `sb_secret`/`service_role` fails the build.
 8. Legal sign-off (privacy notice mentions Google sign-in), then launch.
+Confirmed by product-manager 2026-12-15 (supabase-auth-engineer-01): owner steps 1-4 run
+in parallel with code and gate only the deploy check; code order = requireRole + tests,
+auth pages, Console functions, CI checks. Legal (same thread): age gate also guards Google
+log-in; keep public sign-ups off until /privacy/ and /terms/ are live.
+
+## App build 2026-12-15 (owner approved, docs/build/app-build-brief.md)
+Public finder + video pages + PWA, How it works / Resources / Guide pages, login, and the
+super_admin Agent Console at /agents/. QA acceptance: docs/build/acceptance.md (68 must,
+10 nice). This is an interim step: the Now items 1a, 3, 4, 7-10 are not in this build.

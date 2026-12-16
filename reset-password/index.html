@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <!-- @head -->
+    <title>Reset your password - FitnessTogether</title>
+    <meta name="robots" content="noindex, nofollow">
+    <script type="module" src="/src/entries/reset.js"></script>
+  </head>
+  <body>
+    <!-- @header -->
+    <main id="main" class="site-main" tabindex="-1">
+      <div class="container container--narrow">
+        <div id="reset-app" class="auth-card card stack">
+          <h1>Choose a new password</h1>
+          <div id="reset-status" role="status" aria-live="polite" hidden></div>
+          <p id="reset-checking"><span class="spinner" aria-hidden="true"></span> Checking your link…</p>
+
+          <form id="reset-form" class="form stack" hidden novalidate>
+            <div class="field">
+              <label class="field__label" for="new-password">New password</label>
+              <p class="field__hint" id="new-password-hint">At least 10 characters. A short sentence you will remember works well.</p>
+              <div class="password-field">
+                <input class="input" id="new-password" type="password" autocomplete="new-password" minlength="10" required aria-describedby="new-password-hint">
+                <button type="button" class="password-toggle" data-toggle-password="new-password" aria-pressed="false">Show password</button>
+              </div>
+            </div>
+            <div class="field">
+              <label class="field__label" for="confirm-password">Type the new password again</label>
+              <input class="input" id="confirm-password" type="password" autocomplete="new-password" minlength="10" required>
+            </div>
+            <button id="reset-submit" class="btn btn--primary btn--block" type="submit">Save new password</button>
+          </form>
+
+          <section id="reset-invalid" hidden class="stack" aria-labelledby="reset-invalid-title">
+            <h2 id="reset-invalid-title">This link has expired</h2>
+            <p>Reset links work once and expire after a while. Ask for a new one.</p>
+            <a class="btn btn--primary" href="/login/?mode=forgot">Ask for a new link</a>
+          </section>
+
+          <section id="reset-done" hidden class="stack" aria-labelledby="reset-done-title">
+            <h2 id="reset-done-title">Your password is changed</h2>
+            <p>You're signed in.</p>
+            <a id="reset-continue" class="btn btn--primary" href="/agents/">Continue</a>
+          </section>
+        </div>
+      </div>
+    </main>
+    <!-- @footer -->
+  </body>
+</html>

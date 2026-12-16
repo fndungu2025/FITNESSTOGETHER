@@ -1,0 +1,509 @@
+{
+  "schema_version": "0.1",
+  "generated_at": "2026-12-16T00:00:00Z",
+  "fixture": "QA ONLY. Not safety-checked. See tests/fixtures/make-fixture.mjs.",
+  "videos": [
+    {
+      "id": "-_1Sy1S2y2A",
+      "slot": "S60-01",
+      "provider": "YOUTUBE",
+      "video_id": "-_1Sy1S2y2A",
+      "title": "[QA fixture] Seated Core Exercises | Chair Workout | Decrease Back Pain!",
+      "creator": "Improved Health",
+      "duration_min": 9.6,
+      "language": "en",
+      "suitability": {
+        "TEEN": "NOT_RECOMMENDED",
+        "A18": "NOT_RECOMMENDED",
+        "A40": "RECOMMENDED",
+        "S60": "RECOMMENDED"
+      },
+      "movement_style": "COMFORT",
+      "impact_level": "LOW",
+      "has_jumps": "no",
+      "floor_work": "no",
+      "body_focus": [
+        "CORE"
+      ],
+      "equipment": [
+        "chair"
+      ],
+      "safety_flags": [],
+      "safety_note": "The title mentions back pain. This is general exercise, not treatment. If your back pain is new or severe, or you have numbness or leg weakness, see a clinician first.",
+      "quality_score": 0.58,
+      "published_date": "2020-05-14",
+      "added_date": "2026-12-16",
+      "embed_allowed": "YES",
+      "banned_phrase": false,
+      "teen_screen": "EXCLUDED",
+      "teen_exclude_reason": "not screened for teens",
+      "pt_decision": "APPROVED_WITH_LIMITS",
+      "pt_reason": null,
+      "review_basis": "metadata_only",
+      "must_confirm_on_viewing": [
+        "no repeated crunching or weighted/fast twisting",
+        "spoken claims do not promise to treat or cure back pain (legal)"
+      ],
+      "reviewed_by": "physical-therapist-safety-reviewer",
+      "review_date": "2026-12-16",
+      "viewed_by": "qa-fixture (not a real review)",
+      "viewed_date": "2026-12-16",
+      "status": "PUBLISHED",
+      "captions": true,
+      "intensity_rpe": {
+        "min": 2,
+        "max": 3
+      },
+      "before_you_start": [
+        "Use a sturdy chair without wheels.",
+        "Sit tall with both feet flat."
+      ],
+      "regression": [
+        "Do fewer repetitions and rest between moves."
+      ],
+      "progression": [
+        "Hold each move a little longer."
+      ]
+    },
+    {
+      "id": "2LFpdBdwk5g",
+      "slot": "S60-03",
+      "provider": "YOUTUBE",
+      "video_id": "2LFpdBdwk5g",
+      "title": "[QA fixture] Core Exercises On Your Bed For Seniors",
+      "creator": "SKILLS AND WELLNESS",
+      "duration_min": 11.1,
+      "language": "en",
+      "suitability": {
+        "TEEN": "NOT_RECOMMENDED",
+        "A18": "NOT_RECOMMENDED",
+        "A40": "NOT_RECOMMENDED",
+        "S60": "OK_WITH_MODS"
+      },
+      "movement_style": "COMFORT",
+      "impact_level": "LOW",
+      "has_jumps": "no",
+      "floor_work": "no",
+      "body_focus": [
+        "CORE"
+      ],
+      "equipment": [
+        "bed"
+      ],
+      "safety_flags": [
+        "CHECK_SPINAL_FLEXION_REPEATED"
+      ],
+      "safety_note": "Use a firm mattress. To get up, roll to your side, sit on the edge and pause before standing.",
+      "quality_score": 0.5,
+      "published_date": "2022-05-01",
+      "added_date": "2026-12-16",
+      "embed_allowed": "YES",
+      "banned_phrase": false,
+      "teen_screen": "EXCLUDED",
+      "teen_exclude_reason": "not screened for teens",
+      "pt_decision": "APPROVED_WITH_LIMITS",
+      "pt_reason": null,
+      "review_basis": "metadata_only",
+      "must_confirm_on_viewing": [
+        "no repeated head-and-shoulder curl-ups (5+ reps or 20+ s); if present S60 is NOT_RECOMMENDED",
+        "instructor credentials and technique cueing",
+        "rehab wording does not present it as treatment"
+      ],
+      "reviewed_by": "physical-therapist-safety-reviewer",
+      "review_date": "2026-12-16",
+      "viewed_by": "qa-fixture (not a real review)",
+      "viewed_date": "2026-12-16",
+      "status": "PUBLISHED",
+      "captions": false
+    },
+    {
+      "id": "8oG7U22sEjg",
+      "slot": "TEEN-01",
+      "provider": "YOUTUBE",
+      "video_id": "8oG7U22sEjg",
+      "title": "[QA fixture] 10 Minute CORE Workout for Athletes (FOLLOW ALONG)",
+      "creator": "Soheil Var",
+      "duration_min": 10.3,
+      "language": "en",
+      "suitability": {
+        "TEEN": "OK_WITH_MODS",
+        "A18": "RECOMMENDED",
+        "A40": "OK_WITH_MODS",
+        "S60": "OK_WITH_MODS"
+      },
+      "movement_style": "COMFORT",
+      "impact_level": "LOW",
+      "has_jumps": "no",
+      "floor_work": "yes",
+      "body_focus": [
+        "CORE"
+      ],
+      "equipment": [
+        "mat"
+      ],
+      "safety_flags": [
+        "CHECK_SPINAL_FLEXION_REPEATED",
+        "CHECK_PLANK_HOLD_OVER_60S"
+      ],
+      "safety_note": "Stop a set or hold when your form slips; you don't have to finish every interval.",
+      "quality_score": 0.5,
+      "published_date": "2023-01-31",
+      "added_date": "2026-12-16",
+      "embed_allowed": "YES",
+      "banned_phrase": false,
+      "teen_screen": "PASS",
+      "teen_exclude_reason": null,
+      "pt_decision": "APPROVED_WITH_LIMITS",
+      "pt_reason": null,
+      "review_basis": "metadata_only",
+      "must_confirm_on_viewing": [
+        "planks 60 s or less",
+        "no anchored-feet sit-ups",
+        "crunch volume per M-008",
+        "technique cueing given unknown credentials"
+      ],
+      "reviewed_by": "physical-therapist-safety-reviewer",
+      "review_date": "2026-12-16",
+      "viewed_by": "qa-fixture (not a real review)",
+      "viewed_date": "2026-12-16",
+      "status": "PUBLISHED",
+      "alternative_id": "2LFpdBdwk5g"
+    },
+    {
+      "id": "cqvG7Tm9yok",
+      "slot": "S60-02",
+      "provider": "YOUTUBE",
+      "video_id": "cqvG7Tm9yok",
+      "title": "[QA fixture] 5 Standing Core Exercises for Seniors | SilverSneakers",
+      "creator": "SilverSneakers",
+      "duration_min": 11.8,
+      "language": "en",
+      "suitability": {
+        "TEEN": "NOT_RECOMMENDED",
+        "A18": "NOT_RECOMMENDED",
+        "A40": "RECOMMENDED",
+        "S60": "OK_WITH_MODS"
+      },
+      "movement_style": "COMFORT",
+      "impact_level": "LOW",
+      "has_jumps": "no",
+      "floor_work": "no",
+      "body_focus": [
+        "CORE",
+        "BALANCE"
+      ],
+      "equipment": [],
+      "safety_flags": [
+        "BALANCE_DEMAND"
+      ],
+      "safety_note": null,
+      "quality_score": 0.75,
+      "published_date": "2021-03-09",
+      "added_date": "2026-12-16",
+      "embed_allowed": "YES",
+      "banned_phrase": false,
+      "teen_screen": "EXCLUDED",
+      "teen_exclude_reason": "not screened for teens",
+      "pt_decision": "APPROVED",
+      "pt_reason": null,
+      "review_basis": "metadata_only",
+      "must_confirm_on_viewing": [
+        "chair or counter support offered for every standing balance move",
+        "no fast or weighted twisting"
+      ],
+      "reviewed_by": "physical-therapist-safety-reviewer",
+      "review_date": "2026-12-16",
+      "viewed_by": "qa-fixture (not a real review)",
+      "viewed_date": "2026-12-16",
+      "status": "PUBLISHED"
+    },
+    {
+      "id": "Hfdajt9lWFo",
+      "slot": "S60-14",
+      "provider": "YOUTUBE",
+      "video_id": "Hfdajt9lWFo",
+      "title": "[QA fixture] 20-minute Indoor Walking Workout for Seniors, Beginner Exercisers",
+      "creator": "Yes2Next",
+      "duration_min": 22.7,
+      "language": "en",
+      "suitability": {
+        "TEEN": "NOT_RECOMMENDED",
+        "A18": "NOT_RECOMMENDED",
+        "A40": "RECOMMENDED",
+        "S60": "RECOMMENDED"
+      },
+      "movement_style": "COMFORT",
+      "impact_level": "LOW",
+      "has_jumps": "no",
+      "floor_work": "no",
+      "body_focus": [
+        "CARDIO"
+      ],
+      "equipment": [],
+      "safety_flags": [],
+      "safety_note": null,
+      "quality_score": 0.67,
+      "published_date": "2020-10-05",
+      "added_date": "2026-12-16",
+      "embed_allowed": "YES",
+      "banned_phrase": false,
+      "teen_screen": "EXCLUDED",
+      "teen_exclude_reason": "not screened for teens",
+      "pt_decision": "APPROVED",
+      "pt_reason": null,
+      "review_basis": "metadata_only",
+      "must_confirm_on_viewing": [
+        "no jumps; slower pace option"
+      ],
+      "reviewed_by": "physical-therapist-safety-reviewer",
+      "review_date": "2026-12-16",
+      "viewed_by": "qa-fixture (not a real review)",
+      "viewed_date": "2026-12-16",
+      "status": "PUBLISHED"
+    },
+    {
+      "id": "z4uaQIfNNZw",
+      "slot": "S60-10",
+      "provider": "YOUTUBE",
+      "video_id": "z4uaQIfNNZw",
+      "title": "[QA fixture] 10-Minute Seated Leg Workout (With a Chair for Beginners and Seniors)",
+      "creator": "Vive Health",
+      "duration_min": 10.5,
+      "language": "en",
+      "suitability": {
+        "TEEN": "NOT_RECOMMENDED",
+        "A18": "NOT_RECOMMENDED",
+        "A40": "RECOMMENDED",
+        "S60": "RECOMMENDED"
+      },
+      "movement_style": "COMFORT",
+      "impact_level": "LOW",
+      "has_jumps": "no",
+      "floor_work": "no",
+      "body_focus": [
+        "LEGS"
+      ],
+      "equipment": [
+        "chair"
+      ],
+      "safety_flags": [
+        "FLASHING_LIGHTS"
+      ],
+      "safety_note": null,
+      "quality_score": 0.67,
+      "published_date": "2022-04-15",
+      "added_date": "2026-12-16",
+      "embed_allowed": "YES",
+      "banned_phrase": false,
+      "teen_screen": "EXCLUDED",
+      "teen_exclude_reason": "not screened for teens",
+      "pt_decision": "APPROVED",
+      "pt_reason": null,
+      "review_basis": "metadata_only",
+      "must_confirm_on_viewing": [
+        "product placement does not imply equipment is required"
+      ],
+      "reviewed_by": "physical-therapist-safety-reviewer",
+      "review_date": "2026-12-16",
+      "viewed_by": "qa-fixture (not a real review)",
+      "viewed_date": "2026-12-16",
+      "status": "PUBLISHED"
+    },
+    {
+      "id": "JKJ4g42mY0A",
+      "slot": "A18-02",
+      "provider": "YOUTUBE",
+      "video_id": "JKJ4g42mY0A",
+      "title": "[QA fixture] Low Impact CARDIO (No Jumping, No Equipment Workout)",
+      "creator": "Heather Robertson",
+      "duration_min": 25.7,
+      "language": "en",
+      "suitability": {
+        "TEEN": "RECOMMENDED",
+        "A18": "RECOMMENDED",
+        "A40": "RECOMMENDED",
+        "S60": "NOT_RECOMMENDED"
+      },
+      "movement_style": "COMFORT",
+      "impact_level": "LOW",
+      "has_jumps": "no",
+      "floor_work": "no",
+      "body_focus": [
+        "CARDIO"
+      ],
+      "equipment": [],
+      "safety_flags": [
+        "HIGH_INTENSITY"
+      ],
+      "safety_note": null,
+      "quality_score": 0.75,
+      "published_date": "2024-04-17",
+      "added_date": "2026-12-16",
+      "embed_allowed": "YES",
+      "banned_phrase": false,
+      "teen_screen": "PASS",
+      "teen_exclude_reason": null,
+      "pt_decision": "APPROVED",
+      "pt_reason": null,
+      "review_basis": "metadata_only",
+      "must_confirm_on_viewing": [
+        "no jumps",
+        "floor_work"
+      ],
+      "reviewed_by": "physical-therapist-safety-reviewer",
+      "review_date": "2026-12-16",
+      "viewed_by": "qa-fixture (not a real review)",
+      "viewed_date": "2026-12-16",
+      "status": "PUBLISHED"
+    },
+    {
+      "id": "nV50KXgcgDo",
+      "slot": "A40-02",
+      "provider": "YOUTUBE",
+      "video_id": "nV50KXgcgDo",
+      "title": "[QA fixture] 10 Minute Standing Abs HIIT Workout [NO REPEAT/ LOW IMPACT]",
+      "creator": "Juice & Toya",
+      "duration_min": 13.3,
+      "language": "en",
+      "suitability": {
+        "TEEN": "RECOMMENDED",
+        "A18": "RECOMMENDED",
+        "A40": "RECOMMENDED",
+        "S60": "NOT_RECOMMENDED"
+      },
+      "movement_style": "COMFORT",
+      "impact_level": "LOW",
+      "has_jumps": "no",
+      "floor_work": "no",
+      "body_focus": [
+        "CORE",
+        "CARDIO"
+      ],
+      "equipment": [],
+      "safety_flags": [
+        "HIGH_INTENSITY"
+      ],
+      "safety_note": null,
+      "quality_score": 0.67,
+      "published_date": "2023-06-13",
+      "added_date": "2026-12-16",
+      "embed_allowed": "YES",
+      "banned_phrase": false,
+      "teen_screen": "PASS",
+      "teen_exclude_reason": null,
+      "pt_decision": "APPROVED",
+      "pt_reason": null,
+      "review_basis": "metadata_only",
+      "must_confirm_on_viewing": [
+        "no jumps",
+        "standing twists not fast or end-range (else CHECK_LOADED_TWIST)"
+      ],
+      "reviewed_by": "physical-therapist-safety-reviewer",
+      "review_date": "2026-12-16",
+      "viewed_by": "qa-fixture (not a real review)",
+      "viewed_date": "2026-12-16",
+      "status": "PUBLISHED"
+    },
+    {
+      "id": "0yYiErHenzs",
+      "slot": "A40-08",
+      "provider": "YOUTUBE",
+      "video_id": "0yYiErHenzs",
+      "title": "[QA fixture] Full Body Beginner Dumbbell Workout",
+      "creator": "growwithjo",
+      "duration_min": 30.3,
+      "language": "en",
+      "suitability": {
+        "TEEN": "NOT_RECOMMENDED",
+        "A18": "RECOMMENDED",
+        "A40": "RECOMMENDED",
+        "S60": "NOT_RECOMMENDED"
+      },
+      "movement_style": "STRENGTH",
+      "impact_level": "LOW",
+      "has_jumps": "no",
+      "floor_work": "no",
+      "body_focus": [
+        "FULL"
+      ],
+      "equipment": [
+        "dumbbells"
+      ],
+      "safety_flags": [
+        "CHECK_LOADED_HIP_HINGE",
+        "CHECK_OVERHEAD_LOAD"
+      ],
+      "safety_note": null,
+      "quality_score": 0.42,
+      "published_date": "2021-10-05",
+      "added_date": "2026-12-16",
+      "embed_allowed": "YES",
+      "banned_phrase": false,
+      "teen_screen": "EXCLUDED",
+      "teen_exclude_reason": "not screened for teens",
+      "pt_decision": "APPROVED",
+      "pt_reason": null,
+      "review_basis": "metadata_only",
+      "must_confirm_on_viewing": [
+        "floor_work"
+      ],
+      "reviewed_by": "physical-therapist-safety-reviewer",
+      "review_date": "2026-12-16",
+      "viewed_by": "qa-fixture (not a real review)",
+      "viewed_date": "2026-12-16",
+      "status": "PUBLISHED"
+    },
+    {
+      "id": "UY6vVRtl1Yk",
+      "slot": "A18-05",
+      "provider": "YOUTUBE",
+      "video_id": "UY6vVRtl1Yk",
+      "title": "[QA fixture] 20 Min DUMBBELL LEG WORKOUT | Step Ups, Lunges, Squats",
+      "creator": "Caroline Girvan",
+      "duration_min": 26.1,
+      "language": "en",
+      "suitability": {
+        "TEEN": "NOT_RECOMMENDED",
+        "A18": "RECOMMENDED",
+        "A40": "RECOMMENDED",
+        "S60": "NOT_RECOMMENDED"
+      },
+      "movement_style": "STRENGTH",
+      "impact_level": "LOW",
+      "has_jumps": "no",
+      "floor_work": "no",
+      "body_focus": [
+        "LEGS"
+      ],
+      "equipment": [
+        "dumbbells",
+        "chair_or_bench",
+        "mat"
+      ],
+      "safety_flags": [
+        "BALANCE_DEMAND",
+        "SINGLE_LEG_LOAD"
+      ],
+      "safety_note": null,
+      "quality_score": 0.67,
+      "published_date": "2020-09-09",
+      "added_date": "2026-12-16",
+      "embed_allowed": "YES",
+      "banned_phrase": false,
+      "teen_screen": "EXCLUDED",
+      "teen_exclude_reason": "not screened for teens",
+      "pt_decision": "APPROVED",
+      "pt_reason": null,
+      "review_basis": "metadata_only",
+      "must_confirm_on_viewing": [
+        "step-up box or chair stable and not on a slippery floor; lower step option",
+        "floor_work"
+      ],
+      "reviewed_by": "physical-therapist-safety-reviewer",
+      "review_date": "2026-12-16",
+      "viewed_by": "qa-fixture (not a real review)",
+      "viewed_date": "2026-12-16",
+      "status": "PUBLISHED"
+    }
+  ]
+}

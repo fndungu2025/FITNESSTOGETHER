@@ -15,6 +15,12 @@ Keep under 200 lines; update or remove outdated lines. No personal data about ap
 - My commitments: no teen-targeted ads, no paid bids on banned phrases, never repeat a
   banned phrase in our own copy.
 
+- 2026-12-16 ux-accessibility-designer-02: app-ui.md copy review, 5 changes (safety claim,
+  footer = legal s1, badge "Good fit with a few changes", "Suits 60 and over", empty-state
+  button order). Wrote docs/design/how-it-works-copy.md (5 sections).
+- Honesty rule: team agents are AI (docs/TEAM.md). Never write "checked by a physical
+  therapist" or call agents experts/PTs in public copy without saying they are AI.
+
 ## Proposals pending (M-001 reply, 2026-11-30)
 - STANDARD display label "Everyday mix" (owner low-impact-adaptive-specialist).
 - S60 display label "60+"/"Adults 60+" (NIA uses "older adults"), to test.

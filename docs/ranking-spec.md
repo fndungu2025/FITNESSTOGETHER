@@ -1,4 +1,4 @@
-# Ranking spec v0.1 (DRAFT)
+# Ranking spec v0.3 (DRAFT; implemented in src/lib/rank.js)
 
 Owner: ranking-data-scientist (taxonomy section 5). Implementer: tech-lead.
 Date: 2026-12-15. Status: draft for tech-lead, PT and PM review; constants are starting
@@ -39,19 +39,25 @@ rank(profile, catalogue, now) -> {
 | G1 | TEEN and (`teen_screen` != PASS or `banned_phrase`) (M-011, M-012) | Removed everywhere, including notSuggested |
 | G2 | D-003: S60 + COMFORT + `floor_opt_in` false + FLOOR in `position` + CORE anywhere in `body_focus` | Removed; `hiddenFloorCount`++. Its `alternative_id` gets badge ALTERNATIVE_VERSION if the alternative exists and passes G1-G3; otherwise the hidden id goes to `gaps` |
 | G3 | Effective suitability = curator suitability, lowered by the PT rule table below (stricter value wins) | NOT_RECOMMENDED -> `notSuggested` (never the main list) |
-| G4 | COMFORT profile + HIGH impact video | Stays in main list but in tier 1: always after every tier-0 item |
+| G4 | COMFORT profile + (HIGH or unknown impact, `has_jumps` true, flag JUMPS_PLYOMETRIC or BALLISTIC incl. CHECK_, or MODERATE without `has_jumps` = no) | Excluded (`excluded.impact`); see sections 8 and 9 |
 
 G2 runs before G3 so a floor crunch is not shown to S60 + COMFORT through the
 notSuggested section. The alternative is scored on its own metadata (no inherited score).
 
-PT safety rule table (data, owned by physical-therapist-safety-reviewer; seeded from M-002):
+PT safety rule table (data, owned by physical-therapist-safety-reviewer). Since v0.3 the code
+copies all 47 rows of `catalogue/review/03-pt-signoff.json` `meta.rule_table`
+(`DEFAULT_SAFETY_RULES`; a test checks they match). A row has `flag`, `cap` and an `age`,
+a `style` or both; a row with only `style` (the COMFORT rows) applies at every age. Examples:
 
-| safety_flag | age | cap |
-|---|---|---|
-| SPINAL_FLEXION_REPEATED (was LOADED_SPINAL_FLEXION) | S60 | NOT_RECOMMENDED |
-| LOADED_TWIST | S60 | NOT_RECOMMENDED |
-| SPINAL_FLEXION_REPEATED | A40 | OK_WITH_MODS |
-| LOADED_TWIST | A40 | OK_WITH_MODS |
+| safety_flag | age | style | cap |
+|---|---|---|---|
+| SPINAL_FLEXION_REPEATED / LOADED_TWIST | S60 | | NOT_RECOMMENDED |
+| SPINAL_FLEXION_REPEATED / LOADED_TWIST | TEEN, A40 | | OK_WITH_MODS |
+| SPINAL_FLEXION_REPEATED / LOADED_TWIST | | COMFORT | OK_WITH_MODS |
+| JUMPS_PLYOMETRIC | S60 / A40 | | NOT_RECOMMENDED / OK_WITH_MODS |
+| INVERSION | S60, A40 | | OK_WITH_MODS |
+| FLOOR_TRANSFER (added by the ranker when floor work is yes) | S60 | | OK_WITH_MODS |
+| BREATH_HOLD, MAX_EFFORT_LIFT | | COMFORT | NOT_RECOMMENDED |
 
 Never zero results: focus and style are scores, so the main list is empty only when
 every item is gated. Then show the notSuggested section and a "change your choices" prompt;
@@ -203,3 +209,60 @@ Online (consenting accounts only, D-006; aggregated, cells with n < 10 suppresse
 - content-curator (ranking-data-scientist-01): `quality_score` rubric, `alternative_id`,
   `added_date`; count of D-003 gaps.
 - Constants are untuned until expert-labelled sets exist.
+
+## 8. v0.2 changes (2026-12-16, reference implementation `src/lib/rank.js`)
+- API: `rankVideos(catalogue, profile, options) -> [{ video, score, reasons[], safetyNotes[],
+  badges[], suitability }]` (main list) and `rankCatalogue(...)` -> `{ results, notSuggested,
+  hiddenFloorCount, gaps, excluded, warnings }`. `normalizeCatalogue(json)` accepts
+  catalogue.json, a video array or the curator review file (mapping table in its JSDoc).
+  Profile is camelCase: `{ ageGroup, movementStyle, bodyFocus, floorOk?, equipment?[],
+  maxMinutes?, jointFriendly? }` (snake_case aliases accepted). `why` is now the `reasons`
+  array (join with " · " in the UI). Focus label CORE = "Core strength".
+- G0 (new): only `status PUBLISHED` + `reviewed_by` PT + non-empty `review_date` are ranked.
+- G4 changed: COMFORT + (HIGH impact, unknown impact or `has_jumps`) is **excluded**, not tier 1
+  (taxonomy: Comfort = no jumping). Tiers are gone. Fixture E6 drops e6-hiit-core.
+- G1 adds a title check against the banned-phrase patterns (curator lint gaps: "belly fat",
+  "burn fat", "lose fat", afterburn); a match sets `banned_phrase`.
+- G2: unknown `floor_work` counts as floor (fail-safe). `gaps` lists only hidden videos that
+  would otherwise be suggested for the age (not NOT_RECOMMENDED).
+- Curator `CHECK_X` flags count as X for the PT rule table until PT resolves them.
+- User filters (not safety): `equipment` (CHAIR, BED, COUNTER, WALL, MAT always assumed;
+  `*_optional` never filters) and `maxMinutes`; counts returned in `excluded` so the UI can
+  offer to relax them. Safety gates are never relaxed.
+- `safetyNotes`: floor work, follow easier options (OK_WITH_MODS), keep a chair or counter
+  within reach (support or BALANCE_DEMAND), jumps (march instead), A40 bend/twist slow.
+
+## 9. v0.3 changes (2026-12-16, PT answer in ranking-data-scientist-02)
+- G4 COMFORT gate (PT, high confidence): also excluded when `safetyFlags` (CHECK_ included)
+  contain JUMPS_PLYOMETRIC or BALLISTIC; MODERATE passes only when `has_jumps` is `no`
+  (unknown = excluded). LOW with unknown jumps still passes unless a jump flag is present.
+  On today's catalogue every `has_jumps` is unknown, so COMFORT sees no MODERATE videos until
+  viewing confirms them.
+- Rule table: all 47 PT rows; optional `style` key (`ruleMatches`: age and style must match
+  when given; a row with neither never matches). `effectiveSuitability` now takes the style.
+- `FLOOR_TRANSFER` is added to `safetyFlags` when `floorWork === true` (not when unknown;
+  unknown floor is already hidden by G2 and never PUBLISHED). Effect: S60 floor videos are
+  OK_WITH_MODS, which replaces any extra floor penalty outside core. Fixture E3 floor scores
+  change 0.82 -> 0.67.
+- Flag aliases (`FLAG_ALIASES`): JUMP_LANDING, JUMPS_OPTIONAL -> JUMPS_PLYOMETRIC;
+  LOADED_HINGE -> LOADED_HIP_HINGE; LOADED_OVERHEAD -> OVERHEAD_LOAD; STEP_UP_HEIGHT ->
+  SINGLE_LEG_LOAD; LOADED_SPINAL_FLEXION -> SPINAL_FLEXION_REPEATED.
+- Equipment aliases: bench_or_chair / chair_or_bench -> CHAIR (household, never filters);
+  dumbbell_light -> DUMBBELLS; dumbbell(s)_or_kettlebell -> DUMBBELLS (no either-or in the
+  model yet; a kettlebell-only user loses that video). catalogue.json now normalises with no
+  warnings.
+- `safetyNotes` order: the video's own PT `safety_note` first (it carries condition-claim
+  wording and the card shows note [0]); then floor work, easier options, support, jumps;
+  bend/twist (PT wording) at every age where the video is not NOT_RECOMMENDED, with the
+  SPINAL_FLEXION_TEEN wording for TEEN (TEEN with only LOADED_TWIST: "keep them slow");
+  BED position; then flag notes HIGH_INTENSITY, INVERSION, NORDIC_HAMSTRING, LOADED_HIP_HINGE,
+  OVERHEAD_LOAD, SINGLE_LEG_LOAD, BACKWARD_WALKING, EXTREME_FLEXIBILITY, WRIST_LOAD. Exact
+  duplicates are dropped, and a flag note is dropped when the video's own note already
+  contains its first clause. Wording is the PT's (`SAFETY_NOTE`, tested equal to
+  `meta.flag_notes_for_cards`); legal check pending (physical-therapist-safety-reviewer-01 b).
+- Every result has `redFlagNote` (SAFETY_NOTE.RED_FLAG): show it on every card or always
+  visible on the player page.
+- Tests: 31 (`node --test tests/rank.test.mjs`), including a lint test that no note constant,
+  PT card note or video `safety_note` matches the banned-phrase patterns.
+- Dry run on catalogue.json as if all 129 non-rejected videos were PUBLISHED: S60+COMFORT
+  42 main, 61 not suggested, 17 floor-core hidden; TEEN+COMFORT 27 main.

@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <!-- @head -->
+    <title>Find a workout - FitnessTogether</title>
+    <meta name="description" content="Find free workout videos that fit your age group, how you like to move and what you want to work on. Every result says why it is there.">
+    <script type="module" src="/src/entries/index.js"></script>
+  </head>
+  <body>
+    <!-- @header -->
+    <main id="main" class="site-main" tabindex="-1">
+      <div class="container">
+        <noscript>
+          <p class="notice notice--warning">The workout finder needs JavaScript to rank workouts on your device. <a href="/how-it-works/">Read how it works</a>.</p>
+        </noscript>
+
+        <!-- View: finder -->
+        <section id="view-finder" class="stack--lg" aria-labelledby="finder-title">
+          <div class="finder__intro">
+            <h1 id="finder-title" tabindex="-1">Find workouts that fit you</h1>
+            <p>By age, by how you like to move, and what to work on.</p>
+          </div>
+
+          <div id="catalogue-status"></div>
+
+          <form id="finder-form" class="finder form" action="/" method="get" novalidate>
+            <div id="error-summary-slot"></div>
+            <div class="finder__col stack--lg">
+              <fieldset class="fieldset" id="age-group">
+                <legend class="fieldset__legend">Your age group</legend>
+                <div class="choice-cards choice-cards--4">
+                  <label class="choice-card"><input class="choice-card__input" type="radio" name="age" value="TEEN"><span class="choice-card__body"><span class="choice-card__title">Teen 13-17</span></span></label>
+                  <label class="choice-card"><input class="choice-card__input" type="radio" name="age" value="A18"><span class="choice-card__body"><span class="choice-card__title">Adult 18-39</span></span></label>
+                  <label class="choice-card"><input class="choice-card__input" type="radio" name="age" value="A40"><span class="choice-card__body"><span class="choice-card__title">Adult 40-59</span></span></label>
+                  <label class="choice-card"><input class="choice-card__input" type="radio" name="age" value="S60"><span class="choice-card__body"><span class="choice-card__title">60 and over</span></span></label>
+                </div>
+              </fieldset>
+
+              <fieldset class="fieldset" id="style-group">
+                <legend class="fieldset__legend">How do you like to move?</legend>
+                <div class="choice-cards choice-cards--3">
+                  <label class="choice-card"><input class="choice-card__input" type="radio" name="style" value="COMFORT"><span class="choice-card__body"><span class="choice-card__title">Comfort</span><span class="choice-card__desc">Low impact. No jumping, at least one foot on the floor. Seated options.</span></span></label>
+                  <label class="choice-card"><input class="choice-card__input" type="radio" name="style" value="STANDARD"><span class="choice-card__body"><span class="choice-card__title">Standard</span><span class="choice-card__desc">A mix of low and moderate impact, with easier swaps for any jumps.</span></span></label>
+                  <label class="choice-card"><input class="choice-card__input" type="radio" name="style" value="STRENGTH"><span class="choice-card__body"><span class="choice-card__title">Strength-focus</span><span class="choice-card__desc">Building strength with weights, bands or your own body.</span></span></label>
+                </div>
+              </fieldset>
+            </div>
+
+            <div class="finder__col stack--lg">
+              <fieldset class="fieldset" id="focus-group" aria-describedby="focus-hint">
+                <legend class="fieldset__legend">What do you want to work on? <span class="fieldset__optional">(optional, pick up to 2)</span></legend>
+                <div class="chips" id="focus-chips">
+                  <label class="chip"><input class="chip__input" type="checkbox" name="focus" value="ANY" checked><span class="chip__text">No preference</span></label>
+                  <label class="chip" data-focus="LEGS"><input class="chip__input" type="checkbox" name="focus" value="LEGS"><span class="chip__text">Legs &amp; glutes</span></label>
+                  <label class="chip" data-focus="CORE"><input class="chip__input" type="checkbox" name="focus" value="CORE"><span class="chip__text">Core &amp; belly<span class="chip__sub">Strength, stability and posture</span></span></label>
+                  <label class="chip" data-focus="FULL"><input class="chip__input" type="checkbox" name="focus" value="FULL"><span class="chip__text">Full body</span></label>
+                  <label class="chip" data-focus="CARDIO"><input class="chip__input" type="checkbox" name="focus" value="CARDIO"><span class="chip__text">Cardio &amp; conditioning</span></label>
+                  <label class="chip" data-focus="MOBILITY"><input class="chip__input" type="checkbox" name="focus" value="MOBILITY"><span class="chip__text">Mobility &amp; flexibility</span></label>
+                  <label class="chip" data-focus="BALANCE"><input class="chip__input" type="checkbox" name="focus" value="BALANCE"><span class="chip__text">Balance &amp; stability</span></label>
+                  <label class="chip" data-focus="UPPER"><input class="chip__input" type="checkbox" name="focus" value="UPPER"><span class="chip__text">Arms, chest &amp; shoulders</span></label>
+                  <label class="chip" data-focus="BACK"><input class="chip__input" type="checkbox" name="focus" value="BACK"><span class="chip__text">Back &amp; posture</span></label>
+                </div>
+                <p class="field__hint" id="focus-hint" hidden>You can pick up to 2. Unselect one to choose another.</p>
+                <p class="coming-soon" id="coming-soon" hidden></p>
+                <div class="skeleton skeleton--short" id="focus-skeleton" aria-hidden="true"></div>
+              </fieldset>
+
+              <div id="more-options-slot"></div>
+            </div>
+
+            <div class="sticky-actions finder__submit">
+              <button class="btn btn--primary btn--block" type="submit">Show my workouts</button>
+            </div>
+          </form>
+        </section>
+
+        <!-- View: results (rendered by src/pages/finder.js) -->
+        <section id="view-results" class="stack" hidden></section>
+
+        <!-- View: video (rendered by src/pages/finder.js) -->
+        <section id="view-video" class="stack" hidden></section>
+      </div>
+    </main>
+    <!-- @footer -->
+  </body>
+</html>

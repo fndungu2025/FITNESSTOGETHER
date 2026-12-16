@@ -1,0 +1,137 @@
+/* FitnessTogether design tokens. Owner: ux-accessibility-designer.
+   Spec: docs/design/app-ui.md. Light theme by default, dark via prefers-color-scheme.
+   Contrast values in comments are approximate, calculated 2026-12-15; re-check with axe. */
+
+:root {
+  color-scheme: light dark;
+
+  /* Brand */
+  --brand: #0f766e;            /* theme color; fills and large text only on dark */
+  --brand-strong: #115e59;     /* hover/pressed fill */
+  --on-brand: #ffffff;         /* white on #0f766e ~5.5:1 */
+
+  /* Light theme (default) */
+  --bg: #f8fafc;
+  --surface: #ffffff;
+  --surface-2: #f1f5f9;
+  --text: #0f172a;             /* ~17:1 on white */
+  --text-muted: #475569;       /* ~7.6:1 on white */
+  --link: #0f766e;             /* ~5.5:1 on white */
+  --link-hover: #115e59;
+  --border: #cbd5e1;           /* decorative dividers only */
+  --border-strong: #64748b;    /* inputs, chips, cards that need 3:1 (~4.7:1) */
+  --focus: #1e40af;            /* focus ring, ~8:1 on white */
+  --focus-halo: #ffffff;
+
+  --selected-bg: #ccfbf1;
+  --selected-border: #0f766e;
+
+  --info-bg: #eff6ff;   --info-border: #1d4ed8;   --info-text: #1e3a8a;
+  --success-bg: #f0fdf4; --success-border: #15803d; --success-text: #14532d;
+  --warning-bg: #fffbeb; --warning-border: #b45309; --warning-text: #78350f;
+  --error-bg: #fef2f2;  --error-border: #b91c1c;  --error-text: #991b1b;
+  --offline-bg: #f1f5f9; --offline-border: #475569; --offline-text: #0f172a;
+
+  --danger: #b91c1c;           /* white on it ~6.5:1 */
+  --danger-strong: #991b1b;
+
+  --diff-add-bg: #dcfce7;  --diff-add-bar: #15803d;
+  --diff-del-bg: #fee2e2;  --diff-del-bar: #b91c1c;
+  --diff-ctx-bg: transparent;
+  --diff-hunk-bg: #e2e8f0;
+
+  --chat-user-bg: #ccfbf1;
+  --chat-agent-bg: #f1f5f9;
+
+  --skeleton: #e2e8f0;
+  --skeleton-shine: #f8fafc;
+
+  --shadow: 0 1px 2px rgb(15 23 42 / 0.08), 0 2px 8px rgb(15 23 42 / 0.06);
+
+  /* Type: base 18px, nothing below 16px (mvp-flow A4) */
+  --font-sans: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --font-mono: ui-monospace, "SFMono-Regular", Menlo, Consolas, "Liberation Mono", monospace;
+  --fs-sm: 1rem;        /* 16px: hints, meta, badges */
+  --fs-base: 1.125rem;  /* 18px: body */
+  --fs-lg: 1.25rem;     /* 20px: card titles, legends */
+  --fs-xl: 1.5rem;      /* 24px: h2 */
+  --fs-2xl: clamp(1.75rem, 1.5rem + 1.2vw, 2.25rem); /* h1 */
+  --lh: 1.5;
+  --lh-tight: 1.25;
+  --fw-normal: 400;
+  --fw-medium: 500;
+  --fw-bold: 700;
+
+  /* Spacing (4px base) */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.5rem;
+  --space-6: 2rem;
+  --space-7: 2.5rem;
+  --space-8: 3rem;
+
+  /* Shape and size */
+  --radius-sm: 6px;
+  --radius: 12px;
+  --radius-pill: 999px;
+  --tap: 48px;               /* minimum target size (our rule, above WCAG 2.5.8) */
+  --tap-gap: 8px;
+  --focus-width: 3px;
+  --focus-offset: 2px;
+  --border-width: 2px;
+  --container: 72rem;
+  --container-narrow: 40rem;
+
+  /* Motion (zeroed for reduced motion below) */
+  --dur: 150ms;
+  --ease: cubic-bezier(0.2, 0, 0, 1);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    /* --brand-strong stays #115e59: white text keeps ~7.6:1 on hover */
+    --bg: #0f1419;
+    --surface: #172026;
+    --surface-2: #1e2a32;
+    --text: #f1f5f9;           /* ~17:1 on bg */
+    --text-muted: #b6c2cc;     /* ~9:1 on surface */
+    --link: #5eead4;           /* ~12:1 on bg; never use #0f766e for text on dark */
+    --link-hover: #99f6e4;
+    --border: #2a3640;
+    --border-strong: #6b7a86;  /* ~3.7:1 on surface */
+    --focus: #fbbf24;          /* amber, ~11:1 on bg, distinct from teal */
+    --focus-halo: #0f1419;
+
+    --selected-bg: #134e4a;
+    --selected-border: #5eead4;
+
+    --info-bg: #0c2540;   --info-border: #60a5fa;   --info-text: #dbeafe;
+    --success-bg: #0b2a1a; --success-border: #4ade80; --success-text: #dcfce7;
+    --warning-bg: #2d1f05; --warning-border: #fbbf24; --warning-text: #fef3c7;
+    --error-bg: #2c0f0f;  --error-border: #f87171;  --error-text: #fee2e2;
+    --offline-bg: #1e2a32; --offline-border: #b6c2cc; --offline-text: #f1f5f9;
+
+    --danger: #b91c1c;
+    --danger-strong: #dc2626;
+
+    --diff-add-bg: #0f2e22;  --diff-add-bar: #4ade80;
+    --diff-del-bg: #3a1414;  --diff-del-bar: #f87171;
+    --diff-hunk-bg: #1e2a32;
+
+    --chat-user-bg: #134e4a;
+    --chat-agent-bg: #1e2a32;
+
+    --skeleton: #1e2a32;
+    --skeleton-shine: #2a3640;
+
+    --shadow: 0 1px 2px rgb(0 0 0 / 0.4);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --dur: 0ms;
+  }
+}

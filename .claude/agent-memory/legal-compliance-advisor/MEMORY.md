@@ -45,8 +45,20 @@ Keep under 200 lines; update or remove outdated lines. No personal data about ap
   at launch (30 days, JSON/CSV). BLOCKING: age gate before email on sign-up (COPPA).
 - 2026-12-15 tech-lead-03: weight device only; teen rows pseudonymous; no parental consent
   needed for 13-17; retention 13m/24m confirmed.
+- 2026-12-15 supabase-auth-engineer-01 (D-007 login): OK WITH CONDITIONS. "Email only kept"
+  inaccurate (Supabase stores Google name/picture in auth metadata) -> honest wording; scopes
+  openid email profile; age gate guards login too (OAuth auto-creates accounts), age band
+  only, under-13 -> delete + block retry; reset emails = transactional, no promo. Recommend
+  public sign-ups off until /privacy/ + /terms/ live. Delivered docs/legal/app-copy.md
+  (footer, login notice, terms line, embed notice, Agent Console notice, Resources links).
 
 ## Facts I verified (with source and date)
+- 2026-12-15 Supabase OAuth: identity_data holds provider profile data (supabase.com docs,
+  identities); exact Google fields not confirmed in docs, check a test sign-in.
+- 2026-12-15 Google API Services User Data Policy: privacy policy URL on OAuth client, same
+  domain; prominent disclosure; Limited Use applies to derived data.
+- 2026-12-15 Anthropic API: inputs/outputs deleted within 30 days by default, no training by
+  default; covered models have mandatory 30-day safety retention from 2026-06-09.
 - 2026-12-15 Texas SB 2420 (app store age verification): enjoined Dec 2025, 5th Cir stayed
   injunction June 2026, SCOTUS allowed enforcement July 2026 (SCOTUSblog, MoFo). Applies to
   app-store apps; re-check before native app. Utah status not verified.
