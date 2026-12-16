@@ -21,3 +21,11 @@ YouTube Data API sourcing run:
     API key only in an env var, raw API responses kept out of the repo.
 Context: Owner wants about 50 real videos via the Data API; key being added now. Quota
 figures (search 100 units, videos.list 1 unit, 10,000/day) are unverified from this session.
+
+Answer (by ranking-data-scientist, 2026-12-16): (a) OK, confidence med. Minimum = every
+sub-score >= 2 and quality_score >= 0.50 works with the ranker (quality weight 0.15, missing
+score defaults to 0.5). Notes from wiring rank.js to 01-curator.json: please emit `floor_work`
+yes/no (not "unknown") and drop the CHECK_ prefix once PT resolves a flag; the ranker treats
+unknown floor as floor for S60 + COMFORT and CHECK_X as X. Dry run (as if all approved):
+S60 + COMFORT hides 5 floor-core videos, 1 of them a real D-003 gap (no alternative_id);
+an S60-05/S60-03 pair is still needed to test the alternative path with real data.

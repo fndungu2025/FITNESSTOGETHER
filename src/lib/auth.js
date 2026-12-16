@@ -11,15 +11,23 @@
 //   safeNext(next, fallback)         -> same-origin path ("/agents/") or fallback; pure
 //   ageFromBirth(month, year, now)   -> whole years, conservative (see below); pure
 //   ageGroupFor(age)                 -> 'TEEN' | 'A18' | 'A40' | 'S60' | null (under 13); pure
-//   signUp(email, password)          -> { ok, message }   confirmation link -> /login/?confirmed=1
+//   signUp(email, password, ageGroup)-> { ok, message }   confirmation link -> /login/?confirmed=1
 //   logIn(email, password)           -> { ok, message, session? }
 //   logOut()                         -> { ok, message }
-//   continueWithGoogle(next)         -> { ok, message }   browser leaves the page on success
+//   continueWithGoogle(next)         -> { ok, message }   returns to /login/?next=..., where the
+//                                       age check runs before anything else; leaves the page
 //   forgotPassword(email)            -> { ok, message }   link -> /reset-password/
 //   setNewPassword(password)         -> { ok, message }   needs the recovery session
 //   getSession()                     -> session | null
 //   onAuthChange(cb(event, session)) -> unsubscribe()
 //   myRole()                         -> 'user' | 'super_admin' | null (not signed in)
+//   myProfile()                      -> { role, age_group } | null (not signed in)
+//   setMyAgeGroup(group)             -> { ok, message }   rpc set_my_age_group, set once
+//   ensureAgeGroup()                 -> true if signed in with an age group, else sends the
+//                                       browser to /login/?gate=1&next=<this page> and returns
+//                                       false. Call it first on every page that uses a session.
+//   gateState() / setGateState(s)    -> device-only age-gate result in sessionStorage:
+//                                       { status: 'ok', group } | { status: 'blocked' } | null
 //   authFetch(path, init)            -> Response; throws AuthRequiredError if signed out
 //   deleteMyAccount()                -> { ok, message }
 //
@@ -123,6 +131,8 @@ export const MESSAGES = Object.freeze({
     'Ask for a new link and open it in this browser.',
   deleted: 'Your account has been deleted.',
   deleteFailed: 'We could not delete your account. Please log in again and retry.',
+  ageFirst: 'Please answer "When were you born?" first.',
+  blocked: "Sorry, you can't create an account right now. FitnessTogether is for people aged 13 and over.",
   generic: 'Something went wrong. Please try again.',
 });
 
@@ -141,13 +151,18 @@ const cleanEmail = (email) => String(email ?? '').trim();
 
 // ---------- auth actions ----------
 
-export async function signUp(email, password) {
+/** ageGroup comes from the on-device age gate; only the band is sent, never the birth date. */
+export async function signUp(email, password, ageGroup) {
   if (!supabase) return notConfigured();
+  if (!AGE_GROUPS.includes(ageGroup)) return { ok: false, message: MESSAGES.ageFirst };
   try {
     const { error } = await supabase.auth.signUp({
       email: cleanEmail(email),
       password,
-      options: { emailRedirectTo: `${origin()}${PATHS.login}?confirmed=1` },
+      options: {
+        emailRedirectTo: `${origin()}${PATHS.login}?confirmed=1`,
+        data: { age_group: ageGroup }, // copied to profiles.age_group by handle_new_user (002)
+      },
     });
     // With email confirmation on, an existing address gets the same (no-error) answer, so
     // we show one message either way. Only password-strength and rate limits are specific.
@@ -183,14 +198,22 @@ export async function logOut() {
   return { ok: true, message: MESSAGES.loggedOut };
 }
 
-/** Call only after the age gate has passed (src/pages/login.js enforces that). */
+/**
+ * Call only after the age gate has passed (src/pages/login.js enforces that). Google always
+ * returns to the login page, which checks the account's age group before going on to `next`.
+ * Only basic scopes are asked for (legal: never birthday, contacts, calendar or files).
+ */
 export async function continueWithGoogle(next) {
   if (!supabase) return notConfigured();
+  const gate = gateState();
+  if (gate?.status !== 'ok') return { ok: false, message: MESSAGES.ageFirst };
   try {
+    const back = `${origin()}${PATHS.login}?next=${encodeURIComponent(safeNext(next))}`;
     const { error } = await supabase.auth.signInWithOAuth({
       provider: 'google',
       options: {
-        redirectTo: `${origin()}${safeNext(next)}`,
+        redirectTo: back,
+        scopes: 'openid email profile',
         queryParams: { prompt: 'select_account' },
       },
     });
@@ -262,6 +285,71 @@ export async function myRole() {
   } catch {
     return 'user';
   }
+}
+
+/** Own profile row (RLS returns only this user's row). null when signed out. */
+export async function myProfile() {
+  if (!supabase) return null;
+  const session = await getSession();
+  if (!session) return null;
+  try {
+    const { data, error } = await supabase
+      .from('profiles').select('role, age_group').eq('id', session.user.id).maybeSingle();
+    if (error || !data) return { role: 'user', age_group: null };
+    return { role: data.role === 'super_admin' ? 'super_admin' : 'user', age_group: data.age_group ?? null };
+  } catch {
+    return { role: 'user', age_group: null };
+  }
+}
+
+export async function setMyAgeGroup(group) {
+  if (!supabase) return notConfigured();
+  if (!AGE_GROUPS.includes(group)) return { ok: false, message: MESSAGES.ageFirst };
+  try {
+    const { error } = await supabase.rpc('set_my_age_group', { p_age_group: group });
+    if (error) return { ok: false, message: MESSAGES.generic };
+    return { ok: true, message: '' };
+  } catch {
+    return { ok: false, message: MESSAGES.network };
+  }
+}
+
+/**
+ * Legal (supabase-auth-engineer-01): a signed-in account with no age group must answer the age
+ * gate before anything else. Returns true when the page may continue.
+ */
+export async function ensureAgeGroup() {
+  const profile = await myProfile();
+  if (!profile) return false;
+  if (profile.age_group) return true;
+  if (typeof window !== 'undefined') {
+    const here = window.location.pathname + window.location.search + window.location.hash;
+    window.location.assign(`${PATHS.login}?gate=1&next=${encodeURIComponent(safeNext(here))}`);
+  }
+  return false;
+}
+
+// ---------- device-only age-gate state (sessionStorage; cleared when the tab closes) ----------
+// Only the result is kept (ok + age band, or blocked). The birth month/year is never stored
+// and never sent.
+const GATE_KEY = 'ft_age_gate';
+export const AGE_GROUPS = Object.freeze(['TEEN', 'A18', 'A40', 'S60']);
+
+export function gateState() {
+  try {
+    const v = JSON.parse(window.sessionStorage.getItem(GATE_KEY) || 'null');
+    if (v?.status === 'blocked') return { status: 'blocked' };
+    if (v?.status === 'ok' && AGE_GROUPS.includes(v.group)) return { status: 'ok', group: v.group };
+  } catch { /* no storage */ }
+  return null;
+}
+
+export function setGateState(state) {
+  try {
+    // Once blocked, stay blocked for this session (no retry with a different date).
+    if (gateState()?.status === 'blocked') return;
+    window.sessionStorage.setItem(GATE_KEY, JSON.stringify(state));
+  } catch { /* storage off: the gate is asked again next time */ }
 }
 
 export class AuthRequiredError extends Error {

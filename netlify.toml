@@ -1,0 +1,78 @@
+# Netlify config (owner: tech-lead). Static multi-page site + Netlify Functions.
+# Secrets live in Netlify environment variables only (see .env.example). Never the Supabase secret key.
+
+[build]
+  command = "npm run build"
+  publish = "dist"
+
+[build.environment]
+  NODE_VERSION = "22"
+
+[functions]
+  directory = "netlify/functions"
+  node_bundler = "esbuild"
+
+# agent-chat and agents-list import the generated bundle (written by scripts/build-agents.mjs
+# during the build command); listed here too so it is always packaged with the functions.
+[functions."agent-chat"]
+  included_files = ["netlify/functions/_shared/agents-data.json"]
+
+[functions."agents-list"]
+  included_files = ["netlify/functions/_shared/agents-data.json"]
+
+[dev]
+  command = "npx vite"
+  targetPort = 5173
+  port = 8888
+  framework = "#custom"
+
+# No SPA catch-all: every page is its own HTML file. Unknown paths get Netlify's 404.
+
+# ---------- Security headers (all pages) ----------
+[[headers]]
+  for = "/*"
+  [headers.values]
+    Content-Security-Policy = "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data: https://i.ytimg.com; font-src 'self'; connect-src 'self' https://bvfinlifuwmonxuuombm.supabase.co wss://bvfinlifuwmonxuuombm.supabase.co; frame-src https://www.youtube-nocookie.com; media-src 'self'; manifest-src 'self'; worker-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'; upgrade-insecure-requests"
+    Strict-Transport-Security = "max-age=31536000; includeSubDomains"
+    Referrer-Policy = "strict-origin-when-cross-origin"
+    X-Content-Type-Options = "nosniff"
+    X-Frame-Options = "DENY"
+    Permissions-Policy = "camera=(), microphone=(), geolocation=(), payment=(), usb=(), interest-cohort=()"
+    Cross-Origin-Opener-Policy = "same-origin-allow-popups"
+
+# Owner-only and account pages: never indexed, never cached.
+[[headers]]
+  for = "/agents/*"
+  [headers.values]
+    X-Robots-Tag = "noindex, nofollow"
+    Cache-Control = "no-store"
+
+[[headers]]
+  for = "/login/*"
+  [headers.values]
+    X-Robots-Tag = "noindex"
+
+[[headers]]
+  for = "/reset-password/*"
+  [headers.values]
+    X-Robots-Tag = "noindex, nofollow"
+    Cache-Control = "no-store"
+
+# Service worker must always be re-checked so updates ship.
+[[headers]]
+  for = "/sw.js"
+  [headers.values]
+    Cache-Control = "no-cache"
+    Service-Worker-Allowed = "/"
+
+[[headers]]
+  for = "/manifest.webmanifest"
+  [headers.values]
+    Content-Type = "application/manifest+json"
+    Cache-Control = "no-cache"
+
+# Hashed build assets can be cached for a long time.
+[[headers]]
+  for = "/assets/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"

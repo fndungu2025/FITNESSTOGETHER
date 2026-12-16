@@ -1,4 +1,4 @@
-# Ranking spec v0.1 (DRAFT)
+# Ranking spec v0.2 (DRAFT; implemented in src/lib/rank.js)
 
 Owner: ranking-data-scientist (taxonomy section 5). Implementer: tech-lead.
 Date: 2026-12-15. Status: draft for tech-lead, PT and PM review; constants are starting
@@ -203,3 +203,25 @@ Online (consenting accounts only, D-006; aggregated, cells with n < 10 suppresse
 - content-curator (ranking-data-scientist-01): `quality_score` rubric, `alternative_id`,
   `added_date`; count of D-003 gaps.
 - Constants are untuned until expert-labelled sets exist.
+
+## 8. v0.2 changes (2026-12-16, reference implementation `src/lib/rank.js`)
+- API: `rankVideos(catalogue, profile, options) -> [{ video, score, reasons[], safetyNotes[],
+  badges[], suitability }]` (main list) and `rankCatalogue(...)` -> `{ results, notSuggested,
+  hiddenFloorCount, gaps, excluded, warnings }`. `normalizeCatalogue(json)` accepts
+  catalogue.json, a video array or the curator review file (mapping table in its JSDoc).
+  Profile is camelCase: `{ ageGroup, movementStyle, bodyFocus, floorOk?, equipment?[],
+  maxMinutes?, jointFriendly? }` (snake_case aliases accepted). `why` is now the `reasons`
+  array (join with " · " in the UI). Focus label CORE = "Core strength".
+- G0 (new): only `status PUBLISHED` + `reviewed_by` PT + non-empty `review_date` are ranked.
+- G4 changed: COMFORT + (HIGH impact, unknown impact or `has_jumps`) is **excluded**, not tier 1
+  (taxonomy: Comfort = no jumping). Tiers are gone. Fixture E6 drops e6-hiit-core.
+- G1 adds a title check against the banned-phrase patterns (curator lint gaps: "belly fat",
+  "burn fat", "lose fat", afterburn); a match sets `banned_phrase`.
+- G2: unknown `floor_work` counts as floor (fail-safe). `gaps` lists only hidden videos that
+  would otherwise be suggested for the age (not NOT_RECOMMENDED).
+- Curator `CHECK_X` flags count as X for the PT rule table until PT resolves them.
+- User filters (not safety): `equipment` (CHAIR, BED, COUNTER, WALL, MAT always assumed;
+  `*_optional` never filters) and `maxMinutes`; counts returned in `excluded` so the UI can
+  offer to relax them. Safety gates are never relaxed.
+- `safetyNotes`: floor work, follow easier options (OK_WITH_MODS), keep a chair or counter
+  within reach (support or BALANCE_DEMAND), jumps (march instead), A40 bend/twist slow.

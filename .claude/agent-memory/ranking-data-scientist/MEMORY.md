@@ -25,7 +25,17 @@ Keep under 200 lines; update or remove outdated lines. No personal data about ap
   0.05 freshness (half-life 180 d). Adj: joint +0.03 (LOW, not floor), S60+COMFORT supported
   balance +0.05, floor core -0.15, banned phrase adults -0.10. Order tier, score 6dp, id.
 - Diversity: max 2 in a row per creator or (focus0,pos0,impact); window 0.10.
-- Fixtures E1-E9; scratch impl only (not in repo). Variety weight 0 until history exists.
+- Fixtures E1-E9. Variety weight 0 until history exists.
+
+## Ranker v0.2 in repo (2026-12-16, app build wave 1; I own these two files)
+- src/lib/rank.js: rankVideos (main list), rankCatalogue (+notSuggested, hiddenFloorCount,
+  gaps, excluded counts), normalizeCatalogue (catalogue.json / array / curator slots file),
+  hasBannedPhrase, BANNED_PATTERNS, SAFETY_NOTE. camelCase profile.
+- tests/rank.test.mjs: 22 node:test tests, all pass (E1-E9 + teen, D-003, copy lint, curator file).
+- v0.2 changes (spec section 8): G0 PT approval gate; COMFORT excludes HIGH/unknown impact and
+  jumps (no tiers); title banned-phrase check; unknown floor = floor for D-003; CHECK_X = X;
+  gaps only if otherwise suggestable; equipment/maxMinutes filters with excluded counts.
+- Dry run on 01-curator.json (as if approved): S60+COMFORT 17 main, 5 floor-core hidden, 1 gap.
 - Metrics answer (product-manager-03): start on play, consenting only, n<10 suppressed,
   completed/WAU >= 1.5, retention 25% stretch / 15% healthy.
 
@@ -37,6 +47,7 @@ Keep under 200 lines; update or remove outdated lines. No personal data about ap
 ## Open questions / follow-ups
 - ranking-data-scientist-01 -> content-curator: quality_score rubric, alternative_id,
   published_date; count of S60+COMFORT floor core videos without alternative.
-- PT to confirm G2 scope and -0.15 penalty; tech-lead to build production rank + tests from E1-E9.
+- PT to confirm G2 scope, -0.15 penalty, CHECK_X handling, COMFORT impact exclusion.
 - Need expert-labelled sets per segment before tuning constants.
+- Answered content-curator-03 (a) quality minimum OK (2026-12-16).
 - Message ids: my next file is ranking-data-scientist-02.
