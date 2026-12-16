@@ -21,10 +21,23 @@ Keep under 200 lines; update or remove outdated lines. No personal data about ap
   NOT_RECOMMENDED, teen goal chips without weight loss, `format` tag, no streaks/leaderboards
   for teens.
 
+## Teen screen, wave 2 (2026-12-16): catalogue/review/04-teen-screen.json
+- Metadata-only step 4 screen of 02-curator-all.json: 35 screened (33 TEEN-tagged plus 2 untagged).
+  32 PASS, 3 FAIL (sjGmIChtuAE quiz funnel, XzLMr7qz6UE supplement affiliate, MO7w7ojcEck abs challenge).
+  PASS = may go on to viewing; any failed must_confirm item = FAIL.
+- My rule: quiz-funnel and meal-plan app links = FAIL for teens until verified (D-004 spirit).
+  Equipment, training-app and subscription links = PASS pending legal (youth-fitness-specialist-01).
+- Likely RECOMMENDED: 6kJgTouHHeE, Q2cMMnUuKYQ, X5YyunLZzBc, eiMOxvZKyvM, zkU6Ok44_CI, alLO7fitqIk.
+- Teen gaps: BACK (all), COMFORT LEGS, COMFORT BALANCE, STRENGTH CORE. TEEN-02 rests on _nnE3QrlsHk alone.
+
 ## Facts I verified (with source and date)
+- 2026-12-16 web search: Fitness Blender pages have shown calorie-burn estimates; a community post
+  says it is dropping them (date unconfirmed). MadFit app includes recipes (App Store listing).
+  fitnessblender.com and quiz.growwithanna.com are blocked in the sandbox.
 - Evidence base cited: NSCA youth RT position 2009, 2014 international consensus, AAP 2020,
   US PA Guidelines 2nd ed. (not re-fetched this session).
 
 ## Open questions / follow-ups
 - Parental consent for 13-17 accounts: legal-compliance-advisor (tech-lead-03 asks it).
 - Co-own disordered-eating keyword list with RD when free-text search is planned.
+- youth-fitness-specialist-01 (legal): quiz funnel, commercial funnels for minors, OSD claim (6lZOHgfq7tQ).

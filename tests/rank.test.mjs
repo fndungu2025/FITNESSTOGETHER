@@ -62,8 +62,8 @@ test('E1 body focus ordering: primary > secondary > OK_WITH_MODS > other focus',
   assert.deepEqual(scores(rs), { 'e1-a': 0.97, 'e1-b': 0.845, 'e1-c': 0.82, 'e1-d': 0.75 });
   assert.ok(rs[2].badges.includes('OPTIONS_SHOWN'));
   assert.ok(rs[2].safetyNotes.includes(SAFETY_NOTE.OPTIONS_SHOWN));
-  assert.deepEqual(rs[0].reasons, ['Moderate impact', 'Good for ages 40-59', 'Legs & glutes']);
-  assert.deepEqual(rs[2].reasons, ['Moderate impact', 'Options for ages 40-59', 'Legs & glutes']);
+  assert.deepEqual(rs[0].reasons, ['Moderate impact', 'Suits Adult 40-59', 'Legs & glutes']);
+  assert.deepEqual(rs[2].reasons, ['Moderate impact', 'Suits Adult 40-59 with a few changes', 'Legs & glutes']);
 });
 
 /* ---------------- E2/E3: D-003 default and opt-in ---------------- */
@@ -89,6 +89,7 @@ test('E2 D-003 default: floor core hidden for S60 + COMFORT, alternative badged,
   assert.deepEqual(out.gaps, ['e2-deadbug-floor']);
   assert.ok(out.results[0].badges.includes('ALTERNATIVE_VERSION'));
   assert.equal(out.results[0].reasons[0], 'Bed version');
+  assert.deepEqual(out.results[1].reasons, ['Low impact', 'Suits 60 and over', 'Core strength']);
   for (const r of [...out.results, ...out.notSuggested]) assert.ok(!r.video.position.includes('FLOOR'));
 });
 
@@ -133,6 +134,7 @@ test('E4 teen rules: screen required, banned phrase removed, jointFriendly ignor
   assert.deepEqual(scores(out.results), { 'e4-core-standing': 0.97, 'e4-core-low': 0.945 });
   assert.deepEqual(out.notSuggested, []);
   assert.equal(out.excluded.teen, 4);
+  assert.equal(out.results[0].reasons[1], 'Suits Teen 13-17');
 });
 
 test('teen profile: weight-related fields are never read; snake_case weight is ignored', () => {
@@ -273,7 +275,7 @@ test('reasons: 2-3 strings for every result, free of banned and weight wording',
     }));
     i++;
   }
-  const extra = [/\bweight\b/i, /\bfat\b/i, /\bburn/i, /\bbelly\b/i, /\bslim/i, /\bsize\b/i, /\blose\b/i];
+  const extra = [/good for/i, /made for/i, /\bweight\b/i, /\bfat\b/i, /\bburn/i, /\bbelly\b/i, /\bslim/i, /\bsize\b/i, /\blose\b/i];
   let checked = 0;
   for (const ageGroup of ['TEEN', 'A18', 'A40', 'S60'])
     for (const movementStyle of ['COMFORT', 'STANDARD', 'STRENGTH'])

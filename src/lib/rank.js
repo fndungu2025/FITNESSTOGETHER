@@ -81,7 +81,8 @@ export function hasBannedPhrase(text) {
 /* Copy for reasons and safety notes (plain language, weight-neutral)                    */
 /* ------------------------------------------------------------------------------------ */
 
-const AGE_LABEL = { TEEN: 'teens', A18: 'ages 18-39', A40: 'ages 40-59', S60: '60+' };
+// Exact finder labels from docs/design/app-ui.md 3.1 ("60 and over" per active-aging-specialist).
+const AGE_LABEL = { TEEN: 'Teen 13-17', A18: 'Adult 18-39', A40: 'Adult 40-59', S60: '60 and over' };
 const FOCUS_LABEL = {
   LEGS: 'Legs & glutes', CORE: 'Core strength', UPPER: 'Arms, chest & shoulders',
   BACK: 'Back & posture', FULL: 'Full body', CARDIO: 'Cardio', MOBILITY: 'Mobility',
@@ -460,7 +461,10 @@ function buildReasons(v, profile, suit, matchedFocus, isAlternative) {
   const reasons = [];
   if (isAlternative && POSITION_VERSION[v.position[0]]) reasons.push(POSITION_VERSION[v.position[0]]);
   else if (v.impactLevel) reasons.push(IMPACT_LABEL[v.impactLevel]);
-  reasons.push(`${suit === 'RECOMMENDED' ? 'Good for' : 'Options for'} ${AGE_LABEL[profile.ageGroup]}`);
+  // "Suits", not "Made for"/"Good for": we tag suitability (growth-marketer review, ux-accessibility-designer-02).
+  reasons.push(suit === 'RECOMMENDED'
+    ? `Suits ${AGE_LABEL[profile.ageGroup]}`
+    : `Suits ${AGE_LABEL[profile.ageGroup]} with a few changes`);
   if (matchedFocus && FOCUS_LABEL[matchedFocus]) reasons.push(FOCUS_LABEL[matchedFocus]);
   else if (reasons.length < 2) reasons.push(v.movementStyle === profile.movementStyle ? 'Matches your style' : 'Gentle pace');
   return reasons.slice(0, 3);
@@ -542,7 +546,7 @@ function diversify(sorted, window) {
  * @typedef {Object} RankedResult
  * @property {Video} video
  * @property {number} score         6 decimals
- * @property {string[]} reasons     2-3 short labels, e.g. ["Low impact", "Good for 60+", "Legs & glutes"]
+ * @property {string[]} reasons     2-3 short labels, e.g. ["Low impact", "Suits 60 and over", "Legs & glutes"]
  * @property {string[]} safetyNotes plain-language notes (may be empty)
  * @property {string[]} badges      FLOOR_WORK | OPTIONS_SHOWN | ALTERNATIVE_VERSION
  * @property {string} suitability   effective suitability after PT rules
