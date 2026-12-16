@@ -77,7 +77,8 @@ function buildShell() {
   const chat = h('section', { class: 'chat', 'aria-labelledby': 'chat-title' },
     h('h2', { id: 'chat-title', tabindex: '-1' }, 'Pick an agent to chat with'),
     h('p', {}, 'Choose an agent from the list. Each one answers with its own instructions, knowledge files and model.'));
-  const top = h('div', { class: 'stack' }, h1, consoleNotice());
+  const adminLinks = h('p', {}, 'Owner pages: ', h('a', { href: '/guide/' }, 'Setup guide'), ' · ', h('a', { href: '/resources/' }, 'Resources'));
+  const top = h('div', { class: 'stack' }, h1, adminLinks, consoleNotice());
   root.replaceChildren(listCol, chat);
   root.before(top);
   root.querySelector('#console-loading')?.remove();
