@@ -47,6 +47,16 @@ links with email + password and Google).
     loads from YouTube/Google until the user presses Play.
 13. **Copy**: weight-neutral, no calories, no "burn", no "tone your belly", no spot
     reduction. Plain words, short sentences, reading age about 12.
+14. **CSS wiring**: import only `src/styles/app.css` (it `@import`s `tokens.css`). Put
+    `<script>document.documentElement.classList.add('js')</script>` in `<head>` so the
+    phone menu collapses only when JS runs. Error text (`.field__error`, error summary)
+    starts with "Error:" in the HTML; CSS does not add it.
+15. **Radio cards and chips** must use this exact structure (CSS uses the sibling
+    selector, so the input comes first):
+    `<label class="choice-card"><input class="choice-card__input" type="radio" name="style" value="COMFORT"><span class="choice-card__body"><span class="choice-card__title">Comfort</span><span class="choice-card__desc">…</span></span></label>`
+    and `<label class="chip"><input class="chip__input" type="checkbox" name="focus" value="CORE"><span class="chip__text">Core &amp; belly<span class="chip__sub">Strength, stability and posture</span></span></label>`.
+    Wrap groups in `.choice-cards` (`--3` for 3 options, `--4` for 4) and `.chips`.
+    Consent and floor checkboxes use `<div class="check"><input id="x" type="checkbox"><label class="check__label" for="x">…</label><p class="check__hint">…</p></div>`.
 
 ---
 

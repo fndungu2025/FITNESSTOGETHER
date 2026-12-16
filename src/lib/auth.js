@@ -42,9 +42,9 @@ const env = (typeof import.meta !== 'undefined' && import.meta.env) || {};
 const URL_ = env.VITE_SUPABASE_URL;
 const KEY = env.VITE_SUPABASE_PUBLISHABLE_KEY;
 
-if (KEY && /^sb_secret_|service_role/.test(KEY)) {
-  // Refuse to run with a secret key in the browser (D-008).
-  throw new Error('A Supabase secret key must never be used in the browser.');
+if (KEY && !KEY.startsWith('sb_publishable_')) {
+  // Only the publishable key may be used in the browser (D-008); refuse anything else.
+  throw new Error('VITE_SUPABASE_PUBLISHABLE_KEY must be the sb_publishable_ key.');
 }
 
 export const supabase = URL_ && KEY
