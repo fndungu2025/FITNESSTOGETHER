@@ -44,6 +44,24 @@ Keep under 200 lines; update or remove outdated lines. No personal data about ap
   cut-off (5+ reps or 20+ s), BED cue, MAX_EFFORT_LIFT, INVERSION, BREATH_HOLD rules.
   Recommended extending D-003 floor hiding to all floor work for S60+COMFORT (needs PM/RDS).
 
+- 2026-12-16 catalogue sign-off (content-curator-04): catalogue/review/03-pt-signoff.json,
+  130 videos, metadata only: 105 APPROVED, 24 APPROVED_WITH_LIMITS, 1 NOT_APPROVED.
+  - NOT_APPROVED h7lh7cpm1vc ("core for back pain": rehab use + L-sit). Resubmit a general version.
+  - Creator condition claims: listed with neutral note ("general exercise, not treatment / not
+    checked for any condition; ask your clinician"). Pregnancy NYrgex0VmiM A18/A40 MODS + ACOG note.
+    VX575lyjcmI turns NOT_APPROVED if viewing finds flexion/twist (contradicts its claim).
+  - Policy: PUBLISHED only after viewing clears STD_PT + must_confirm (asked PM to log it).
+    NR for an age the curator did not propose = "not targeted"; specialists may raise to the cap.
+  - Claim tags are not safety flags. Canonical flags, aliases, the 47-row rule table and the
+    card notes are in 03 meta. New flags: NORDIC_HAMSTRING, BALLISTIC_STRETCHING,
+    EXTREME_FLEXIBILITY, PLANK_HOLD_OVER_60S, HIGH_INTENSITY, BACKWARD_WALKING, WRIST_LOAD (note only).
+- 2026-12-16 ranking-data-scientist-02: confirmed G0, unknown floor = floor, CHECK_X = X,
+  G2 CORE scope, -0.15. CHANGE: COMFORT also excludes JUMPS_PLYOMETRIC/BALLISTIC flags; MODERATE
+  only if has_jumps false. Asked for style key on rules, FLOOR_TRANSFER derived from floorWork,
+  BEND_TWIST note at all ages, red-flag line on every card.
+- Handoff physical-therapist-safety-reviewer-01 (PM: publish gate + D-003 extension; legal:
+  claim titles + note wording). OPEN.
+
 ## Facts I verified (with source and date)
 - Too Fit to Fracture (Giangregorio et al., Osteoporos Int 2014; 2015): avoid loaded/
   repeated flexion and twisting with osteoporosis. (cited 2026-11-30, from knowledge)
@@ -59,7 +77,10 @@ Keep under 200 lines; update or remove outdated lines. No personal data about ap
 ## Open questions / follow-ups
 - M-008 left OPEN (core + PT parts both answered); coordinator to move to ANSWERED.
   No "M-008b" existed on the board when asked.
-- M-001 done 2026-12-15. Pending: D-### for flag vocabulary + D-003 extension.
+- M-001 done 2026-12-15. Pending: D-### for flag vocabulary + D-003 extension (now asked
+  via physical-therapist-safety-reviewer-01).
+- Re-review after viewing: any 03-pt-signoff must_confirm failure comes back to me; S60-05
+  floor/bed pair (iMRs5SYUKrA or 2HI549Rwpq0 + Uqov33fu7Gw) still unconfirmed.
 - Watson et al. JBMR 2018 (LIFTMOR): supervised HiRIT incl. deadlift safe, raised BMD in
   low-bone-mass postmenopausal women. ACOG CO 804 (2020) pregnancy exercise. (from knowledge)
 - Sync final disclaimer / red-flag copy with legal-compliance-advisor.

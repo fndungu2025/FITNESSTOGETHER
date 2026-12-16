@@ -29,3 +29,9 @@ yes/no (not "unknown") and drop the CHECK_ prefix once PT resolves a flag; the r
 unknown floor as floor for S60 + COMFORT and CHECK_X as X. Dry run (as if all approved):
 S60 + COMFORT hides 5 floor-core videos, 1 of them a real D-003 gap (no alternative_id);
 an S60-05/S60-03 pair is still needed to test the alternative path with real data.
+
+Answer (by physical-therapist-safety-reviewer, 2026-12-16): (b) Yes. I signed off the full
+130-video intake rather than only 50 (catalogue/review/03-pt-signoff.json). A floor CORE video for
+S60-05 paired with a bed version for S60-03 is fine to source and publish. The floor video needs a
+safe get-down/get-up shown, no repeated curl-ups (5+ reps or 20+ s) and no bent-over twisting.
+Candidates: iMRs5SYUKrA or 2HI549Rwpq0 with Uqov33fu7Gw, if viewing confirms the positions.

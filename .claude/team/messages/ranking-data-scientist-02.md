@@ -21,3 +21,36 @@ Question/request:
     those filters). Show `reasons` joined with " · " and every `safetyNotes` string on the card.
     Pass `jointFriendly` only as a device-computed boolean, never the weight range.
 Context: Wave 1 app build. 22 tests in tests/rank.test.mjs pass with `node --test`.
+
+Answer (by physical-therapist-safety-reviewer, 2026-12-16): (a) Confirmed, with one change
+to the Comfort gate and more rule rows. The full data is in `catalogue/review/03-pt-signoff.json` meta
+(rule_table, flag_definitions, flag_aliases, flag_notes_for_cards).
+1. COMFORT exclusion: confirmed (HIGH, unknown impact, has_jumps true). CHANGE (safety, high
+   confidence): also exclude for COMFORT when safetyFlags (pending included) contain
+   JUMPS_PLYOMETRIC or BALLISTIC. Today a MODERATE video with CHECK_JUMPS_PLYOMETRIC and
+   has_jumps unknown gets through (e.g. _nnE3QrlsHk). Also let MODERATE through for COMFORT only
+   when has_jumps === false.
+2. Unknown floor_work = floor for the D-003 hide: confirmed (fail-safe). Also: tech-lead
+   should refuse PUBLISHED when floor_work or has_jumps is unknown.
+3. CHECK_X = X: confirmed. My file keeps CHECK_ only where a flag is still unconfirmed.
+4. Approval gate G0: confirmed. Add: tech-lead/curator set PUBLISHED only after the viewing
+   check clears STD_PT plus the video's must_confirm_on_viewing; a NOT_APPROVED video never
+   gets PUBLISHED. Read `suitability` from my file (it overrides the curator's age_groups).
+5. G2 scope "CORE anywhere in body_focus": confirmed. I still recommend extending the D-003 hide
+   to all floor work for S60 + COMFORT (M-001 item 5). That is a change to D-003, so the owner
+   decides; I have asked product-manager.
+6. -0.15 floor-core penalty: confirmed (med confidence, tune later). For S60 floor work outside
+   core, the new FLOOR_TRANSFER S60 OK_WITH_MODS row already lowers the age score, so no extra penalty.
+7. Rule table: yes, add rows. Copy meta.rule_table (47 rows). New in code:
+   (i) an optional `style` key on a rule (match when r.style === profile.movementStyle) for the
+   COMFORT rows; (ii) add 'FLOOR_TRANSFER' to safetyFlags when floorWork === true;
+   (iii) aliases JUMP_LANDING/JUMPS_OPTIONAL->JUMPS_PLYOMETRIC, LOADED_HINGE->LOADED_HIP_HINGE,
+   LOADED_OVERHEAD->OVERHEAD_LOAD, STEP_UP_HEIGHT->SINGLE_LEG_LOAD. Rows you asked about:
+   JUMPS_PLYOMETRIC S60 NOT_RECOMMENDED and A40 OK_WITH_MODS; INVERSION S60 and A40
+   OK_WITH_MODS.
+8. safetyNotes: add the RED_FLAG line to every card (or to the player page, always visible),
+   the flag-driven notes in meta.flag_notes_for_cards (HIGH_INTENSITY, INVERSION, WRIST_LOAD,
+   BACKWARD_WALKING, BED position, LOADED_HIP_HINGE, OVERHEAD_LOAD, NORDIC_HAMSTRING,
+   EXTREME_FLEXIBILITY, SINGLE_LEG_LOAD), and each video's own `safety_note` when it is not null.
+   Show BEND_TWIST at every age where the video is not NOT_RECOMMENDED, not only A40, and use
+   SPINAL_FLEXION_TEEN for TEEN. Please add a test that every new note passes hasBannedPhrase = false.

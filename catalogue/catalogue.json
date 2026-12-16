@@ -1,0 +1,6358 @@
+{
+  "schema_version": "0.1",
+  "generated_at": "2026-12-16",
+  "publish_gate": "IN_REVIEW videos are signed off from metadata only and are never shown. They become PUBLISHED once watched and listed in catalogue/review/05-viewed.json (see scripts/build-catalogue.mjs).",
+  "counts": {
+    "PUBLISHED": 0,
+    "IN_REVIEW": 129,
+    "REJECTED": 1
+  },
+  "videos": [
+    {
+      "id": "_2Ht_ECaqNU",
+      "slot": "A18-06",
+      "provider": "YOUTUBE",
+      "video_id": "_2Ht_ECaqNU",
+      "title": "20 minute lower body agility & plyo workout - equipment free!",
+      "creator": "Ellie Daniels",
+      "duration_min": 21.3,
+      "language": "en",
+      "suitability": {
+        "TEEN": "NOT_RECOMMENDED",
+        "A18": "OK_WITH_MODS",
+        "A40": "NOT_RECOMMENDED",
+        "S60": "NOT_RECOMMENDED"
+      },
+      "movement_style": "STANDARD",
+      "impact_level": "HIGH",
+      "has_jumps": "unknown",
+      "floor_work": "unknown",
+      "body_focus": [
+        "LEGS",
+        "CARDIO"
+      ],
+      "equipment": [],
+      "safety_flags": [
+        "JUMPS_PLYOMETRIC",
+        "HIGH_INTENSITY",
+        "CHECK_LATERAL_SHIFT"
+      ],
+      "safety_note": "High-impact jumps and quick direction changes: warm up first, land softly with bent knees, and step instead of jumping if your knees, hips or feet hurt.",
+      "quality_score": 0.58,
+      "published_date": "2020-05-04",
+      "added_date": "2026-12-16",
+      "embed_allowed": "YES",
+      "banned_phrase": false,
+      "teen_screen": "EXCLUDED",
+      "teen_exclude_reason": "not screened for teens",
+      "pt_decision": "APPROVED_WITH_LIMITS",
+      "pt_reason": null,
+      "review_basis": "metadata_only",
+      "must_confirm_on_viewing": [
+        "low-impact swaps shown (if none, it does not meet the STANDARD definition: curator to retag or reject; safety limits unchanged)",
+        "landing and cutting cues",
+        "floor_work"
+      ],
+      "reviewed_by": "physical-therapist-safety-reviewer",
+      "review_date": "2026-12-16",
+      "viewed_by": null,
+      "viewed_date": null,
+      "status": "IN_REVIEW"
+    },
+    {
+      "id": "_K42-V9aQPQ",
+      "slot": "A18-03",
+      "provider": "YOUTUBE",
+      "video_id": "_K42-V9aQPQ",
+      "title": "Beginners 10 Minute Core and Lower Body Workout | Day 1 | No Weight",
+      "creator": "CoachDent",
+      "duration_min": 12.8,
+      "language": "en",
+      "suitability": {
+        "TEEN": "OK_WITH_MODS",
+        "A18": "RECOMMENDED",
+        "A40": "RECOMMENDED",
+        "S60": "NOT_RECOMMENDED"
+      },
+      "movement_style": "STANDARD",
+      "impact_level": "LOW",
+      "has_jumps": "unknown",
+      "floor_work": "unknown",
+      "body_focus": [
+        "CORE",
+        "LEGS"
+      ],
+      "equipment": [],
+      "safety_flags": [
+        "CHECK_SPINAL_FLEXION_REPEATED"
+      ],
+      "safety_note": null,
+      "quality_score": 0.67,
+      "published_date": "2026-12-15",
+      "added_date": "2026-12-16",
+      "embed_allowed": "YES",
+      "banned_phrase": false,
+      "teen_screen": "PASS",
+      "teen_exclude_reason": null,
+      "pt_decision": "APPROVED",
+      "pt_reason": null,
+      "review_basis": "metadata_only",
+      "must_confirm_on_viewing": [
+        "crunch volume",
+        "floor_work",
+        "credentials"
+      ],
+      "reviewed_by": "physical-therapist-safety-reviewer",
+      "review_date": "2026-12-16",
+      "viewed_by": null,
+      "viewed_date": null,
+      "status": "IN_REVIEW"
+    },
+    {
+      "id": "_LvGTQ3Aq-g",
+      "slot": "A18-10",
+      "provider": "YOUTUBE",
+      "video_id": "_LvGTQ3Aq-g",
+      "title": "30 min Full Body Yoga - Intermediate Vinyasa Yoga",
+      "creator": "Yoga with Kassandra",
+      "duration_min": 31.2,
+      "language": "en",
+      "suitability": {
+        "TEEN": "NOT_RECOMMENDED",
+        "A18": "RECOMMENDED",
+        "A40": "NOT_RECOMMENDED",
+        "S60": "NOT_RECOMMENDED"
+      },
+      "movement_style": "STANDARD",
+      "impact_level": "LOW",
+      "has_jumps": "unknown",
+      "floor_work": "yes",
+      "body_focus": [
+        "MOBILITY",
+        "FULL"
+      ],
+      "equipment": [
+        "mat"
+      ],
+      "safety_flags": [
+        "CHECK_INVERSION",
+        "WRIST_LOAD",
+        "BALANCE_DEMAND"
+      ],
+      "safety_note": null,
+      "quality_score": 0.75,
+      "published_date": "2021-02-11",
+      "added_date": "2026-12-16",
+      "embed_allowed": "YES",
+      "banned_phrase": false,
+      "teen_screen": "EXCLUDED",
+      "teen_exclude_reason": "not screened for teens",
+      "pt_decision": "APPROVED",
+      "pt_reason": null,
+      "review_basis": "metadata_only",
+      "must_confirm_on_viewing": [
+        "no unsupported headstand or shoulder stand (neck load)",
+        "easier options for intermediate poses"
+      ],
+      "reviewed_by": "physical-therapist-safety-reviewer",
+      "review_date": "2026-12-16",
+      "viewed_by": null,
+      "viewed_date": null,
+      "status": "IN_REVIEW"
+    },
+    {
+      "id": "_nnE3QrlsHk",
+      "slot": "TEEN-02",
+      "provider": "YOUTUBE",
+      "video_id": "_nnE3QrlsHk",
+      "title": "Lower Body Workout For Footballers | Leg Strength With Conditioning/No Equipment",
+      "creator": "Futbol Fit",
+      "duration_min": 11.9,
+      "language": "en",
+      "suitability": {
+        "TEEN": "OK_WITH_MODS",
+        "A18": "RECOMMENDED",
+        "A40": "NOT_RECOMMENDED",
+        "S60": "NOT_RECOMMENDED"
+      },
+      "movement_style": "STRENGTH",
+      "impact_level": "MODERATE",
+      "has_jumps": "unknown",
+      "floor_work": "unknown",
+      "body_focus": [
+        "LEGS",
+        "CARDIO"
+      ],
+      "equipment": [],
+      "safety_flags": [
+        "CHECK_JUMPS_PLYOMETRIC",
+        "CHECK_SINGLE_LEG_LOAD"
+      ],
+      "safety_note": null,
+      "quality_score": 0.5,
+      "published_date": "2025-05-31",
+      "added_date": "2026-12-16",
+      "embed_allowed": "YES",
+      "banned_phrase": false,
+      "teen_screen": "PASS",
+      "teen_exclude_reason": null,
+      "pt_decision": "APPROVED_WITH_LIMITS",
+      "pt_reason": null,
+      "review_basis": "metadata_only",
+      "must_confirm_on_viewing": [
+        "jump volume low, landings cued (soft knees, knees over toes)",
+        "no-jump option for conditioning bursts",
+        "floor_work",
+        "technique cueing given weak credentials"
+      ],
+      "reviewed_by": "physical-therapist-safety-reviewer",
+      "review_date": "2026-12-16",
+      "viewed_by": null,
+      "viewed_date": null,
+      "status": "IN_REVIEW"
+    },
+    {
+      "id": "_U-aDcpyplU",
+      "slot": "A18-11",
+      "provider": "YOUTUBE",
+      "video_id": "_U-aDcpyplU",
+      "title": "Move More Every Day – Wheelchair Yoga for Energy and Circulation with Sherry Zak Morris, C-IAYT",
+      "creator": "Yoga Vista",
+      "duration_min": 14.3,
+      "language": "en",
+      "suitability": {
+        "TEEN": "NOT_RECOMMENDED",
+        "A18": "RECOMMENDED",
+        "A40": "RECOMMENDED",
+        "S60": "RECOMMENDED"
+      },
+      "movement_style": "COMFORT",
+      "impact_level": "LOW",
+      "has_jumps": "unknown",
+      "floor_work": "no",
+      "body_focus": [
+        "MOBILITY"
+      ],
+      "equipment": [
+        "wheelchair_or_chair"
+      ],
+      "safety_flags": [],
+      "safety_note": null,
+      "quality_score": 0.83,
+      "published_date": "2022-07-11",
+      "added_date": "2026-12-16",
+      "embed_allowed": "YES",
+      "banned_phrase": false,
+      "teen_screen": "EXCLUDED",
+      "teen_exclude_reason": "not screened for teens",
+      "pt_decision": "APPROVED",
+      "pt_reason": null,
+      "review_basis": "metadata_only",
+      "must_confirm_on_viewing": [
+        "wheelchair brakes on cue",
+        "forward leans within a safe sitting balance"
+      ],
+      "reviewed_by": "physical-therapist-safety-reviewer",
+      "review_date": "2026-12-16",
+      "viewed_by": null,
+      "viewed_date": null,
+      "status": "IN_REVIEW"
+    },
+    {
+      "id": "_ZA3DwNO0KQ",
+      "slot": "BK-01",
+      "provider": "YOUTUBE",
+      "video_id": "_ZA3DwNO0KQ",
+      "title": "5 Exercises to Fix Bad Posture | Gentle Stretches for Seniors",
+      "creator": "Yes2Next",
+      "duration_min": 14,
+      "language": "en",
+      "suitability": {
+        "TEEN": "NOT_RECOMMENDED",
+        "A18": "NOT_RECOMMENDED",
+        "A40": "RECOMMENDED",
+        "S60": "RECOMMENDED"
+      },
+      "movement_style": "COMFORT",
+      "impact_level": "LOW",
+      "has_jumps": "unknown",
+      "floor_work": "no",
+      "body_focus": [
+        "BACK",
+        "MOBILITY"
+      ],
+      "equipment": [
+        "chair"
+      ],
+      "safety_flags": [],
+      "safety_note": null,
+      "quality_score": 0.58,
+      "published_date": "2024-03-19",
+      "added_date": "2026-12-16",
+      "embed_allowed": "YES",
+      "banned_phrase": false,
+      "teen_screen": "EXCLUDED",
+      "teen_exclude_reason": "not screened for teens",
+      "pt_decision": "APPROVED",
+      "pt_reason": null,
+      "review_basis": "metadata_only",
+      "must_confirm_on_viewing": [
+        "no slumped forward-bending stretches",
+        "'fix posture' wording stays general (legal)"
+      ],
+      "reviewed_by": "physical-therapist-safety-reviewer",
+      "review_date": "2026-12-16",
+      "viewed_by": null,
+      "viewed_date": null,
+      "status": "IN_REVIEW"
+    },
+    {
+      "id": "-_1Sy1S2y2A",
+      "slot": "S60-01",
+      "provider": "YOUTUBE",
+      "video_id": "-_1Sy1S2y2A",
+      "title": "Seated Core Exercises | Chair Workout | Decrease Back Pain!",
+      "creator": "Improved Health",
+      "duration_min": 9.6,
+      "language": "en",
+      "suitability": {
+        "TEEN": "NOT_RECOMMENDED",
+        "A18": "NOT_RECOMMENDED",
+        "A40": "RECOMMENDED",
+        "S60": "RECOMMENDED"
+      },
+      "movement_style": "COMFORT",
+      "impact_level": "LOW",
+      "has_jumps": "unknown",
+      "floor_work": "no",
+      "body_focus": [
+        "CORE"
+      ],
+      "equipment": [
+        "chair"
+      ],
+      "safety_flags": [],
+      "safety_note": "The title mentions back pain. This is general exercise, not treatment. If your back pain is new or severe, or you have numbness or leg weakness, see a clinician first.",
+      "quality_score": 0.58,
+      "published_date": "2020-05-14",
+      "added_date": "2026-12-16",
+      "embed_allowed": "YES",
+      "banned_phrase": false,
+      "teen_screen": "EXCLUDED",
+      "teen_exclude_reason": "not screened for teens",
+      "pt_decision": "APPROVED_WITH_LIMITS",
+      "pt_reason": null,
+      "review_basis": "metadata_only",
+      "must_confirm_on_viewing": [
+        "no repeated crunching or weighted/fast twisting",
+        "spoken claims do not promise to treat or cure back pain (legal)"
+      ],
+      "reviewed_by": "physical-therapist-safety-reviewer",
+      "review_date": "2026-12-16",
+      "viewed_by": null,
+      "viewed_date": null,
+      "status": "IN_REVIEW"
+    },
+    {
+      "id": "-rBDxFKJtlE",
+      "slot": "S60-11",
+      "provider": "YOUTUBE",
+      "video_id": "-rBDxFKJtlE",
+      "title": "Energizing Chair Yoga for Seniors & Beginners // 25 minute Dynamic Flow",
+      "creator": "SeniorShape Fitness",
+      "duration_min": 25.8,
+      "language": "en",
+      "suitability": {
+        "TEEN": "NOT_RECOMMENDED",
+        "A18": "RECOMMENDED",
+        "A40": "RECOMMENDED",
+        "S60": "RECOMMENDED"
+      },
+      "movement_style": "COMFORT",
+      "impact_level": "LOW",
+      "has_jumps": "unknown",
+      "floor_work": "no",
+      "body_focus": [
+        "MOBILITY"
+      ],
+      "equipment": [
+        "chair"
+      ],
+      "safety_flags": [],
+      "safety_note": null,
+      "quality_score": 0.67,
+      "published_date": "2023-12-26",
+      "added_date": "2026-12-16",
+      "embed_allowed": "YES",
+      "banned_phrase": false,
+      "teen_screen": "EXCLUDED",
+      "teen_exclude_reason": "not screened for teens",
+      "pt_decision": "APPROVED",
+      "pt_reason": null,
+      "review_basis": "metadata_only",
+      "must_confirm_on_viewing": [
+        "dynamic flow stays seated; twists not fast",
+        "no reaching to the floor"
+      ],
+      "reviewed_by": "physical-therapist-safety-reviewer",
+      "review_date": "2026-12-16",
+      "viewed_by": null,
+      "viewed_date": null,
+      "status": "IN_REVIEW"
+    },
+    {
+      "id": "-vGcK_1glIk",
+      "slot": "A40-06",
+      "provider": "YOUTUBE",
+      "video_id": "-vGcK_1glIk",
+      "title": "30 Minute Full Body Dumbbell Strength Workout [All Standing/No Repeat]",
+      "creator": "Juice & Toya",
+      "duration_min": 33.1,
+      "language": "en",
+      "suitability": {
+        "TEEN": "NOT_RECOMMENDED",
+        "A18": "RECOMMENDED",
+        "A40": "RECOMMENDED",
+        "S60": "NOT_RECOMMENDED"
+      },
+      "movement_style": "STRENGTH",
+      "impact_level": "LOW",
+      "has_jumps": "unknown",
+      "floor_work": "no",
+      "body_focus": [
+        "FULL"
+      ],
+      "equipment": [
+        "dumbbells"
+      ],
+      "safety_flags": [
+        "CHECK_LOADED_HIP_HINGE",
+        "CHECK_OVERHEAD_LOAD"
+      ],
+      "safety_note": null,
+      "quality_score": 0.67,
+      "published_date": "2024-06-03",
+      "added_date": "2026-12-16",
+      "embed_allowed": "YES",
+      "banned_phrase": false,
+      "teen_screen": "EXCLUDED",
+      "teen_exclude_reason": "not screened for teens",
+      "pt_decision": "APPROVED",
+      "pt_reason": null,
+      "review_basis": "metadata_only",
+      "must_confirm_on_viewing": [],
+      "reviewed_by": "physical-therapist-safety-reviewer",
+      "review_date": "2026-12-16",
+      "viewed_by": null,
+      "viewed_date": null,
+      "status": "IN_REVIEW"
+    },
+    {
+      "id": "0yYiErHenzs",
+      "slot": "A40-08",
+      "provider": "YOUTUBE",
+      "video_id": "0yYiErHenzs",
+      "title": "Full Body Beginner Dumbbell Workout",
+      "creator": "growwithjo",
+      "duration_min": 30.3,
+      "language": "en",
+      "suitability": {
+        "TEEN": "NOT_RECOMMENDED",
+        "A18": "RECOMMENDED",
+        "A40": "RECOMMENDED",
+        "S60": "NOT_RECOMMENDED"
+      },
+      "movement_style": "STRENGTH",
+      "impact_level": "LOW",
+      "has_jumps": "unknown",
+      "floor_work": "unknown",
+      "body_focus": [
+        "FULL"
+      ],
+      "equipment": [
+        "dumbbells"
+      ],
+      "safety_flags": [
+        "CHECK_LOADED_HIP_HINGE",
+        "CHECK_OVERHEAD_LOAD"
+      ],
+      "safety_note": null,
+      "quality_score": 0.42,
+      "published_date": "2021-10-05",
+      "added_date": "2026-12-16",
+      "embed_allowed": "YES",
+      "banned_phrase": false,
+      "teen_screen": "EXCLUDED",
+      "teen_exclude_reason": "not screened for teens",
+      "pt_decision": "APPROVED",
+      "pt_reason": null,
+      "review_basis": "metadata_only",
+      "must_confirm_on_viewing": [
+        "floor_work"
+      ],
+      "reviewed_by": "physical-therapist-safety-reviewer",
+      "review_date": "2026-12-16",
+      "viewed_by": null,
+      "viewed_date": null,
+      "status": "IN_REVIEW"
+    },
+    {
+      "id": "1DYH5ud3zHo",
+      "slot": "S60-11",
+      "provider": "YOUTUBE",
+      "video_id": "1DYH5ud3zHo",
+      "title": "Gentle Chair Yoga for Beginners and Seniors",
+      "creator": "Yoga with Kassandra",
+      "duration_min": 18.1,
+      "language": "en",
+      "suitability": {
+        "TEEN": "NOT_RECOMMENDED",
+        "A18": "RECOMMENDED",
+        "A40": "RECOMMENDED",
+        "S60": "RECOMMENDED"
+      },
+      "movement_style": "COMFORT",
+      "impact_level": "LOW",
+      "has_jumps": "unknown",
+      "floor_work": "no",
+      "body_focus": [
+        "MOBILITY"
+      ],
+      "equipment": [
+        "chair"
+      ],
+      "safety_flags": [],
+      "safety_note": null,
+      "quality_score": 0.75,
+      "published_date": "2019-07-11",
+      "added_date": "2026-12-16",
+      "embed_allowed": "YES",
+      "banned_phrase": false,
+      "teen_screen": "EXCLUDED",
+      "teen_exclude_reason": "not screened for teens",
+      "pt_decision": "APPROVED",
+      "pt_reason": null,
+      "review_basis": "metadata_only",
+      "must_confirm_on_viewing": [
+        "seated forward folds gentle, no reaching to the floor",
+        "twists slow, unweighted"
+      ],
+      "reviewed_by": "physical-therapist-safety-reviewer",
+      "review_date": "2026-12-16",
+      "viewed_by": null,
+      "viewed_date": null,
+      "status": "IN_REVIEW"
+    },
+    {
+      "id": "1hQ9t3rPbTw",
+      "slot": "BK-02",
+      "provider": "YOUTUBE",
+      "video_id": "1hQ9t3rPbTw",
+      "title": "10 Best Resistance Band Back Exercises - NO ATTACHING BANDS  - Upper Back to Lower Back",
+      "creator": "ACHV PEAK",
+      "duration_min": 16.7,
+      "language": "en",
+      "suitability": {
+        "TEEN": "NOT_RECOMMENDED",
+        "A18": "RECOMMENDED",
+        "A40": "RECOMMENDED",
+        "S60": "NOT_RECOMMENDED"
+      },
+      "movement_style": "STRENGTH",
+      "impact_level": "LOW",
+      "has_jumps": "unknown",
+      "floor_work": "unknown",
+      "body_focus": [
+        "BACK"
+      ],
+      "equipment": [
+        "resistance_band"
+      ],
+      "safety_flags": [
+        "CHECK_LOADED_HIP_HINGE"
+      ],
+      "safety_note": null,
+      "quality_score": 0.5,
+      "published_date": "2018-06-30",
+      "added_date": "2026-12-16",
+      "embed_allowed": "YES",
+      "banned_phrase": false,
+      "teen_screen": "EXCLUDED",
+      "teen_exclude_reason": "not screened for teens",
+      "pt_decision": "APPROVED",
+      "pt_reason": null,
+      "review_basis": "metadata_only",
+      "must_confirm_on_viewing": [
+        "band under feet secure (no snap-back toward face)",
+        "format",
+        "floor_work"
+      ],
+      "reviewed_by": "physical-therapist-safety-reviewer",
+      "review_date": "2026-12-16",
+      "viewed_by": null,
+      "viewed_date": null,
+      "status": "IN_REVIEW"
+    },
+    {
+      "id": "2eC7TlC2NLs",
+      "slot": "A18-10",
+      "provider": "YOUTUBE",
+      "video_id": "2eC7TlC2NLs",
+      "title": "30 MIN DAILY YOGA FLOW || Yoga Flow To Stretch & Feel Good",
+      "creator": "Move With Nicole",
+      "duration_min": 33.4,
+      "language": "en",
+      "suitability": {
+        "TEEN": "NOT_RECOMMENDED",
+        "A18": "RECOMMENDED",
+        "A40": "RECOMMENDED",
+        "S60": "NOT_RECOMMENDED"
+      },
+      "movement_style": "STANDARD",
+      "impact_level": "LOW",
+      "has_jumps": "unknown",
+      "floor_work": "yes",
+      "body_focus": [
+        "MOBILITY"
+      ],
+      "equipment": [
+        "mat"
+      ],
+      "safety_flags": [
+        "WRIST_LOAD",
+        "CHECK_INVERSION"
+      ],
+      "safety_note": null,
+      "quality_score": 0.67,
+      "published_date": "2025-01-23",
+      "added_date": "2026-12-16",
+      "embed_allowed": "YES",
+      "banned_phrase": false,
+      "teen_screen": "EXCLUDED",
+      "teen_exclude_reason": "not screened for teens",
+      "pt_decision": "APPROVED",
+      "pt_reason": null,
+      "review_basis": "metadata_only",
+      "must_confirm_on_viewing": [
+        "credentials"
+      ],
+      "reviewed_by": "physical-therapist-safety-reviewer",
+      "review_date": "2026-12-16",
+      "viewed_by": null,
+      "viewed_date": null,
+      "status": "IN_REVIEW"
+    },
+    {
+      "id": "2HI549Rwpq0",
+      "slot": "S60-03",
+      "provider": "YOUTUBE",
+      "video_id": "2HI549Rwpq0",
+      "title": "The ONLY 2 Core Exercises You Need After 60 (No Planks)",
+      "creator": "Will Harlow – Over-Fifties Specialist Physio",
+      "duration_min": 9.2,
+      "language": "en",
+      "suitability": {
+        "TEEN": "NOT_RECOMMENDED",
+        "A18": "NOT_RECOMMENDED",
+        "A40": "RECOMMENDED",
+        "S60": "OK_WITH_MODS"
+      },
+      "movement_style": "COMFORT",
+      "impact_level": "LOW",
+      "has_jumps": "unknown",
+      "floor_work": "unknown",
+      "body_focus": [
+        "CORE"
+      ],
+      "equipment": [
+        "unknown"
+      ],
+      "safety_flags": [],
+      "safety_note": null,
+      "quality_score": 0.75,
+      "published_date": "2026-03-17",
+      "added_date": "2026-12-16",
+      "embed_allowed": "YES",
+      "banned_phrase": false,
+      "teen_screen": "EXCLUDED",
+      "teen_exclude_reason": "not screened for teens",
+      "pt_decision": "APPROVED_WITH_LIMITS",
+      "pt_reason": null,
+      "review_basis": "metadata_only",
+      "must_confirm_on_viewing": [
+        "position: if floor, floor_work yes and safe get-down/get-up shown (S60-05 candidate); if seated/standing, S60 may rise to RECOMMENDED",
+        "no repeated crunching or weighted twisting"
+      ],
+      "reviewed_by": "physical-therapist-safety-reviewer",
+      "review_date": "2026-12-16",
+      "viewed_by": null,
+      "viewed_date": null,
+      "status": "IN_REVIEW"
+    },
+    {
+      "id": "2IcWJobNDck",
+      "slot": "A40-04",
+      "provider": "YOUTUBE",
+      "video_id": "2IcWJobNDck",
+      "title": "Morning Mobility Yoga | Wake Up and Stretch!",
+      "creator": "Yoga With Adriene",
+      "duration_min": 22.4,
+      "language": "en",
+      "suitability": {
+        "TEEN": "RECOMMENDED",
+        "A18": "RECOMMENDED",
+        "A40": "RECOMMENDED",
+        "S60": "NOT_RECOMMENDED"
+      },
+      "movement_style": "COMFORT",
+      "impact_level": "LOW",
+      "has_jumps": "unknown",
+      "floor_work": "yes",
+      "body_focus": [
+        "MOBILITY"
+      ],
+      "equipment": [
+        "mat"
+      ],
+      "safety_flags": [
+        "CHECK_INVERSION",
+        "WRIST_LOAD"
+      ],
+      "safety_note": null,
+      "quality_score": 0.83,
+      "published_date": "2024-09-21",
+      "added_date": "2026-12-16",
+      "embed_allowed": "YES",
+      "banned_phrase": false,
+      "teen_screen": "PASS",
+      "teen_exclude_reason": null,
+      "pt_decision": "APPROVED",
+      "pt_reason": null,
+      "review_basis": "metadata_only",
+      "must_confirm_on_viewing": [
+        "down dog optional or short (10 s or less)"
+      ],
+      "reviewed_by": "physical-therapist-safety-reviewer",
+      "review_date": "2026-12-16",
+      "viewed_by": null,
+      "viewed_date": null,
+      "status": "IN_REVIEW"
+    },
+    {
+      "id": "2LFpdBdwk5g",
+      "slot": "S60-03",
+      "provider": "YOUTUBE",
+      "video_id": "2LFpdBdwk5g",
+      "title": "Core Exercises On Your Bed For Seniors",
+      "creator": "SKILLS AND WELLNESS",
+      "duration_min": 11.1,
+      "language": "en",
+      "suitability": {
+        "TEEN": "NOT_RECOMMENDED",
+        "A18": "NOT_RECOMMENDED",
+        "A40": "NOT_RECOMMENDED",
+        "S60": "OK_WITH_MODS"
+      },
+      "movement_style": "COMFORT",
+      "impact_level": "LOW",
+      "has_jumps": "unknown",
+      "floor_work": "no",
+      "body_focus": [
+        "CORE"
+      ],
+      "equipment": [
+        "bed"
+      ],
+      "safety_flags": [
+        "CHECK_SPINAL_FLEXION_REPEATED"
+      ],
+      "safety_note": "Use a firm mattress. To get up, roll to your side, sit on the edge and pause before standing.",
+      "quality_score": 0.5,
+      "published_date": "2022-05-01",
+      "added_date": "2026-12-16",
+      "embed_allowed": "YES",
+      "banned_phrase": false,
+      "teen_screen": "EXCLUDED",
+      "teen_exclude_reason": "not screened for teens",
+      "pt_decision": "APPROVED_WITH_LIMITS",
+      "pt_reason": null,
+      "review_basis": "metadata_only",
+      "must_confirm_on_viewing": [
+        "no repeated head-and-shoulder curl-ups (5+ reps or 20+ s); if present S60 is NOT_RECOMMENDED",
+        "instructor credentials and technique cueing",
+        "rehab wording does not present it as treatment"
+      ],
+      "reviewed_by": "physical-therapist-safety-reviewer",
+      "review_date": "2026-12-16",
+      "viewed_by": null,
+      "viewed_date": null,
+      "status": "IN_REVIEW"
+    },
+    {
+      "id": "3oitzTfujXs",
+      "slot": "A18-02",
+      "provider": "YOUTUBE",
+      "video_id": "3oitzTfujXs",
+      "title": "15 MIN BEGINNER CARDIO WORKOUT (No Jumping, Small Space Friendly, No Equipment)",
+      "creator": "MadFit",
+      "duration_min": 17.5,
+      "language": "en",
+      "suitability": {
+        "TEEN": "RECOMMENDED",
+        "A18": "RECOMMENDED",
+        "A40": "RECOMMENDED",
+        "S60": "NOT_RECOMMENDED"
+      },
+      "movement_style": "COMFORT",
+      "impact_level": "LOW",
+      "has_jumps": "unknown",
+      "floor_work": "no",
+      "body_focus": [
+        "CARDIO"
+      ],
+      "equipment": [],
+      "safety_flags": [],
+      "safety_note": null,
+      "quality_score": 0.58,
+      "published_date": "2024-10-30",
+      "added_date": "2026-12-16",
+      "embed_allowed": "YES",
+      "banned_phrase": false,
+      "teen_screen": "PASS",
+      "teen_exclude_reason": null,
+      "pt_decision": "APPROVED",
+      "pt_reason": null,
+      "review_basis": "metadata_only",
+      "must_confirm_on_viewing": [
+        "no jumps"
+      ],
+      "reviewed_by": "physical-therapist-safety-reviewer",
+      "review_date": "2026-12-16",
+      "viewed_by": null,
+      "viewed_date": null,
+      "status": "IN_REVIEW"
+    },
+    {
+      "id": "4ob2pdBH5TA",
+      "slot": "S60-04",
+      "provider": "YOUTUBE",
+      "video_id": "4ob2pdBH5TA",
+      "title": "5 min Kitchen Counter Workout",
+      "creator": "BoneSmart Pilates®",
+      "duration_min": 6.3,
+      "language": "en",
+      "suitability": {
+        "TEEN": "NOT_RECOMMENDED",
+        "A18": "NOT_RECOMMENDED",
+        "A40": "RECOMMENDED",
+        "S60": "OK_WITH_MODS"
+      },
+      "movement_style": "COMFORT",
+      "impact_level": "LOW",
+      "has_jumps": "unknown",
+      "floor_work": "no",
+      "body_focus": [
+        "FULL",
+        "BALANCE"
+      ],
+      "equipment": [
+        "counter"
+      ],
+      "safety_flags": [
+        "BALANCE_DEMAND"
+      ],
+      "safety_note": "The creator describes this as suitable for osteoporosis and disc problems. We have not checked it for any health condition: if you have one, ask your clinician which moves suit you.",
+      "quality_score": 0.58,
+      "published_date": "2017-07-12",
+      "added_date": "2026-12-16",
+      "embed_allowed": "YES",
+      "banned_phrase": false,
+      "teen_screen": "EXCLUDED",
+      "teen_exclude_reason": "not screened for teens",
+      "pt_decision": "APPROVED_WITH_LIMITS",
+      "pt_reason": null,
+      "review_basis": "metadata_only",
+      "must_confirm_on_viewing": [
+        "hands on the counter for balance moves",
+        "no forward bending to end range or twisting while bent",
+        "claim wording (legal)"
+      ],
+      "reviewed_by": "physical-therapist-safety-reviewer",
+      "review_date": "2026-12-16",
+      "viewed_by": null,
+      "viewed_date": null,
+      "status": "IN_REVIEW"
+    },
+    {
+      "id": "4YinNlKvrcA",
+      "slot": "A40-03",
+      "provider": "YOUTUBE",
+      "video_id": "4YinNlKvrcA",
+      "title": "These 7 Exercises Build Muscle FASTEST for Ages 50+",
+      "creator": "Will Harlow – Over-Fifties Specialist Physio",
+      "duration_min": 18.3,
+      "language": "en",
+      "suitability": {
+        "TEEN": "NOT_RECOMMENDED",
+        "A18": "NOT_RECOMMENDED",
+        "A40": "RECOMMENDED",
+        "S60": "OK_WITH_MODS"
+      },
+      "movement_style": "STRENGTH",
+      "impact_level": "LOW",
+      "has_jumps": "unknown",
+      "floor_work": "unknown",
+      "body_focus": [
+        "FULL"
+      ],
+      "equipment": [
+        "unknown"
+      ],
+      "safety_flags": [],
+      "safety_note": null,
+      "quality_score": 0.75,
+      "published_date": "2025-07-14",
+      "added_date": "2026-12-16",
+      "embed_allowed": "YES",
+      "banned_phrase": false,
+      "teen_screen": "EXCLUDED",
+      "teen_exclude_reason": "not screened for teens",
+      "pt_decision": "APPROVED_WITH_LIMITS",
+      "pt_reason": null,
+      "review_basis": "metadata_only",
+      "must_confirm_on_viewing": [
+        "follow-along or explainer",
+        "equipment and floor_work",
+        "any hinge/overhead/single-leg moves (add flags)"
+      ],
+      "reviewed_by": "physical-therapist-safety-reviewer",
+      "review_date": "2026-12-16",
+      "viewed_by": null,
+      "viewed_date": null,
+      "status": "IN_REVIEW"
+    },
+    {
+      "id": "5rUb3ythzIY",
+      "slot": "UP-01",
+      "provider": "YOUTUBE",
+      "video_id": "5rUb3ythzIY",
+      "title": "10 Minute Seated Strength Training With Dumbbells Weights Over 50!",
+      "creator": "fabulous50s",
+      "duration_min": 10.7,
+      "language": "en",
+      "suitability": {
+        "TEEN": "NOT_RECOMMENDED",
+        "A18": "NOT_RECOMMENDED",
+        "A40": "RECOMMENDED",
+        "S60": "OK_WITH_MODS"
+      },
+      "movement_style": "COMFORT",
+      "impact_level": "LOW",
+      "has_jumps": "unknown",
+      "floor_work": "no",
+      "body_focus": [
+        "FULL",
+        "UPPER"
+      ],
+      "equipment": [
+        "chair",
+        "dumbbells_light"
+      ],
+      "safety_flags": [
+        "CHECK_OVERHEAD_LOAD"
+      ],
+      "safety_note": null,
+      "quality_score": 0.58,
+      "published_date": "2026-03-31",
+      "added_date": "2026-12-16",
+      "embed_allowed": "YES",
+      "banned_phrase": false,
+      "teen_screen": "EXCLUDED",
+      "teen_exclude_reason": "not screened for teens",
+      "pt_decision": "APPROVED",
+      "pt_reason": null,
+      "review_basis": "metadata_only",
+      "must_confirm_on_viewing": [
+        "no weighted twists",
+        "credentials"
+      ],
+      "reviewed_by": "physical-therapist-safety-reviewer",
+      "review_date": "2026-12-16",
+      "viewed_by": null,
+      "viewed_date": null,
+      "status": "IN_REVIEW"
+    },
+    {
+      "id": "6kJgTouHHeE",
+      "slot": "TEEN-08",
+      "provider": "YOUTUBE",
+      "video_id": "6kJgTouHHeE",
+      "title": "Yoga for Beginners | Teens Yoga Class with Yoga Ed.",
+      "creator": "Yoga Ed.",
+      "duration_min": 16.1,
+      "language": "en",
+      "suitability": {
+        "TEEN": "RECOMMENDED",
+        "A18": "NOT_RECOMMENDED",
+        "A40": "NOT_RECOMMENDED",
+        "S60": "NOT_RECOMMENDED"
+      },
+      "movement_style": "COMFORT",
+      "impact_level": "LOW",
+      "has_jumps": "unknown",
+      "floor_work": "yes",
+      "body_focus": [
+        "MOBILITY"
+      ],
+      "equipment": [
+        "mat"
+      ],
+      "safety_flags": [
+        "CHECK_EXTREME_FLEXIBILITY",
+        "CHECK_INVERSION",
+        "CHECK_WRIST_LOAD"
+      ],
+      "safety_note": null,
+      "quality_score": 0.83,
+      "published_date": "2019-07-18",
+      "added_date": "2026-12-16",
+      "embed_allowed": "YES",
+      "banned_phrase": false,
+      "teen_screen": "PASS",
+      "teen_exclude_reason": null,
+      "pt_decision": "APPROVED",
+      "pt_reason": null,
+      "review_basis": "metadata_only",
+      "must_confirm_on_viewing": [
+        "inversions optional with an easier option; no headstand or shoulder stand"
+      ],
+      "reviewed_by": "physical-therapist-safety-reviewer",
+      "review_date": "2026-12-16",
+      "viewed_by": null,
+      "viewed_date": null,
+      "status": "IN_REVIEW"
+    },
+    {
+      "id": "6lZOHgfq7tQ",
+      "slot": "TEEN-05",
+      "provider": "YOUTUBE",
+      "video_id": "6lZOHgfq7tQ",
+      "title": "5 Stretches Every Youth Athlete Must Do Daily!",
+      "creator": "Jon White",
+      "duration_min": 8.9,
+      "language": "en",
+      "suitability": {
+        "TEEN": "OK_WITH_MODS",
+        "A18": "NOT_RECOMMENDED",
+        "A40": "NOT_RECOMMENDED",
+        "S60": "NOT_RECOMMENDED"
+      },
+      "movement_style": "STANDARD",
+      "impact_level": "LOW",
+      "has_jumps": "unknown",
+      "floor_work": "unknown",
+      "body_focus": [
+        "MOBILITY"
+      ],
+      "equipment": [],
+      "safety_flags": [
+        "CHECK_BALLISTIC_STRETCHING"
+      ],
+      "safety_note": "Stretch gently, without bouncing. Knee or heel pain that keeps coming back during a growth spurt should be checked by a clinician.",
+      "quality_score": 0.67,
+      "published_date": "2023-08-28",
+      "added_date": "2026-12-16",
+      "embed_allowed": "YES",
+      "banned_phrase": false,
+      "teen_screen": "PASS",
+      "teen_exclude_reason": null,
+      "pt_decision": "APPROVED_WITH_LIMITS",
+      "pt_reason": null,
+      "review_basis": "metadata_only",
+      "must_confirm_on_viewing": [
+        "stretches held or controlled, no bouncing at end range",
+        "does not claim stretching prevents or cures Osgood-Schlatter or similar (FAIL per teen screen)",
+        "floor_work"
+      ],
+      "reviewed_by": "physical-therapist-safety-reviewer",
+      "review_date": "2026-12-16",
+      "viewed_by": null,
+      "viewed_date": null,
+      "status": "IN_REVIEW"
+    },
+    {
+      "id": "6Ts-deSDnRM",
+      "slot": "S60-01",
+      "provider": "YOUTUBE",
+      "video_id": "6Ts-deSDnRM",
+      "title": "Simple Seated Core Strengthening Workout For Seniors | More Life Health",
+      "creator": "More Life Health Seniors",
+      "duration_min": 10.6,
+      "language": "en",
+      "suitability": {
+        "TEEN": "NOT_RECOMMENDED",
+        "A18": "NOT_RECOMMENDED",
+        "A40": "RECOMMENDED",
+        "S60": "RECOMMENDED"
+      },
+      "movement_style": "COMFORT",
+      "impact_level": "LOW",
+      "has_jumps": "unknown",
+      "floor_work": "no",
+      "body_focus": [
+        "CORE"
+      ],
+      "equipment": [
+        "chair"
+      ],
+      "safety_flags": [],
+      "safety_note": null,
+      "quality_score": 0.67,
+      "published_date": "2018-08-06",
+      "added_date": "2026-12-16",
+      "embed_allowed": "YES",
+      "banned_phrase": false,
+      "teen_screen": "EXCLUDED",
+      "teen_exclude_reason": "not screened for teens",
+      "pt_decision": "APPROVED",
+      "pt_reason": null,
+      "review_basis": "metadata_only",
+      "must_confirm_on_viewing": [
+        "no repeated crunching or weighted/fast twisting"
+      ],
+      "reviewed_by": "physical-therapist-safety-reviewer",
+      "review_date": "2026-12-16",
+      "viewed_by": null,
+      "viewed_date": null,
+      "status": "IN_REVIEW"
+    },
+    {
+      "id": "6Xr8EOWJrvY",
+      "slot": "A40-08",
+      "provider": "YOUTUBE",
+      "video_id": "6Xr8EOWJrvY",
+      "title": "30 Minute Full Body Dumbbell Workout (Guided Audio Cues + Modifications)",
+      "creator": "Juice & Toya",
+      "duration_min": 36,
+      "language": "en",
+      "suitability": {
+        "TEEN": "NOT_RECOMMENDED",
+        "A18": "RECOMMENDED",
+        "A40": "RECOMMENDED",
+        "S60": "NOT_RECOMMENDED"
+      },
+      "movement_style": "STRENGTH",
+      "impact_level": "LOW",
+      "has_jumps": "unknown",
+      "floor_work": "unknown",
+      "body_focus": [
+        "FULL"
+      ],
+      "equipment": [
+        "dumbbells"
+      ],
+      "safety_flags": [
+        "CHECK_LOADED_HIP_HINGE",
+        "CHECK_OVERHEAD_LOAD"
+      ],
+      "safety_note": null,
+      "quality_score": 0.69,
+      "published_date": "2025-10-29",
+      "added_date": "2026-12-16",
+      "embed_allowed": "YES",
+      "banned_phrase": false,
+      "teen_screen": "EXCLUDED",
+      "teen_exclude_reason": "not screened for teens",
+      "pt_decision": "APPROVED",
+      "pt_reason": null,
+      "review_basis": "metadata_only",
+      "must_confirm_on_viewing": [
+        "floor_work"
+      ],
+      "reviewed_by": "physical-therapist-safety-reviewer",
+      "review_date": "2026-12-16",
+      "viewed_by": null,
+      "viewed_date": null,
+      "status": "IN_REVIEW"
+    },
+    {
+      "id": "6Zncnylsb6s",
+      "slot": "S60-12",
+      "provider": "YOUTUBE",
+      "video_id": "6Zncnylsb6s",
+      "title": "Gentle Seated Tai Chi | Joint Mobility | Seniors & Beginners",
+      "creator": "Itstimefitness",
+      "duration_min": 11.7,
+      "language": "en",
+      "suitability": {
+        "TEEN": "NOT_RECOMMENDED",
+        "A18": "NOT_RECOMMENDED",
+        "A40": "RECOMMENDED",
+        "S60": "RECOMMENDED"
+      },
+      "movement_style": "COMFORT",
+      "impact_level": "LOW",
+      "has_jumps": "unknown",
+      "floor_work": "no",
+      "body_focus": [
+        "MOBILITY"
+      ],
+      "equipment": [
+        "chair"
+      ],
+      "safety_flags": [],
+      "safety_note": null,
+      "quality_score": 0.67,
+      "published_date": "2026-09-14",
+      "added_date": "2026-12-16",
+      "embed_allowed": "YES",
+      "banned_phrase": false,
+      "teen_screen": "EXCLUDED",
+      "teen_exclude_reason": "not screened for teens",
+      "pt_decision": "APPROVED",
+      "pt_reason": null,
+      "review_basis": "metadata_only",
+      "must_confirm_on_viewing": [],
+      "reviewed_by": "physical-therapist-safety-reviewer",
+      "review_date": "2026-12-16",
+      "viewed_by": null,
+      "viewed_date": null,
+      "status": "IN_REVIEW"
+    },
+    {
+      "id": "70Zd9yBQQig",
+      "slot": "A18-05",
+      "provider": "YOUTUBE",
+      "video_id": "70Zd9yBQQig",
+      "title": "20 Min LEG WORKOUT | Bulgarian Split Squats / Lunges - Lower Body",
+      "creator": "Caroline Girvan",
+      "duration_min": 24,
+      "language": "en",
+      "suitability": {
+        "TEEN": "NOT_RECOMMENDED",
+        "A18": "RECOMMENDED",
+        "A40": "NOT_RECOMMENDED",
+        "S60": "NOT_RECOMMENDED"
+      },
+      "movement_style": "STRENGTH",
+      "impact_level": "LOW",
+      "has_jumps": "unknown",
+      "floor_work": "no",
+      "body_focus": [
+        "LEGS"
+      ],
+      "equipment": [
+        "bench_or_chair"
+      ],
+      "safety_flags": [
+        "BALANCE_DEMAND",
+        "SINGLE_LEG_LOAD",
+        "CHECK_DEEP_KNEE_FLEXION"
+      ],
+      "safety_note": null,
+      "quality_score": 0.67,
+      "published_date": "2020-09-01",
+      "added_date": "2026-12-16",
+      "embed_allowed": "YES",
+      "banned_phrase": false,
+      "teen_screen": "EXCLUDED",
+      "teen_exclude_reason": "not screened for teens",
+      "pt_decision": "APPROVED",
+      "pt_reason": null,
+      "review_basis": "metadata_only",
+      "must_confirm_on_viewing": [
+        "bench or chair stable against a wall",
+        "split-squat regression shown"
+      ],
+      "reviewed_by": "physical-therapist-safety-reviewer",
+      "review_date": "2026-12-16",
+      "viewed_by": null,
+      "viewed_date": null,
+      "status": "IN_REVIEW"
+    },
+    {
+      "id": "7SUQzX4djtc",
+      "slot": "A40-10",
+      "provider": "YOUTUBE",
+      "video_id": "7SUQzX4djtc",
+      "title": "Low impact Cardio Workout / Beginners / CARDIO SIN SALTOS PARA PRINCIPIANTES",
+      "creator": "CARDIO DANCE WITH CLAU & PATY",
+      "duration_min": 25.4,
+      "language": "en",
+      "suitability": {
+        "TEEN": "NOT_RECOMMENDED",
+        "A18": "RECOMMENDED",
+        "A40": "RECOMMENDED",
+        "S60": "NOT_RECOMMENDED"
+      },
+      "movement_style": "COMFORT",
+      "impact_level": "LOW",
+      "has_jumps": "unknown",
+      "floor_work": "no",
+      "body_focus": [
+        "CARDIO"
+      ],
+      "equipment": [],
+      "safety_flags": [],
+      "safety_note": null,
+      "quality_score": 0.5,
+      "published_date": "2022-01-19",
+      "added_date": "2026-12-16",
+      "embed_allowed": "YES",
+      "banned_phrase": false,
+      "teen_screen": "EXCLUDED",
+      "teen_exclude_reason": "not screened for teens",
+      "pt_decision": "APPROVED",
+      "pt_reason": null,
+      "review_basis": "metadata_only",
+      "must_confirm_on_viewing": [
+        "no jumps",
+        "cueing understandable in English or visually clear"
+      ],
+      "reviewed_by": "physical-therapist-safety-reviewer",
+      "review_date": "2026-12-16",
+      "viewed_by": null,
+      "viewed_date": null,
+      "status": "IN_REVIEW"
+    },
+    {
+      "id": "8_37SPJ_x6g",
+      "slot": "TEEN-06",
+      "provider": "YOUTUBE",
+      "video_id": "8_37SPJ_x6g",
+      "title": "Stability Balance Workout for Runners: Unlock Your Potential",
+      "creator": "Run Better with Ash",
+      "duration_min": 15.2,
+      "language": "en",
+      "suitability": {
+        "TEEN": "NOT_RECOMMENDED",
+        "A18": "RECOMMENDED",
+        "A40": "RECOMMENDED",
+        "S60": "NOT_RECOMMENDED"
+      },
+      "movement_style": "STANDARD",
+      "impact_level": "LOW",
+      "has_jumps": "unknown",
+      "floor_work": "unknown",
+      "body_focus": [
+        "BALANCE",
+        "LEGS"
+      ],
+      "equipment": [],
+      "safety_flags": [
+        "BALANCE_DEMAND",
+        "CHECK_SINGLE_LEG_LOAD"
+      ],
+      "safety_note": null,
+      "quality_score": 0.42,
+      "published_date": "2023-05-20",
+      "added_date": "2026-12-16",
+      "embed_allowed": "YES",
+      "banned_phrase": false,
+      "teen_screen": "EXCLUDED",
+      "teen_exclude_reason": "not screened for teens",
+      "pt_decision": "APPROVED",
+      "pt_reason": null,
+      "review_basis": "metadata_only",
+      "must_confirm_on_viewing": [
+        "floor_work",
+        "credentials"
+      ],
+      "reviewed_by": "physical-therapist-safety-reviewer",
+      "review_date": "2026-12-16",
+      "viewed_by": null,
+      "viewed_date": null,
+      "status": "IN_REVIEW"
+    },
+    {
+      "id": "83tNg1ZDYZ4",
+      "slot": "BK-01",
+      "provider": "YOUTUBE",
+      "video_id": "83tNg1ZDYZ4",
+      "title": "GENTLE BACK WORKOUT | Seniors, Beginners",
+      "creator": "Yes2Next",
+      "duration_min": 13.3,
+      "language": "en",
+      "suitability": {
+        "TEEN": "NOT_RECOMMENDED",
+        "A18": "NOT_RECOMMENDED",
+        "A40": "RECOMMENDED",
+        "S60": "OK_WITH_MODS"
+      },
+      "movement_style": "COMFORT",
+      "impact_level": "LOW",
+      "has_jumps": "unknown",
+      "floor_work": "unknown",
+      "body_focus": [
+        "BACK",
+        "CORE"
+      ],
+      "equipment": [
+        "unknown"
+      ],
+      "safety_flags": [],
+      "safety_note": "This is general exercise, not treatment for back pain. If your back pain is new or severe, or you have numbness or leg weakness, see a clinician first.",
+      "quality_score": 0.58,
+      "published_date": "2021-02-02",
+      "added_date": "2026-12-16",
+      "embed_allowed": "YES",
+      "banned_phrase": false,
+      "teen_screen": "EXCLUDED",
+      "teen_exclude_reason": "not screened for teens",
+      "pt_decision": "APPROVED_WITH_LIMITS",
+      "pt_reason": null,
+      "review_basis": "metadata_only",
+      "must_confirm_on_viewing": [
+        "position (floor_work)",
+        "no repeated knee-to-chest or curl-up sets, no twisting while bent",
+        "'pain-free back' wording (legal)"
+      ],
+      "reviewed_by": "physical-therapist-safety-reviewer",
+      "review_date": "2026-12-16",
+      "viewed_by": null,
+      "viewed_date": null,
+      "status": "IN_REVIEW"
+    },
+    {
+      "id": "8BcPHWGQO44",
+      "slot": "S60-09",
+      "provider": "YOUTUBE",
+      "video_id": "8BcPHWGQO44",
+      "title": "Seated Exercises for Older Adults",
+      "creator": "Dartmouth Health",
+      "duration_min": 9.7,
+      "language": "en",
+      "suitability": {
+        "TEEN": "NOT_RECOMMENDED",
+        "A18": "NOT_RECOMMENDED",
+        "A40": "NOT_RECOMMENDED",
+        "S60": "RECOMMENDED"
+      },
+      "movement_style": "COMFORT",
+      "impact_level": "LOW",
+      "has_jumps": "unknown",
+      "floor_work": "no",
+      "body_focus": [
+        "LEGS",
+        "BALANCE"
+      ],
+      "equipment": [
+        "chair"
+      ],
+      "safety_flags": [],
+      "safety_note": null,
+      "quality_score": 0.83,
+      "published_date": "2012-08-13",
+      "added_date": "2026-12-16",
+      "embed_allowed": "YES",
+      "banned_phrase": false,
+      "teen_screen": "EXCLUDED",
+      "teen_exclude_reason": "not screened for teens",
+      "pt_decision": "APPROVED",
+      "pt_reason": null,
+      "review_basis": "metadata_only",
+      "must_confirm_on_viewing": [
+        "2012 production still clear enough to follow"
+      ],
+      "reviewed_by": "physical-therapist-safety-reviewer",
+      "review_date": "2026-12-16",
+      "viewed_by": null,
+      "viewed_date": null,
+      "status": "IN_REVIEW"
+    },
+    {
+      "id": "8oG7U22sEjg",
+      "slot": "TEEN-01",
+      "provider": "YOUTUBE",
+      "video_id": "8oG7U22sEjg",
+      "title": "10 Minute CORE Workout for Athletes (FOLLOW ALONG)",
+      "creator": "Soheil Var",
+      "duration_min": 10.3,
+      "language": "en",
+      "suitability": {
+        "TEEN": "OK_WITH_MODS",
+        "A18": "RECOMMENDED",
+        "A40": "NOT_RECOMMENDED",
+        "S60": "NOT_RECOMMENDED"
+      },
+      "movement_style": "STANDARD",
+      "impact_level": "LOW",
+      "has_jumps": "unknown",
+      "floor_work": "yes",
+      "body_focus": [
+        "CORE"
+      ],
+      "equipment": [
+        "mat"
+      ],
+      "safety_flags": [
+        "CHECK_SPINAL_FLEXION_REPEATED",
+        "CHECK_PLANK_HOLD_OVER_60S"
+      ],
+      "safety_note": "Stop a set or hold when your form slips; you don't have to finish every interval.",
+      "quality_score": 0.5,
+      "published_date": "2023-01-31",
+      "added_date": "2026-12-16",
+      "embed_allowed": "YES",
+      "banned_phrase": false,
+      "teen_screen": "PASS",
+      "teen_exclude_reason": null,
+      "pt_decision": "APPROVED_WITH_LIMITS",
+      "pt_reason": null,
+      "review_basis": "metadata_only",
+      "must_confirm_on_viewing": [
+        "planks 60 s or less",
+        "no anchored-feet sit-ups",
+        "crunch volume per M-008",
+        "technique cueing given unknown credentials"
+      ],
+      "reviewed_by": "physical-therapist-safety-reviewer",
+      "review_date": "2026-12-16",
+      "viewed_by": null,
+      "viewed_date": null,
+      "status": "IN_REVIEW"
+    },
+    {
+      "id": "8rbPbPHHn8I",
+      "slot": "A18-05",
+      "provider": "YOUTUBE",
+      "video_id": "8rbPbPHHn8I",
+      "title": "Lots of Lunges 20 Minute Leg Workout | Dumbbells + Bodyweight",
+      "creator": "Caroline Girvan",
+      "duration_min": 25.5,
+      "language": "en",
+      "suitability": {
+        "TEEN": "NOT_RECOMMENDED",
+        "A18": "RECOMMENDED",
+        "A40": "RECOMMENDED",
+        "S60": "NOT_RECOMMENDED"
+      },
+      "movement_style": "STRENGTH",
+      "impact_level": "LOW",
+      "has_jumps": "unknown",
+      "floor_work": "no",
+      "body_focus": [
+        "LEGS"
+      ],
+      "equipment": [
+        "dumbbells"
+      ],
+      "safety_flags": [
+        "BALANCE_DEMAND",
+        "SINGLE_LEG_LOAD",
+        "CHECK_DEEP_KNEE_FLEXION"
+      ],
+      "safety_note": null,
+      "quality_score": 0.75,
+      "published_date": "2021-12-13",
+      "added_date": "2026-12-16",
+      "embed_allowed": "YES",
+      "banned_phrase": false,
+      "teen_screen": "EXCLUDED",
+      "teen_exclude_reason": "not screened for teens",
+      "pt_decision": "APPROVED",
+      "pt_reason": null,
+      "review_basis": "metadata_only",
+      "must_confirm_on_viewing": [
+        "bodyweight or shorter-range lunge option shown"
+      ],
+      "reviewed_by": "physical-therapist-safety-reviewer",
+      "review_date": "2026-12-16",
+      "viewed_by": null,
+      "viewed_date": null,
+      "status": "IN_REVIEW"
+    },
+    {
+      "id": "96u40xZKAi8",
+      "slot": "S60-04",
+      "provider": "YOUTUBE",
+      "video_id": "96u40xZKAi8",
+      "title": "5 Minute Kitchen Counter Workout | Simple Exercises for Seniors",
+      "creator": "Yes2Next",
+      "duration_min": 7.6,
+      "language": "en",
+      "suitability": {
+        "TEEN": "NOT_RECOMMENDED",
+        "A18": "NOT_RECOMMENDED",
+        "A40": "RECOMMENDED",
+        "S60": "OK_WITH_MODS"
+      },
+      "movement_style": "COMFORT",
+      "impact_level": "LOW",
+      "has_jumps": "unknown",
+      "floor_work": "no",
+      "body_focus": [
+        "CORE",
+        "FULL"
+      ],
+      "equipment": [
+        "counter"
+      ],
+      "safety_flags": [
+        "BALANCE_DEMAND",
+        "WRIST_LOAD"
+      ],
+      "safety_note": null,
+      "quality_score": 0.67,
+      "published_date": "2023-04-18",
+      "added_date": "2026-12-16",
+      "embed_allowed": "YES",
+      "banned_phrase": false,
+      "teen_screen": "EXCLUDED",
+      "teen_exclude_reason": "not screened for teens",
+      "pt_decision": "APPROVED",
+      "pt_reason": null,
+      "review_basis": "metadata_only",
+      "must_confirm_on_viewing": [
+        "counter plank held 20 s or less or with a stop cue",
+        "feet set so the counter cannot slide"
+      ],
+      "reviewed_by": "physical-therapist-safety-reviewer",
+      "review_date": "2026-12-16",
+      "viewed_by": null,
+      "viewed_date": null,
+      "status": "IN_REVIEW"
+    },
+    {
+      "id": "9qqnYOcSpY8",
+      "slot": "A18-09",
+      "provider": "YOUTUBE",
+      "video_id": "9qqnYOcSpY8",
+      "title": "Full Body Mini RESISTANCE BAND Workout",
+      "creator": "Heather Robertson",
+      "duration_min": 25.7,
+      "language": "en",
+      "suitability": {
+        "TEEN": "NOT_RECOMMENDED",
+        "A18": "RECOMMENDED",
+        "A40": "RECOMMENDED",
+        "S60": "NOT_RECOMMENDED"
+      },
+      "movement_style": "COMFORT",
+      "impact_level": "LOW",
+      "has_jumps": "unknown",
+      "floor_work": "unknown",
+      "body_focus": [
+        "FULL"
+      ],
+      "equipment": [
+        "mini_band"
+      ],
+      "safety_flags": [
+        "CHECK_SPINAL_FLEXION_REPEATED"
+      ],
+      "safety_note": null,
+      "quality_score": 0.75,
+      "published_date": "2020-07-06",
+      "added_date": "2026-12-16",
+      "embed_allowed": "YES",
+      "banned_phrase": false,
+      "teen_screen": "EXCLUDED",
+      "teen_exclude_reason": "not screened for teens",
+      "pt_decision": "APPROVED",
+      "pt_reason": null,
+      "review_basis": "metadata_only",
+      "must_confirm_on_viewing": [
+        "no jumps (COMFORT tag)",
+        "floor_work"
+      ],
+      "reviewed_by": "physical-therapist-safety-reviewer",
+      "review_date": "2026-12-16",
+      "viewed_by": null,
+      "viewed_date": null,
+      "status": "IN_REVIEW"
+    },
+    {
+      "id": "A5pZbUI5Uuk",
+      "slot": "TEEN-05",
+      "provider": "YOUTUBE",
+      "video_id": "A5pZbUI5Uuk",
+      "title": "5 Mobility Exercises EVERY Athlete Should Do!",
+      "creator": "Garage Strength",
+      "duration_min": 14,
+      "language": "en",
+      "suitability": {
+        "TEEN": "RECOMMENDED",
+        "A18": "RECOMMENDED",
+        "A40": "RECOMMENDED",
+        "S60": "NOT_RECOMMENDED"
+      },
+      "movement_style": "STANDARD",
+      "impact_level": "LOW",
+      "has_jumps": "unknown",
+      "floor_work": "unknown",
+      "body_focus": [
+        "MOBILITY"
+      ],
+      "equipment": [],
+      "safety_flags": [],
+      "safety_note": null,
+      "quality_score": 0.75,
+      "published_date": "2021-01-21",
+      "added_date": "2026-12-16",
+      "embed_allowed": "YES",
+      "banned_phrase": false,
+      "teen_screen": "PASS",
+      "teen_exclude_reason": null,
+      "pt_decision": "APPROVED",
+      "pt_reason": null,
+      "review_basis": "metadata_only",
+      "must_confirm_on_viewing": [
+        "floor_work",
+        "no forced end-range positions"
+      ],
+      "reviewed_by": "physical-therapist-safety-reviewer",
+      "review_date": "2026-12-16",
+      "viewed_by": null,
+      "viewed_date": null,
+      "status": "IN_REVIEW"
+    },
+    {
+      "id": "alLO7fitqIk",
+      "slot": "A18-11",
+      "provider": "YOUTUBE",
+      "video_id": "alLO7fitqIk",
+      "title": "Flexibility Workout for Wheelchair Users | Seated Stretching Routine for Mobility & Range of Motion",
+      "creator": "National Center on Health, Physical Activity and Disability (NCHPAD)",
+      "duration_min": 15.9,
+      "language": "en",
+      "suitability": {
+        "TEEN": "RECOMMENDED",
+        "A18": "RECOMMENDED",
+        "A40": "RECOMMENDED",
+        "S60": "RECOMMENDED"
+      },
+      "movement_style": "COMFORT",
+      "impact_level": "LOW",
+      "has_jumps": "unknown",
+      "floor_work": "no",
+      "body_focus": [
+        "MOBILITY",
+        "UPPER"
+      ],
+      "equipment": [
+        "wheelchair_or_chair"
+      ],
+      "safety_flags": [],
+      "safety_note": null,
+      "quality_score": 0.92,
+      "published_date": "2025-10-03",
+      "added_date": "2026-12-16",
+      "embed_allowed": "YES",
+      "banned_phrase": false,
+      "teen_screen": "PASS",
+      "teen_exclude_reason": null,
+      "pt_decision": "APPROVED",
+      "pt_reason": null,
+      "review_basis": "metadata_only",
+      "must_confirm_on_viewing": [
+        "wheelchair brakes on cue",
+        "forward leans within a safe sitting balance"
+      ],
+      "reviewed_by": "physical-therapist-safety-reviewer",
+      "review_date": "2026-12-16",
+      "viewed_by": null,
+      "viewed_date": null,
+      "status": "IN_REVIEW"
+    },
+    {
+      "id": "bg5ltVL3fok",
+      "slot": "TEEN-05",
+      "provider": "YOUTUBE",
+      "video_id": "bg5ltVL3fok",
+      "title": "The Only MOBILITY Routine you need for Flexibility",
+      "creator": "Strength Side",
+      "duration_min": 11.8,
+      "language": "en",
+      "suitability": {
+        "TEEN": "OK_WITH_MODS",
+        "A18": "RECOMMENDED",
+        "A40": "RECOMMENDED",
+        "S60": "NOT_RECOMMENDED"
+      },
+      "movement_style": "STANDARD",
+      "impact_level": "LOW",
+      "has_jumps": "unknown",
+      "floor_work": "unknown",
+      "body_focus": [
+        "MOBILITY"
+      ],
+      "equipment": [
+        "mat"
+      ],
+      "safety_flags": [
+        "CHECK_EXTREME_FLEXIBILITY",
+        "CHECK_WRIST_LOAD"
+      ],
+      "safety_note": null,
+      "quality_score": 0.5,
+      "published_date": "2023-03-25",
+      "added_date": "2026-12-16",
+      "embed_allowed": "YES",
+      "banned_phrase": false,
+      "teen_screen": "PASS",
+      "teen_exclude_reason": null,
+      "pt_decision": "APPROVED",
+      "pt_reason": null,
+      "review_basis": "metadata_only",
+      "must_confirm_on_viewing": [
+        "no forced splits or pancake (teen growth spurts)",
+        "floor_work",
+        "credentials"
+      ],
+      "reviewed_by": "physical-therapist-safety-reviewer",
+      "review_date": "2026-12-16",
+      "viewed_by": null,
+      "viewed_date": null,
+      "status": "IN_REVIEW"
+    },
+    {
+      "id": "bHDdKDPFUmE",
+      "slot": "A40-04",
+      "provider": "YOUTUBE",
+      "video_id": "bHDdKDPFUmE",
+      "title": "Yoga for Sore Muscles - Easy Stretches for Stiffness",
+      "creator": "Yoga with Kassandra",
+      "duration_min": 29,
+      "language": "en",
+      "suitability": {
+        "TEEN": "NOT_RECOMMENDED",
+        "A18": "RECOMMENDED",
+        "A40": "RECOMMENDED",
+        "S60": "NOT_RECOMMENDED"
+      },
+      "movement_style": "COMFORT",
+      "impact_level": "LOW",
+      "has_jumps": "unknown",
+      "floor_work": "yes",
+      "body_focus": [
+        "MOBILITY"
+      ],
+      "equipment": [
+        "mat"
+      ],
+      "safety_flags": [
+        "CHECK_INVERSION"
+      ],
+      "safety_note": null,
+      "quality_score": 0.75,
+      "published_date": "2018-02-15",
+      "added_date": "2026-12-16",
+      "embed_allowed": "YES",
+      "banned_phrase": false,
+      "teen_screen": "EXCLUDED",
+      "teen_exclude_reason": "not screened for teens",
+      "pt_decision": "APPROVED",
+      "pt_reason": null,
+      "review_basis": "metadata_only",
+      "must_confirm_on_viewing": [
+        "floor get-down/get-up shown"
+      ],
+      "reviewed_by": "physical-therapist-safety-reviewer",
+      "review_date": "2026-12-16",
+      "viewed_by": null,
+      "viewed_date": null,
+      "status": "IN_REVIEW"
+    },
+    {
+      "id": "BMYZ8GkQnxI",
+      "slot": "A18-12",
+      "provider": "YOUTUBE",
+      "video_id": "BMYZ8GkQnxI",
+      "title": "Single Leg Strength and Balance Workout // Follow Along // No Talking",
+      "creator": "Move With Mike (formerly EDR Fitness)",
+      "duration_min": 15.9,
+      "language": "en",
+      "suitability": {
+        "TEEN": "NOT_RECOMMENDED",
+        "A18": "OK_WITH_MODS",
+        "A40": "NOT_RECOMMENDED",
+        "S60": "NOT_RECOMMENDED"
+      },
+      "movement_style": "STRENGTH",
+      "impact_level": "LOW",
+      "has_jumps": "unknown",
+      "floor_work": "no",
+      "body_focus": [
+        "LEGS",
+        "BALANCE"
+      ],
+      "equipment": [],
+      "safety_flags": [
+        "BALANCE_DEMAND",
+        "SINGLE_LEG_LOAD",
+        "CHECK_DEEP_KNEE_FLEXION"
+      ],
+      "safety_note": "There are no spoken cues. Keep a wall or chair within reach and use a smaller range until you know each move.",
+      "quality_score": 0.58,
+      "published_date": "2023-01-04",
+      "added_date": "2026-12-16",
+      "embed_allowed": "YES",
+      "banned_phrase": false,
+      "teen_screen": "EXCLUDED",
+      "teen_exclude_reason": "not screened for teens",
+      "pt_decision": "APPROVED_WITH_LIMITS",
+      "pt_reason": null,
+      "review_basis": "metadata_only",
+      "must_confirm_on_viewing": [
+        "on-screen captions or labels name each move",
+        "regressions visible (e.g. supported or partial-range versions)",
+        "no pistol squats without a regression"
+      ],
+      "reviewed_by": "physical-therapist-safety-reviewer",
+      "review_date": "2026-12-16",
+      "viewed_by": null,
+      "viewed_date": null,
+      "status": "IN_REVIEW"
+    },
+    {
+      "id": "BnolCvdbJ5A",
+      "slot": "A18-03",
+      "provider": "YOUTUBE",
+      "video_id": "BnolCvdbJ5A",
+      "title": "15 Minute Core Stability Workout   No Equipment",
+      "creator": "KoSer Fit",
+      "duration_min": 14.8,
+      "language": "en",
+      "suitability": {
+        "TEEN": "OK_WITH_MODS",
+        "A18": "RECOMMENDED",
+        "A40": "OK_WITH_MODS",
+        "S60": "NOT_RECOMMENDED"
+      },
+      "movement_style": "STANDARD",
+      "impact_level": "LOW",
+      "has_jumps": "unknown",
+      "floor_work": "yes",
+      "body_focus": [
+        "CORE"
+      ],
+      "equipment": [
+        "mat"
+      ],
+      "safety_flags": [
+        "SPINAL_FLEXION_REPEATED",
+        "CHECK_PLANK_HOLD_OVER_60S",
+        "WRIST_LOAD"
+      ],
+      "safety_note": "For the bicycle crunches, go slowly and rest when your form slips, or do more dead bugs instead. Skip them if you have osteoporosis or low bone density.",
+      "quality_score": 0.58,
+      "published_date": "2026-12-13",
+      "added_date": "2026-12-16",
+      "embed_allowed": "YES",
+      "banned_phrase": false,
+      "teen_screen": "PASS",
+      "teen_exclude_reason": null,
+      "pt_decision": "APPROVED_WITH_LIMITS",
+      "pt_reason": null,
+      "review_basis": "metadata_only",
+      "must_confirm_on_viewing": [
+        "bicycle and vertical crunch blocks: teens 10-12 slow reps per set (M-008)",
+        "forearm and bear planks 60 s or less",
+        "credentials"
+      ],
+      "reviewed_by": "physical-therapist-safety-reviewer",
+      "review_date": "2026-12-16",
+      "viewed_by": null,
+      "viewed_date": null,
+      "status": "IN_REVIEW"
+    },
+    {
+      "id": "bO6NNfX_1ns",
+      "slot": "S60-14",
+      "provider": "YOUTUBE",
+      "video_id": "bO6NNfX_1ns",
+      "title": "10-minute Indoor Walking Workout for Seniors, Beginner Exercisers",
+      "creator": "Yes2Next",
+      "duration_min": 13.1,
+      "language": "en",
+      "suitability": {
+        "TEEN": "NOT_RECOMMENDED",
+        "A18": "NOT_RECOMMENDED",
+        "A40": "RECOMMENDED",
+        "S60": "RECOMMENDED"
+      },
+      "movement_style": "COMFORT",
+      "impact_level": "LOW",
+      "has_jumps": "unknown",
+      "floor_work": "no",
+      "body_focus": [
+        "CARDIO"
+      ],
+      "equipment": [],
+      "safety_flags": [],
+      "safety_note": null,
+      "quality_score": 0.67,
+      "published_date": "2020-08-17",
+      "added_date": "2026-12-16",
+      "embed_allowed": "YES",
+      "banned_phrase": false,
+      "teen_screen": "EXCLUDED",
+      "teen_exclude_reason": "not screened for teens",
+      "pt_decision": "APPROVED",
+      "pt_reason": null,
+      "review_basis": "metadata_only",
+      "must_confirm_on_viewing": [
+        "no jumps; slower pace option"
+      ],
+      "reviewed_by": "physical-therapist-safety-reviewer",
+      "review_date": "2026-12-16",
+      "viewed_by": null,
+      "viewed_date": null,
+      "status": "IN_REVIEW"
+    },
+    {
+      "id": "bQSgG9wuc8Y",
+      "slot": "A18-07",
+      "provider": "YOUTUBE",
+      "video_id": "bQSgG9wuc8Y",
+      "title": "40-minute NO REPEAT Full Body Strength Training with Dumbbells",
+      "creator": "Kaleigh Cohen Strength",
+      "duration_min": 43.6,
+      "language": "en",
+      "suitability": {
+        "TEEN": "NOT_RECOMMENDED",
+        "A18": "RECOMMENDED",
+        "A40": "RECOMMENDED",
+        "S60": "NOT_RECOMMENDED"
+      },
+      "movement_style": "STRENGTH",
+      "impact_level": "LOW",
+      "has_jumps": "unknown",
+      "floor_work": "unknown",
+      "body_focus": [
+        "FULL"
+      ],
+      "equipment": [
+        "dumbbells"
+      ],
+      "safety_flags": [
+        "CHECK_LOADED_HIP_HINGE",
+        "CHECK_OVERHEAD_LOAD"
+      ],
+      "safety_note": null,
+      "quality_score": 0.67,
+      "published_date": "2024-01-02",
+      "added_date": "2026-12-16",
+      "embed_allowed": "YES",
+      "banned_phrase": false,
+      "teen_screen": "EXCLUDED",
+      "teen_exclude_reason": "not screened for teens",
+      "pt_decision": "APPROVED",
+      "pt_reason": null,
+      "review_basis": "metadata_only",
+      "must_confirm_on_viewing": [
+        "floor_work"
+      ],
+      "reviewed_by": "physical-therapist-safety-reviewer",
+      "review_date": "2026-12-16",
+      "viewed_by": null,
+      "viewed_date": null,
+      "status": "IN_REVIEW"
+    },
+    {
+      "id": "cgaDPZ8UdZY",
+      "slot": "S60-11",
+      "provider": "YOUTUBE",
+      "video_id": "cgaDPZ8UdZY",
+      "title": "Chair Yoga for Seniors & Beginners // Energizing Seated Stretches",
+      "creator": "SeniorShape Fitness",
+      "duration_min": 21.7,
+      "language": "en",
+      "suitability": {
+        "TEEN": "NOT_RECOMMENDED",
+        "A18": "RECOMMENDED",
+        "A40": "RECOMMENDED",
+        "S60": "RECOMMENDED"
+      },
+      "movement_style": "COMFORT",
+      "impact_level": "LOW",
+      "has_jumps": "unknown",
+      "floor_work": "no",
+      "body_focus": [
+        "MOBILITY"
+      ],
+      "equipment": [
+        "chair",
+        "strap_optional"
+      ],
+      "safety_flags": [],
+      "safety_note": null,
+      "quality_score": 0.67,
+      "published_date": "2022-07-25",
+      "added_date": "2026-12-16",
+      "embed_allowed": "YES",
+      "banned_phrase": false,
+      "teen_screen": "EXCLUDED",
+      "teen_exclude_reason": "not screened for teens",
+      "pt_decision": "APPROVED",
+      "pt_reason": null,
+      "review_basis": "metadata_only",
+      "must_confirm_on_viewing": [
+        "seated forward folds gentle, no reaching to the floor"
+      ],
+      "reviewed_by": "physical-therapist-safety-reviewer",
+      "review_date": "2026-12-16",
+      "viewed_by": null,
+      "viewed_date": null,
+      "status": "IN_REVIEW"
+    },
+    {
+      "id": "CLT0uDPsEQo",
+      "slot": "UP-01",
+      "provider": "YOUTUBE",
+      "video_id": "CLT0uDPsEQo",
+      "title": "10 minute UPPER BODY seated workout (with dumbbells) | DAY 5 - MOVE CHALLENGE.. Ashley Freeman",
+      "creator": "Ashley Freeman",
+      "duration_min": 11.5,
+      "language": "en",
+      "suitability": {
+        "TEEN": "NOT_RECOMMENDED",
+        "A18": "RECOMMENDED",
+        "A40": "RECOMMENDED",
+        "S60": "OK_WITH_MODS"
+      },
+      "movement_style": "COMFORT",
+      "impact_level": "LOW",
+      "has_jumps": "unknown",
+      "floor_work": "no",
+      "body_focus": [
+        "UPPER"
+      ],
+      "equipment": [
+        "chair",
+        "dumbbells_light"
+      ],
+      "safety_flags": [
+        "OVERHEAD_LOAD"
+      ],
+      "safety_note": null,
+      "quality_score": 0.75,
+      "published_date": "2023-04-13",
+      "added_date": "2026-12-16",
+      "embed_allowed": "YES",
+      "banned_phrase": false,
+      "teen_screen": "EXCLUDED",
+      "teen_exclude_reason": "not screened for teens",
+      "pt_decision": "APPROVED",
+      "pt_reason": null,
+      "review_basis": "metadata_only",
+      "must_confirm_on_viewing": [
+        "light weights cued",
+        "'challenge' framing has no streak pressure"
+      ],
+      "reviewed_by": "physical-therapist-safety-reviewer",
+      "review_date": "2026-12-16",
+      "viewed_by": null,
+      "viewed_date": null,
+      "status": "IN_REVIEW"
+    },
+    {
+      "id": "Cq8xjqDLPKg",
+      "slot": "A40-01",
+      "provider": "YOUTUBE",
+      "video_id": "Cq8xjqDLPKg",
+      "title": "15 MIN LEG/BOOTY/THIGH WORKOUT (No Equipment Killer Legs)",
+      "creator": "MadFit",
+      "duration_min": 16.6,
+      "language": "en",
+      "suitability": {
+        "TEEN": "NOT_RECOMMENDED",
+        "A18": "RECOMMENDED",
+        "A40": "NOT_RECOMMENDED",
+        "S60": "NOT_RECOMMENDED"
+      },
+      "movement_style": "STANDARD",
+      "impact_level": "MODERATE",
+      "has_jumps": "unknown",
+      "floor_work": "unknown",
+      "body_focus": [
+        "LEGS"
+      ],
+      "equipment": [],
+      "safety_flags": [
+        "CHECK_JUMPS_PLYOMETRIC"
+      ],
+      "safety_note": null,
+      "quality_score": 0.5,
+      "published_date": "2023-05-16",
+      "added_date": "2026-12-16",
+      "embed_allowed": "YES",
+      "banned_phrase": false,
+      "teen_screen": "EXCLUDED",
+      "teen_exclude_reason": "not screened for teens",
+      "pt_decision": "APPROVED",
+      "pt_reason": null,
+      "review_basis": "metadata_only",
+      "must_confirm_on_viewing": [
+        "no-jump option",
+        "floor_work"
+      ],
+      "reviewed_by": "physical-therapist-safety-reviewer",
+      "review_date": "2026-12-16",
+      "viewed_by": null,
+      "viewed_date": null,
+      "status": "IN_REVIEW"
+    },
+    {
+      "id": "cqvG7Tm9yok",
+      "slot": "S60-02",
+      "provider": "YOUTUBE",
+      "video_id": "cqvG7Tm9yok",
+      "title": "5 Standing Core Exercises for Seniors | SilverSneakers",
+      "creator": "SilverSneakers",
+      "duration_min": 11.8,
+      "language": "en",
+      "suitability": {
+        "TEEN": "NOT_RECOMMENDED",
+        "A18": "NOT_RECOMMENDED",
+        "A40": "RECOMMENDED",
+        "S60": "OK_WITH_MODS"
+      },
+      "movement_style": "COMFORT",
+      "impact_level": "LOW",
+      "has_jumps": "unknown",
+      "floor_work": "no",
+      "body_focus": [
+        "CORE",
+        "BALANCE"
+      ],
+      "equipment": [],
+      "safety_flags": [
+        "BALANCE_DEMAND"
+      ],
+      "safety_note": null,
+      "quality_score": 0.75,
+      "published_date": "2021-03-09",
+      "added_date": "2026-12-16",
+      "embed_allowed": "YES",
+      "banned_phrase": false,
+      "teen_screen": "EXCLUDED",
+      "teen_exclude_reason": "not screened for teens",
+      "pt_decision": "APPROVED",
+      "pt_reason": null,
+      "review_basis": "metadata_only",
+      "must_confirm_on_viewing": [
+        "chair or counter support offered for every standing balance move",
+        "no fast or weighted twisting"
+      ],
+      "reviewed_by": "physical-therapist-safety-reviewer",
+      "review_date": "2026-12-16",
+      "viewed_by": null,
+      "viewed_date": null,
+      "status": "IN_REVIEW"
+    },
+    {
+      "id": "dcKwz_C8pkg",
+      "slot": "BK-02",
+      "provider": "YOUTUBE",
+      "video_id": "dcKwz_C8pkg",
+      "title": "15 Min BEGINNER Full Bodyweight Strength Workout",
+      "creator": "Sunny Health & Fitness",
+      "duration_min": 17.6,
+      "language": "en",
+      "suitability": {
+        "TEEN": "NOT_RECOMMENDED",
+        "A18": "RECOMMENDED",
+        "A40": "RECOMMENDED",
+        "S60": "NOT_RECOMMENDED"
+      },
+      "movement_style": "STANDARD",
+      "impact_level": "LOW",
+      "has_jumps": "unknown",
+      "floor_work": "unknown",
+      "body_focus": [
+        "FULL"
+      ],
+      "equipment": [
+        "mat"
+      ],
+      "safety_flags": [
+        "CHECK_WRIST_LOAD"
+      ],
+      "safety_note": null,
+      "quality_score": 0.58,
+      "published_date": "2024-10-04",
+      "added_date": "2026-12-16",
+      "embed_allowed": "YES",
+      "banned_phrase": false,
+      "teen_screen": "EXCLUDED",
+      "teen_exclude_reason": "not screened for teens",
+      "pt_decision": "APPROVED",
+      "pt_reason": null,
+      "review_basis": "metadata_only",
+      "must_confirm_on_viewing": [
+        "floor_work",
+        "product placement not required"
+      ],
+      "reviewed_by": "physical-therapist-safety-reviewer",
+      "review_date": "2026-12-16",
+      "viewed_by": null,
+      "viewed_date": null,
+      "status": "IN_REVIEW"
+    },
+    {
+      "id": "DK3PDkcTnGc",
+      "slot": "TEEN-02",
+      "provider": "YOUTUBE",
+      "video_id": "DK3PDkcTnGc",
+      "title": "15 MINUTE FULL BODY STRENGTH || At home workout for athletes and soccer players || No equipment!",
+      "creator": "Brittany Wilson Isenhour",
+      "duration_min": 16.4,
+      "language": "en",
+      "suitability": {
+        "TEEN": "OK_WITH_MODS",
+        "A18": "RECOMMENDED",
+        "A40": "NOT_RECOMMENDED",
+        "S60": "NOT_RECOMMENDED"
+      },
+      "movement_style": "STRENGTH",
+      "impact_level": "MODERATE",
+      "has_jumps": "unknown",
+      "floor_work": "unknown",
+      "body_focus": [
+        "FULL"
+      ],
+      "equipment": [],
+      "safety_flags": [
+        "CHECK_JUMPS_PLYOMETRIC"
+      ],
+      "safety_note": null,
+      "quality_score": 0.58,
+      "published_date": "2024-01-10",
+      "added_date": "2026-12-16",
+      "embed_allowed": "YES",
+      "banned_phrase": false,
+      "teen_screen": "PASS",
+      "teen_exclude_reason": null,
+      "pt_decision": "APPROVED",
+      "pt_reason": null,
+      "review_basis": "metadata_only",
+      "must_confirm_on_viewing": [
+        "landing cues and an easier option for jumps",
+        "floor_work",
+        "plank holds 60 s or less"
+      ],
+      "reviewed_by": "physical-therapist-safety-reviewer",
+      "review_date": "2026-12-16",
+      "viewed_by": null,
+      "viewed_date": null,
+      "status": "IN_REVIEW"
+    },
+    {
+      "id": "DNqkPbglnjU",
+      "slot": "A40-02",
+      "provider": "YOUTUBE",
+      "video_id": "DNqkPbglnjU",
+      "title": "10 min STANDING ABS Workout (No Equipment, No Repeats)",
+      "creator": "MadFit",
+      "duration_min": 11.9,
+      "language": "en",
+      "suitability": {
+        "TEEN": "NOT_RECOMMENDED",
+        "A18": "RECOMMENDED",
+        "A40": "RECOMMENDED",
+        "S60": "NOT_RECOMMENDED"
+      },
+      "movement_style": "COMFORT",
+      "impact_level": "LOW",
+      "has_jumps": "unknown",
+      "floor_work": "no",
+      "body_focus": [
+        "CORE"
+      ],
+      "equipment": [],
+      "safety_flags": [],
+      "safety_note": null,
+      "quality_score": 0.58,
+      "published_date": "2024-02-07",
+      "added_date": "2026-12-16",
+      "embed_allowed": "YES",
+      "banned_phrase": false,
+      "teen_screen": "EXCLUDED",
+      "teen_exclude_reason": "not screened for teens",
+      "pt_decision": "APPROVED",
+      "pt_reason": null,
+      "review_basis": "metadata_only",
+      "must_confirm_on_viewing": [
+        "no jumps",
+        "standing twists not fast"
+      ],
+      "reviewed_by": "physical-therapist-safety-reviewer",
+      "review_date": "2026-12-16",
+      "viewed_by": null,
+      "viewed_date": null,
+      "status": "IN_REVIEW"
+    },
+    {
+      "id": "Ecx5sm9rrHE",
+      "slot": "S60-06",
+      "provider": "YOUTUBE",
+      "video_id": "Ecx5sm9rrHE",
+      "title": "OTAGO EXERCISE PROGRAMME",
+      "creator": "Physio Support.",
+      "duration_min": 13.4,
+      "language": "en",
+      "suitability": {
+        "TEEN": "NOT_RECOMMENDED",
+        "A18": "NOT_RECOMMENDED",
+        "A40": "NOT_RECOMMENDED",
+        "S60": "OK_WITH_MODS"
+      },
+      "movement_style": "COMFORT",
+      "impact_level": "LOW",
+      "has_jumps": "unknown",
+      "floor_work": "no",
+      "body_focus": [
+        "BALANCE",
+        "LEGS"
+      ],
+      "equipment": [
+        "chair"
+      ],
+      "safety_flags": [
+        "BALANCE_DEMAND",
+        "CHECK_BACKWARD_WALKING"
+      ],
+      "safety_note": null,
+      "quality_score": 0.67,
+      "published_date": "2025-02-23",
+      "added_date": "2026-12-16",
+      "embed_allowed": "YES",
+      "banned_phrase": false,
+      "teen_screen": "EXCLUDED",
+      "teen_exclude_reason": "not screened for teens",
+      "pt_decision": "APPROVED",
+      "pt_reason": null,
+      "review_basis": "metadata_only",
+      "must_confirm_on_viewing": [
+        "chair or counter support shown for every balance move",
+        "backward walking done beside support",
+        "presenter credentials (Otago-trained physio?)"
+      ],
+      "reviewed_by": "physical-therapist-safety-reviewer",
+      "review_date": "2026-12-16",
+      "viewed_by": null,
+      "viewed_date": null,
+      "status": "IN_REVIEW"
+    },
+    {
+      "id": "eiMOxvZKyvM",
+      "slot": "UP-02",
+      "provider": "YOUTUBE",
+      "video_id": "eiMOxvZKyvM",
+      "title": "10 Minute Push-Up Progression Workout [Beginner Strength Training]",
+      "creator": "Juice & Toya",
+      "duration_min": 12.2,
+      "language": "en",
+      "suitability": {
+        "TEEN": "RECOMMENDED",
+        "A18": "RECOMMENDED",
+        "A40": "RECOMMENDED",
+        "S60": "NOT_RECOMMENDED"
+      },
+      "movement_style": "STRENGTH",
+      "impact_level": "LOW",
+      "has_jumps": "unknown",
+      "floor_work": "yes",
+      "body_focus": [
+        "UPPER",
+        "CORE"
+      ],
+      "equipment": [
+        "mat"
+      ],
+      "safety_flags": [
+        "WRIST_LOAD"
+      ],
+      "safety_note": null,
+      "quality_score": 0.81,
+      "published_date": "2021-09-13",
+      "added_date": "2026-12-16",
+      "embed_allowed": "YES",
+      "banned_phrase": false,
+      "teen_screen": "PASS",
+      "teen_exclude_reason": null,
+      "pt_decision": "APPROVED",
+      "pt_reason": null,
+      "review_basis": "metadata_only",
+      "must_confirm_on_viewing": [],
+      "reviewed_by": "physical-therapist-safety-reviewer",
+      "review_date": "2026-12-16",
+      "viewed_by": null,
+      "viewed_date": null,
+      "status": "IN_REVIEW"
+    },
+    {
+      "id": "FP4X1C3a_qI",
+      "slot": "A18-04",
+      "provider": "YOUTUBE",
+      "video_id": "FP4X1C3a_qI",
+      "title": "Build a Stronger Core: My Top 8 Exercises for Functional Strength",
+      "creator": "Jason and Lauren",
+      "duration_min": 13.3,
+      "language": "en",
+      "suitability": {
+        "TEEN": "NOT_RECOMMENDED",
+        "A18": "RECOMMENDED",
+        "A40": "RECOMMENDED",
+        "S60": "NOT_RECOMMENDED"
+      },
+      "movement_style": "STRENGTH",
+      "impact_level": "LOW",
+      "has_jumps": "unknown",
+      "floor_work": "unknown",
+      "body_focus": [
+        "CORE"
+      ],
+      "equipment": [
+        "unknown"
+      ],
+      "safety_flags": [
+        "CHECK_LOADED_TWIST"
+      ],
+      "safety_note": null,
+      "quality_score": 0.67,
+      "published_date": "2025-01-03",
+      "added_date": "2026-12-16",
+      "embed_allowed": "YES",
+      "banned_phrase": false,
+      "teen_screen": "EXCLUDED",
+      "teen_exclude_reason": "not screened for teens",
+      "pt_decision": "APPROVED",
+      "pt_reason": null,
+      "review_basis": "metadata_only",
+      "must_confirm_on_viewing": [
+        "format",
+        "equipment and floor_work"
+      ],
+      "reviewed_by": "physical-therapist-safety-reviewer",
+      "review_date": "2026-12-16",
+      "viewed_by": null,
+      "viewed_date": null,
+      "status": "IN_REVIEW"
+    },
+    {
+      "id": "FPC0xK5TQoA",
+      "slot": "A40-09",
+      "provider": "YOUTUBE",
+      "video_id": "FPC0xK5TQoA",
+      "title": "Best Pilates Core & Total Body Workout | Yoga Dose",
+      "creator": "Yoga Dose",
+      "duration_min": 25.4,
+      "language": "en",
+      "suitability": {
+        "TEEN": "NOT_RECOMMENDED",
+        "A18": "RECOMMENDED",
+        "A40": "RECOMMENDED",
+        "S60": "NOT_RECOMMENDED"
+      },
+      "movement_style": "STANDARD",
+      "impact_level": "LOW",
+      "has_jumps": "unknown",
+      "floor_work": "yes",
+      "body_focus": [
+        "CORE",
+        "FULL"
+      ],
+      "equipment": [
+        "mat"
+      ],
+      "safety_flags": [
+        "SPINAL_FLEXION_REPEATED"
+      ],
+      "safety_note": null,
+      "quality_score": 0.67,
+      "published_date": "2017-06-13",
+      "added_date": "2026-12-16",
+      "embed_allowed": "YES",
+      "banned_phrase": false,
+      "teen_screen": "EXCLUDED",
+      "teen_exclude_reason": "not screened for teens",
+      "pt_decision": "APPROVED",
+      "pt_reason": null,
+      "review_basis": "metadata_only",
+      "must_confirm_on_viewing": [
+        "head-down option for curl-ups shown",
+        "credentials"
+      ],
+      "reviewed_by": "physical-therapist-safety-reviewer",
+      "review_date": "2026-12-16",
+      "viewed_by": null,
+      "viewed_date": null,
+      "status": "IN_REVIEW"
+    },
+    {
+      "id": "gDIa8DfsBFw",
+      "slot": "S60-12",
+      "provider": "YOUTUBE",
+      "video_id": "gDIa8DfsBFw",
+      "title": "Healthy Joint Exercises For Seniors | Gentle Chair Exercises For Seniors | More Life Health",
+      "creator": "More Life Health Seniors",
+      "duration_min": 13.5,
+      "language": "en",
+      "suitability": {
+        "TEEN": "NOT_RECOMMENDED",
+        "A18": "NOT_RECOMMENDED",
+        "A40": "RECOMMENDED",
+        "S60": "RECOMMENDED"
+      },
+      "movement_style": "COMFORT",
+      "impact_level": "LOW",
+      "has_jumps": "unknown",
+      "floor_work": "no",
+      "body_focus": [
+        "MOBILITY"
+      ],
+      "equipment": [
+        "chair"
+      ],
+      "safety_flags": [],
+      "safety_note": null,
+      "quality_score": 0.58,
+      "published_date": "2019-02-22",
+      "added_date": "2026-12-16",
+      "embed_allowed": "YES",
+      "banned_phrase": false,
+      "teen_screen": "EXCLUDED",
+      "teen_exclude_reason": "not screened for teens",
+      "pt_decision": "APPROVED",
+      "pt_reason": null,
+      "review_basis": "metadata_only",
+      "must_confirm_on_viewing": [],
+      "reviewed_by": "physical-therapist-safety-reviewer",
+      "review_date": "2026-12-16",
+      "viewed_by": null,
+      "viewed_date": null,
+      "status": "IN_REVIEW"
+    },
+    {
+      "id": "GViX8riaHX4",
+      "slot": "A40-08",
+      "provider": "YOUTUBE",
+      "video_id": "GViX8riaHX4",
+      "title": "30 Min FULL BODY DUMBBELL WORKOUT at Home | Muscle Building",
+      "creator": "Caroline Girvan",
+      "duration_min": 36.5,
+      "language": "en",
+      "suitability": {
+        "TEEN": "NOT_RECOMMENDED",
+        "A18": "RECOMMENDED",
+        "A40": "RECOMMENDED",
+        "S60": "NOT_RECOMMENDED"
+      },
+      "movement_style": "STRENGTH",
+      "impact_level": "LOW",
+      "has_jumps": "unknown",
+      "floor_work": "unknown",
+      "body_focus": [
+        "FULL"
+      ],
+      "equipment": [
+        "dumbbells"
+      ],
+      "safety_flags": [
+        "CHECK_LOADED_HIP_HINGE",
+        "CHECK_OVERHEAD_LOAD"
+      ],
+      "safety_note": null,
+      "quality_score": 0.42,
+      "published_date": "2020-08-03",
+      "added_date": "2026-12-16",
+      "embed_allowed": "YES",
+      "banned_phrase": false,
+      "teen_screen": "EXCLUDED",
+      "teen_exclude_reason": "not screened for teens",
+      "pt_decision": "APPROVED",
+      "pt_reason": null,
+      "review_basis": "metadata_only",
+      "must_confirm_on_viewing": [
+        "floor_work",
+        "no to-failure or breath-hold cueing"
+      ],
+      "reviewed_by": "physical-therapist-safety-reviewer",
+      "review_date": "2026-12-16",
+      "viewed_by": null,
+      "viewed_date": null,
+      "status": "IN_REVIEW"
+    },
+    {
+      "id": "gXB3NhOAalk",
+      "slot": "S60-13",
+      "provider": "YOUTUBE",
+      "video_id": "gXB3NhOAalk",
+      "title": "Chair Yoga Stretch & Strength // Seated Exercises for Seniors & Beginners",
+      "creator": "SeniorShape Fitness",
+      "duration_min": 28.7,
+      "language": "en",
+      "suitability": {
+        "TEEN": "NOT_RECOMMENDED",
+        "A18": "NOT_RECOMMENDED",
+        "A40": "RECOMMENDED",
+        "S60": "RECOMMENDED"
+      },
+      "movement_style": "COMFORT",
+      "impact_level": "LOW",
+      "has_jumps": "unknown",
+      "floor_work": "no",
+      "body_focus": [
+        "FULL",
+        "MOBILITY"
+      ],
+      "equipment": [
+        "chair",
+        "dumbbell_light"
+      ],
+      "safety_flags": [
+        "CHECK_OVERHEAD_LOAD"
+      ],
+      "safety_note": null,
+      "quality_score": 0.58,
+      "published_date": "2022-03-14",
+      "added_date": "2026-12-16",
+      "embed_allowed": "YES",
+      "banned_phrase": false,
+      "teen_screen": "EXCLUDED",
+      "teen_exclude_reason": "not screened for teens",
+      "pt_decision": "APPROVED",
+      "pt_reason": null,
+      "review_basis": "metadata_only",
+      "must_confirm_on_viewing": [
+        "no weighted twists or weighted side bends",
+        "overhead work (if any) light and pain-free",
+        "bone claim stays general (legal)"
+      ],
+      "reviewed_by": "physical-therapist-safety-reviewer",
+      "review_date": "2026-12-16",
+      "viewed_by": null,
+      "viewed_date": null,
+      "status": "IN_REVIEW"
+    },
+    {
+      "id": "H38ach0TmWM",
+      "slot": "TEEN-07",
+      "provider": "YOUTUBE",
+      "video_id": "H38ach0TmWM",
+      "title": "20 Min Full Body Workout (No Equipment)",
+      "creator": "MadFit",
+      "duration_min": 19.1,
+      "language": "en",
+      "suitability": {
+        "TEEN": "RECOMMENDED",
+        "A18": "RECOMMENDED",
+        "A40": "NOT_RECOMMENDED",
+        "S60": "NOT_RECOMMENDED"
+      },
+      "movement_style": "COMFORT",
+      "impact_level": "LOW",
+      "has_jumps": "unknown",
+      "floor_work": "unknown",
+      "body_focus": [
+        "FULL"
+      ],
+      "equipment": [],
+      "safety_flags": [],
+      "safety_note": null,
+      "quality_score": 0.58,
+      "published_date": "2026-01-30",
+      "added_date": "2026-12-16",
+      "embed_allowed": "YES",
+      "banned_phrase": false,
+      "teen_screen": "PASS",
+      "teen_exclude_reason": null,
+      "pt_decision": "APPROVED",
+      "pt_reason": null,
+      "review_basis": "metadata_only",
+      "must_confirm_on_viewing": [
+        "no jumps (else retag STANDARD + JUMPS_PLYOMETRIC)",
+        "floor_work",
+        "plank holds 60 s or less"
+      ],
+      "reviewed_by": "physical-therapist-safety-reviewer",
+      "review_date": "2026-12-16",
+      "viewed_by": null,
+      "viewed_date": null,
+      "status": "IN_REVIEW"
+    },
+    {
+      "id": "h7lh7cpm1vc",
+      "slot": "A18-04",
+      "provider": "YOUTUBE",
+      "video_id": "h7lh7cpm1vc",
+      "title": "How to Build the Core for Back Pain | Full Workout",
+      "creator": "Low Back Ability",
+      "duration_min": 19.7,
+      "language": "en",
+      "suitability": {
+        "TEEN": "NOT_RECOMMENDED",
+        "A18": "NOT_RECOMMENDED",
+        "A40": "NOT_RECOMMENDED",
+        "S60": "NOT_RECOMMENDED"
+      },
+      "movement_style": "STRENGTH",
+      "impact_level": "LOW",
+      "has_jumps": "unknown",
+      "floor_work": "yes",
+      "body_focus": [
+        "CORE",
+        "BACK"
+      ],
+      "equipment": [
+        "dumbbell_or_kettlebell",
+        "band"
+      ],
+      "safety_flags": [
+        "LOADED_HIP_HINGE",
+        "WRIST_LOAD"
+      ],
+      "safety_note": null,
+      "quality_score": 0.5,
+      "published_date": "2024-02-27",
+      "added_date": "2026-12-16",
+      "embed_allowed": "YES",
+      "banned_phrase": false,
+      "teen_screen": "EXCLUDED",
+      "teen_exclude_reason": "not screened for teens",
+      "pt_decision": "NOT_APPROVED",
+      "pt_reason": "Condition-targeted: the title sells it as a programme for back pain, which is rehab use (same standard as the curator's rejection of mr0YhNAc4a8 and kMyMc7t-yDQ). It would draw users with back pain to advanced moves (L-sit, loaded carries) that we cannot screen without a clinician. Fix: a general core video from the same creator without the back-pain framing may be resubmitted.",
+      "review_basis": "metadata_only",
+      "must_confirm_on_viewing": [],
+      "reviewed_by": "physical-therapist-safety-reviewer",
+      "review_date": "2026-12-16",
+      "viewed_by": null,
+      "viewed_date": null,
+      "status": "REJECTED"
+    },
+    {
+      "id": "Hfdajt9lWFo",
+      "slot": "S60-14",
+      "provider": "YOUTUBE",
+      "video_id": "Hfdajt9lWFo",
+      "title": "20-minute Indoor Walking Workout for Seniors, Beginner Exercisers",
+      "creator": "Yes2Next",
+      "duration_min": 22.7,
+      "language": "en",
+      "suitability": {
+        "TEEN": "NOT_RECOMMENDED",
+        "A18": "NOT_RECOMMENDED",
+        "A40": "RECOMMENDED",
+        "S60": "RECOMMENDED"
+      },
+      "movement_style": "COMFORT",
+      "impact_level": "LOW",
+      "has_jumps": "unknown",
+      "floor_work": "no",
+      "body_focus": [
+        "CARDIO"
+      ],
+      "equipment": [],
+      "safety_flags": [],
+      "safety_note": null,
+      "quality_score": 0.67,
+      "published_date": "2020-10-05",
+      "added_date": "2026-12-16",
+      "embed_allowed": "YES",
+      "banned_phrase": false,
+      "teen_screen": "EXCLUDED",
+      "teen_exclude_reason": "not screened for teens",
+      "pt_decision": "APPROVED",
+      "pt_reason": null,
+      "review_basis": "metadata_only",
+      "must_confirm_on_viewing": [
+        "no jumps; slower pace option"
+      ],
+      "reviewed_by": "physical-therapist-safety-reviewer",
+      "review_date": "2026-12-16",
+      "viewed_by": null,
+      "viewed_date": null,
+      "status": "IN_REVIEW"
+    },
+    {
+      "id": "IBUwgLEKeUc",
+      "slot": "A18-12",
+      "provider": "YOUTUBE",
+      "video_id": "IBUwgLEKeUc",
+      "title": "Train Like an Athlete: 5 Single Leg Exercises for Strength & Balance",
+      "creator": "Jason and Lauren",
+      "duration_min": 15.7,
+      "language": "en",
+      "suitability": {
+        "TEEN": "RECOMMENDED",
+        "A18": "RECOMMENDED",
+        "A40": "RECOMMENDED",
+        "S60": "NOT_RECOMMENDED"
+      },
+      "movement_style": "STANDARD",
+      "impact_level": "LOW",
+      "has_jumps": "unknown",
+      "floor_work": "no",
+      "body_focus": [
+        "BALANCE",
+        "LEGS"
+      ],
+      "equipment": [
+        "unknown"
+      ],
+      "safety_flags": [
+        "BALANCE_DEMAND",
+        "SINGLE_LEG_LOAD"
+      ],
+      "safety_note": null,
+      "quality_score": 0.67,
+      "published_date": "2025-01-10",
+      "added_date": "2026-12-16",
+      "embed_allowed": "YES",
+      "banned_phrase": false,
+      "teen_screen": "PASS",
+      "teen_exclude_reason": null,
+      "pt_decision": "APPROVED",
+      "pt_reason": null,
+      "review_basis": "metadata_only",
+      "must_confirm_on_viewing": [
+        "format",
+        "load moderate and technique-led",
+        "support option shown"
+      ],
+      "reviewed_by": "physical-therapist-safety-reviewer",
+      "review_date": "2026-12-16",
+      "viewed_by": null,
+      "viewed_date": null,
+      "status": "IN_REVIEW"
+    },
+    {
+      "id": "IemOaCINH6I",
+      "slot": "A18-10",
+      "provider": "YOUTUBE",
+      "video_id": "IemOaCINH6I",
+      "title": "30 Min Best Full Body Yoga Flow | Yoga For All Levels",
+      "creator": "Charlie Follows",
+      "duration_min": 31,
+      "language": "en",
+      "suitability": {
+        "TEEN": "RECOMMENDED",
+        "A18": "RECOMMENDED",
+        "A40": "RECOMMENDED",
+        "S60": "NOT_RECOMMENDED"
+      },
+      "movement_style": "STANDARD",
+      "impact_level": "LOW",
+      "has_jumps": "unknown",
+      "floor_work": "yes",
+      "body_focus": [
+        "MOBILITY"
+      ],
+      "equipment": [
+        "mat"
+      ],
+      "safety_flags": [
+        "CHECK_INVERSION",
+        "WRIST_LOAD"
+      ],
+      "safety_note": null,
+      "quality_score": 0.83,
+      "published_date": "2026-11-22",
+      "added_date": "2026-12-16",
+      "embed_allowed": "YES",
+      "banned_phrase": false,
+      "teen_screen": "PASS",
+      "teen_exclude_reason": null,
+      "pt_decision": "APPROVED",
+      "pt_reason": null,
+      "review_basis": "metadata_only",
+      "must_confirm_on_viewing": [
+        "inversions optional; no headstand or shoulder stand"
+      ],
+      "reviewed_by": "physical-therapist-safety-reviewer",
+      "review_date": "2026-12-16",
+      "viewed_by": null,
+      "viewed_date": null,
+      "status": "IN_REVIEW"
+    },
+    {
+      "id": "IkIEA5pJkeM",
+      "slot": "S60-09",
+      "provider": "YOUTUBE",
+      "video_id": "IkIEA5pJkeM",
+      "title": "5 Best Chair Exercises for Ages 65+",
+      "creator": "Will Harlow – Over-Fifties Specialist Physio",
+      "duration_min": 12.9,
+      "language": "en",
+      "suitability": {
+        "TEEN": "NOT_RECOMMENDED",
+        "A18": "NOT_RECOMMENDED",
+        "A40": "NOT_RECOMMENDED",
+        "S60": "RECOMMENDED"
+      },
+      "movement_style": "COMFORT",
+      "impact_level": "LOW",
+      "has_jumps": "unknown",
+      "floor_work": "no",
+      "body_focus": [
+        "LEGS",
+        "FULL"
+      ],
+      "equipment": [
+        "chair"
+      ],
+      "safety_flags": [],
+      "safety_note": null,
+      "quality_score": 0.83,
+      "published_date": "2024-03-27",
+      "added_date": "2026-12-16",
+      "embed_allowed": "YES",
+      "banned_phrase": false,
+      "teen_screen": "EXCLUDED",
+      "teen_exclude_reason": "not screened for teens",
+      "pt_decision": "APPROVED",
+      "pt_reason": null,
+      "review_basis": "metadata_only",
+      "must_confirm_on_viewing": [
+        "stable chair"
+      ],
+      "reviewed_by": "physical-therapist-safety-reviewer",
+      "review_date": "2026-12-16",
+      "viewed_by": null,
+      "viewed_date": null,
+      "status": "IN_REVIEW"
+    },
+    {
+      "id": "iMRs5SYUKrA",
+      "slot": "S60-02",
+      "provider": "YOUTUBE",
+      "video_id": "iMRs5SYUKrA",
+      "title": "The 3 Best Core Exercises (to Do Every Day)",
+      "creator": "Will Harlow – Over-Fifties Specialist Physio",
+      "duration_min": 11.8,
+      "language": "en",
+      "suitability": {
+        "TEEN": "NOT_RECOMMENDED",
+        "A18": "NOT_RECOMMENDED",
+        "A40": "RECOMMENDED",
+        "S60": "OK_WITH_MODS"
+      },
+      "movement_style": "COMFORT",
+      "impact_level": "LOW",
+      "has_jumps": "unknown",
+      "floor_work": "unknown",
+      "body_focus": [
+        "CORE"
+      ],
+      "equipment": [
+        "unknown"
+      ],
+      "safety_flags": [],
+      "safety_note": null,
+      "quality_score": 0.83,
+      "published_date": "2023-09-18",
+      "added_date": "2026-12-16",
+      "embed_allowed": "YES",
+      "banned_phrase": false,
+      "teen_screen": "EXCLUDED",
+      "teen_exclude_reason": "not screened for teens",
+      "pt_decision": "APPROVED_WITH_LIMITS",
+      "pt_reason": null,
+      "review_basis": "metadata_only",
+      "must_confirm_on_viewing": [
+        "position: if floor, floor_work yes and a safe get-down/get-up is shown (candidate for S60-05 paired with Uqov33fu7Gw); if seated/standing, S60 may rise to RECOMMENDED",
+        "no repeated crunching or weighted twisting",
+        "funnel links (legal)"
+      ],
+      "reviewed_by": "physical-therapist-safety-reviewer",
+      "review_date": "2026-12-16",
+      "viewed_by": null,
+      "viewed_date": null,
+      "status": "IN_REVIEW"
+    },
+    {
+      "id": "IR_Tb8ICYV0",
+      "slot": "A18-04",
+      "provider": "YOUTUBE",
+      "video_id": "IR_Tb8ICYV0",
+      "title": "Weighted Core Workout for Women Over 40 | 5 Moves for Stronger Abs",
+      "creator": "Healthy Life Balance",
+      "duration_min": 12.9,
+      "language": "en",
+      "suitability": {
+        "TEEN": "NOT_RECOMMENDED",
+        "A18": "RECOMMENDED",
+        "A40": "RECOMMENDED",
+        "S60": "NOT_RECOMMENDED"
+      },
+      "movement_style": "STRENGTH",
+      "impact_level": "LOW",
+      "has_jumps": "unknown",
+      "floor_work": "unknown",
+      "body_focus": [
+        "CORE",
+        "BALANCE"
+      ],
+      "equipment": [
+        "dumbbell"
+      ],
+      "safety_flags": [
+        "CHECK_LOADED_TWIST",
+        "CHECK_SPINAL_FLEXION_REPEATED"
+      ],
+      "safety_note": null,
+      "quality_score": 0.58,
+      "published_date": "2026-09-22",
+      "added_date": "2026-12-16",
+      "embed_allowed": "YES",
+      "banned_phrase": false,
+      "teen_screen": "EXCLUDED",
+      "teen_exclude_reason": "not screened for teens",
+      "pt_decision": "APPROVED",
+      "pt_reason": null,
+      "review_basis": "metadata_only",
+      "must_confirm_on_viewing": [
+        "weighted twists or weighted crunches (keep flags) or not (drop)",
+        "floor_work",
+        "credentials"
+      ],
+      "reviewed_by": "physical-therapist-safety-reviewer",
+      "review_date": "2026-12-16",
+      "viewed_by": null,
+      "viewed_date": null,
+      "status": "IN_REVIEW"
+    },
+    {
+      "id": "J8Z-qnvCP2o",
+      "slot": "TEEN-08",
+      "provider": "YOUTUBE",
+      "video_id": "J8Z-qnvCP2o",
+      "title": "Yoga For Teens - Beginners Class 20 Minutes",
+      "creator": "Raynourish Wellness ",
+      "duration_min": 19,
+      "language": "en",
+      "suitability": {
+        "TEEN": "RECOMMENDED",
+        "A18": "RECOMMENDED",
+        "A40": "NOT_RECOMMENDED",
+        "S60": "NOT_RECOMMENDED"
+      },
+      "movement_style": "COMFORT",
+      "impact_level": "LOW",
+      "has_jumps": "unknown",
+      "floor_work": "yes",
+      "body_focus": [
+        "MOBILITY"
+      ],
+      "equipment": [
+        "mat"
+      ],
+      "safety_flags": [
+        "CHECK_EXTREME_FLEXIBILITY",
+        "CHECK_INVERSION",
+        "CHECK_WRIST_LOAD"
+      ],
+      "safety_note": null,
+      "quality_score": 0.75,
+      "published_date": "2019-09-03",
+      "added_date": "2026-12-16",
+      "embed_allowed": "YES",
+      "banned_phrase": false,
+      "teen_screen": "PASS",
+      "teen_exclude_reason": null,
+      "pt_decision": "APPROVED",
+      "pt_reason": null,
+      "review_basis": "metadata_only",
+      "must_confirm_on_viewing": [
+        "no extreme-flexibility poses pushed",
+        "credentials"
+      ],
+      "reviewed_by": "physical-therapist-safety-reviewer",
+      "review_date": "2026-12-16",
+      "viewed_by": null,
+      "viewed_date": null,
+      "status": "IN_REVIEW"
+    },
+    {
+      "id": "Jc75w4ksvLg",
+      "slot": "TEEN-01",
+      "provider": "YOUTUBE",
+      "video_id": "Jc75w4ksvLg",
+      "title": "10 Minute Core Workout For Footballers | Follow Along Workout For Athletes",
+      "creator": "7mlc",
+      "duration_min": 12,
+      "language": "en",
+      "suitability": {
+        "TEEN": "OK_WITH_MODS",
+        "A18": "RECOMMENDED",
+        "A40": "NOT_RECOMMENDED",
+        "S60": "NOT_RECOMMENDED"
+      },
+      "movement_style": "STANDARD",
+      "impact_level": "LOW",
+      "has_jumps": "unknown",
+      "floor_work": "yes",
+      "body_focus": [
+        "CORE"
+      ],
+      "equipment": [
+        "mat"
+      ],
+      "safety_flags": [
+        "CHECK_SPINAL_FLEXION_REPEATED",
+        "CHECK_PLANK_HOLD_OVER_60S",
+        "CHECK_LOADED_TWIST"
+      ],
+      "safety_note": "Stop a set or hold when your form slips; you don't have to finish every interval.",
+      "quality_score": 0.5,
+      "published_date": "2023-01-23",
+      "added_date": "2026-12-16",
+      "embed_allowed": "YES",
+      "banned_phrase": false,
+      "teen_screen": "PASS",
+      "teen_exclude_reason": null,
+      "pt_decision": "APPROVED_WITH_LIMITS",
+      "pt_reason": null,
+      "review_basis": "metadata_only",
+      "must_confirm_on_viewing": [
+        "weighted twists: FAIL for TEEN if present (teen screen)",
+        "planks 60 s or less",
+        "crunch volume per M-008 (2 sets of 10-12, no anchored feet)",
+        "technique cueing given weak credentials"
+      ],
+      "reviewed_by": "physical-therapist-safety-reviewer",
+      "review_date": "2026-12-16",
+      "viewed_by": null,
+      "viewed_date": null,
+      "status": "IN_REVIEW"
+    },
+    {
+      "id": "jgmwEuteZp8",
+      "slot": "S60-14",
+      "provider": "YOUTUBE",
+      "video_id": "jgmwEuteZp8",
+      "title": "Walk at Home | Low Impact Walking Exercise for Seniors | Gentle Moves",
+      "creator": "Improved Health",
+      "duration_min": 10.5,
+      "language": "en",
+      "suitability": {
+        "TEEN": "NOT_RECOMMENDED",
+        "A18": "NOT_RECOMMENDED",
+        "A40": "RECOMMENDED",
+        "S60": "RECOMMENDED"
+      },
+      "movement_style": "COMFORT",
+      "impact_level": "LOW",
+      "has_jumps": "unknown",
+      "floor_work": "no",
+      "body_focus": [
+        "CARDIO"
+      ],
+      "equipment": [],
+      "safety_flags": [],
+      "safety_note": null,
+      "quality_score": 0.67,
+      "published_date": "2021-01-12",
+      "added_date": "2026-12-16",
+      "embed_allowed": "YES",
+      "banned_phrase": false,
+      "teen_screen": "EXCLUDED",
+      "teen_exclude_reason": "not screened for teens",
+      "pt_decision": "APPROVED",
+      "pt_reason": null,
+      "review_basis": "metadata_only",
+      "must_confirm_on_viewing": [
+        "no jumps"
+      ],
+      "reviewed_by": "physical-therapist-safety-reviewer",
+      "review_date": "2026-12-16",
+      "viewed_by": null,
+      "viewed_date": null,
+      "status": "IN_REVIEW"
+    },
+    {
+      "id": "JKJ4g42mY0A",
+      "slot": "A18-02",
+      "provider": "YOUTUBE",
+      "video_id": "JKJ4g42mY0A",
+      "title": "Low Impact CARDIO (No Jumping, No Equipment Workout)",
+      "creator": "Heather Robertson",
+      "duration_min": 25.7,
+      "language": "en",
+      "suitability": {
+        "TEEN": "RECOMMENDED",
+        "A18": "RECOMMENDED",
+        "A40": "RECOMMENDED",
+        "S60": "NOT_RECOMMENDED"
+      },
+      "movement_style": "COMFORT",
+      "impact_level": "LOW",
+      "has_jumps": "unknown",
+      "floor_work": "unknown",
+      "body_focus": [
+        "CARDIO"
+      ],
+      "equipment": [],
+      "safety_flags": [
+        "HIGH_INTENSITY"
+      ],
+      "safety_note": null,
+      "quality_score": 0.75,
+      "published_date": "2024-04-17",
+      "added_date": "2026-12-16",
+      "embed_allowed": "YES",
+      "banned_phrase": false,
+      "teen_screen": "PASS",
+      "teen_exclude_reason": null,
+      "pt_decision": "APPROVED",
+      "pt_reason": null,
+      "review_basis": "metadata_only",
+      "must_confirm_on_viewing": [
+        "no jumps",
+        "floor_work"
+      ],
+      "reviewed_by": "physical-therapist-safety-reviewer",
+      "review_date": "2026-12-16",
+      "viewed_by": null,
+      "viewed_date": null,
+      "status": "IN_REVIEW"
+    },
+    {
+      "id": "joRg1_9bsNI",
+      "slot": "TEEN-04",
+      "provider": "YOUTUBE",
+      "video_id": "joRg1_9bsNI",
+      "title": "Fifa 11 the only warm up you will every need",
+      "creator": "Session Share",
+      "duration_min": 16.8,
+      "language": "en",
+      "suitability": {
+        "TEEN": "OK_WITH_MODS",
+        "A18": "OK_WITH_MODS",
+        "A40": "NOT_RECOMMENDED",
+        "S60": "NOT_RECOMMENDED"
+      },
+      "movement_style": "STANDARD",
+      "impact_level": "MODERATE",
+      "has_jumps": "unknown",
+      "floor_work": "unknown",
+      "body_focus": [
+        "CARDIO",
+        "LEGS"
+      ],
+      "equipment": [],
+      "safety_flags": [
+        "JUMPS_PLYOMETRIC",
+        "CHECK_NORDIC_HAMSTRING"
+      ],
+      "safety_note": null,
+      "quality_score": 0.5,
+      "published_date": "2025-10-22",
+      "added_date": "2026-12-16",
+      "embed_allowed": "YES",
+      "banned_phrase": false,
+      "teen_screen": "PASS",
+      "teen_exclude_reason": null,
+      "pt_decision": "APPROVED_WITH_LIMITS",
+      "pt_reason": null,
+      "review_basis": "metadata_only",
+      "must_confirm_on_viewing": [
+        "landing cues match FIFA 11+",
+        "whether Nordic curls appear (stage 2) and how they are taught",
+        "floor_work",
+        "credentials"
+      ],
+      "reviewed_by": "physical-therapist-safety-reviewer",
+      "review_date": "2026-12-16",
+      "viewed_by": null,
+      "viewed_date": null,
+      "status": "IN_REVIEW"
+    },
+    {
+      "id": "jqooMm0rCe4",
+      "slot": "A18-11",
+      "provider": "YOUTUBE",
+      "video_id": "jqooMm0rCe4",
+      "title": "Wheelchair Yoga",
+      "creator": "Adapt To Perform",
+      "duration_min": 15.7,
+      "language": "en",
+      "suitability": {
+        "TEEN": "NOT_RECOMMENDED",
+        "A18": "RECOMMENDED",
+        "A40": "RECOMMENDED",
+        "S60": "NOT_RECOMMENDED"
+      },
+      "movement_style": "COMFORT",
+      "impact_level": "LOW",
+      "has_jumps": "unknown",
+      "floor_work": "no",
+      "body_focus": [
+        "MOBILITY"
+      ],
+      "equipment": [
+        "wheelchair_or_chair"
+      ],
+      "safety_flags": [],
+      "safety_note": null,
+      "quality_score": 0.75,
+      "published_date": "2018-06-25",
+      "added_date": "2026-12-16",
+      "embed_allowed": "YES",
+      "banned_phrase": false,
+      "teen_screen": "EXCLUDED",
+      "teen_exclude_reason": "not screened for teens",
+      "pt_decision": "APPROVED",
+      "pt_reason": null,
+      "review_basis": "metadata_only",
+      "must_confirm_on_viewing": [
+        "duplicate of ZwJ9pGxJKGc?",
+        "wheelchair brakes on cue",
+        "credentials"
+      ],
+      "reviewed_by": "physical-therapist-safety-reviewer",
+      "review_date": "2026-12-16",
+      "viewed_by": null,
+      "viewed_date": null,
+      "status": "IN_REVIEW"
+    },
+    {
+      "id": "JZPzynsdYCE",
+      "slot": "UP-03",
+      "provider": "YOUTUBE",
+      "video_id": "JZPzynsdYCE",
+      "title": "20 Minute Dumbbell Upper Body Circuit Workout | Caroline Girvan",
+      "creator": "Caroline Girvan",
+      "duration_min": 24.9,
+      "language": "en",
+      "suitability": {
+        "TEEN": "NOT_RECOMMENDED",
+        "A18": "RECOMMENDED",
+        "A40": "RECOMMENDED",
+        "S60": "NOT_RECOMMENDED"
+      },
+      "movement_style": "STRENGTH",
+      "impact_level": "LOW",
+      "has_jumps": "unknown",
+      "floor_work": "unknown",
+      "body_focus": [
+        "UPPER",
+        "BACK"
+      ],
+      "equipment": [
+        "dumbbells",
+        "mat"
+      ],
+      "safety_flags": [
+        "OVERHEAD_LOAD"
+      ],
+      "safety_note": null,
+      "quality_score": 0.75,
+      "published_date": "2021-12-14",
+      "added_date": "2026-12-16",
+      "embed_allowed": "YES",
+      "banned_phrase": false,
+      "teen_screen": "EXCLUDED",
+      "teen_exclude_reason": "not screened for teens",
+      "pt_decision": "APPROVED",
+      "pt_reason": null,
+      "review_basis": "metadata_only",
+      "must_confirm_on_viewing": [
+        "floor_work (floor press?)"
+      ],
+      "reviewed_by": "physical-therapist-safety-reviewer",
+      "review_date": "2026-12-16",
+      "viewed_by": null,
+      "viewed_date": null,
+      "status": "IN_REVIEW"
+    },
+    {
+      "id": "KIcAjq0MuoI",
+      "slot": "A40-06",
+      "provider": "YOUTUBE",
+      "video_id": "KIcAjq0MuoI",
+      "title": "30 MIN KILLER Full Body Workout - With Weights - No Jumping - No Repeat Home Workout",
+      "creator": "growingannanas",
+      "duration_min": 33.2,
+      "language": "en",
+      "suitability": {
+        "TEEN": "NOT_RECOMMENDED",
+        "A18": "RECOMMENDED",
+        "A40": "RECOMMENDED",
+        "S60": "NOT_RECOMMENDED"
+      },
+      "movement_style": "STANDARD",
+      "impact_level": "LOW",
+      "has_jumps": "unknown",
+      "floor_work": "unknown",
+      "body_focus": [
+        "FULL"
+      ],
+      "equipment": [
+        "dumbbells"
+      ],
+      "safety_flags": [
+        "CHECK_LOADED_HIP_HINGE"
+      ],
+      "safety_note": null,
+      "quality_score": 0.5,
+      "published_date": "2022-06-18",
+      "added_date": "2026-12-16",
+      "embed_allowed": "YES",
+      "banned_phrase": false,
+      "teen_screen": "EXCLUDED",
+      "teen_exclude_reason": "not screened for teens",
+      "pt_decision": "APPROVED",
+      "pt_reason": null,
+      "review_basis": "metadata_only",
+      "must_confirm_on_viewing": [
+        "floor_work",
+        "'killer' tone does not push through pain"
+      ],
+      "reviewed_by": "physical-therapist-safety-reviewer",
+      "review_date": "2026-12-16",
+      "viewed_by": null,
+      "viewed_date": null,
+      "status": "IN_REVIEW"
+    },
+    {
+      "id": "LYU7baSC49Q",
+      "slot": "A18-07",
+      "provider": "YOUTUBE",
+      "video_id": "LYU7baSC49Q",
+      "title": "40 Min Full Body Strength Workout (Dumbbells at Home)",
+      "creator": "TIFF x DAN",
+      "duration_min": 40.6,
+      "language": "en",
+      "suitability": {
+        "TEEN": "NOT_RECOMMENDED",
+        "A18": "RECOMMENDED",
+        "A40": "RECOMMENDED",
+        "S60": "NOT_RECOMMENDED"
+      },
+      "movement_style": "STRENGTH",
+      "impact_level": "LOW",
+      "has_jumps": "unknown",
+      "floor_work": "yes",
+      "body_focus": [
+        "FULL"
+      ],
+      "equipment": [
+        "dumbbells",
+        "mat"
+      ],
+      "safety_flags": [
+        "CHECK_LOADED_HIP_HINGE",
+        "CHECK_OVERHEAD_LOAD",
+        "CHECK_SPINAL_FLEXION_REPEATED"
+      ],
+      "safety_note": null,
+      "quality_score": 0.67,
+      "published_date": "2026-03-30",
+      "added_date": "2026-12-16",
+      "embed_allowed": "YES",
+      "banned_phrase": false,
+      "teen_screen": "EXCLUDED",
+      "teen_exclude_reason": "not screened for teens",
+      "pt_decision": "APPROVED",
+      "pt_reason": null,
+      "review_basis": "metadata_only",
+      "must_confirm_on_viewing": [
+        "weighted crunch volume"
+      ],
+      "reviewed_by": "physical-therapist-safety-reviewer",
+      "review_date": "2026-12-16",
+      "viewed_by": null,
+      "viewed_date": null,
+      "status": "IN_REVIEW"
+    },
+    {
+      "id": "mEq49IuMKto",
+      "slot": "A40-02",
+      "provider": "YOUTUBE",
+      "video_id": "mEq49IuMKto",
+      "title": "10 MIN STANDING ABS Workout (No Equipment, No Repeats)",
+      "creator": "MadFit",
+      "duration_min": 12.1,
+      "language": "en",
+      "suitability": {
+        "TEEN": "NOT_RECOMMENDED",
+        "A18": "RECOMMENDED",
+        "A40": "RECOMMENDED",
+        "S60": "NOT_RECOMMENDED"
+      },
+      "movement_style": "COMFORT",
+      "impact_level": "LOW",
+      "has_jumps": "unknown",
+      "floor_work": "no",
+      "body_focus": [
+        "CORE"
+      ],
+      "equipment": [],
+      "safety_flags": [],
+      "safety_note": null,
+      "quality_score": 0.58,
+      "published_date": "2025-04-30",
+      "added_date": "2026-12-16",
+      "embed_allowed": "YES",
+      "banned_phrase": false,
+      "teen_screen": "EXCLUDED",
+      "teen_exclude_reason": "not screened for teens",
+      "pt_decision": "APPROVED",
+      "pt_reason": null,
+      "review_basis": "metadata_only",
+      "must_confirm_on_viewing": [
+        "no jumps",
+        "standing twists not fast"
+      ],
+      "reviewed_by": "physical-therapist-safety-reviewer",
+      "review_date": "2026-12-16",
+      "viewed_by": null,
+      "viewed_date": null,
+      "status": "IN_REVIEW"
+    },
+    {
+      "id": "MO7w7ojcEck",
+      "slot": "TEEN-01",
+      "provider": "YOUTUBE",
+      "video_id": "MO7w7ojcEck",
+      "title": "10-Minute Core Workout For Runners (No Repeat, No Equipment)",
+      "creator": "nourishmovelove",
+      "duration_min": 11.2,
+      "language": "en",
+      "suitability": {
+        "TEEN": "NOT_RECOMMENDED",
+        "A18": "RECOMMENDED",
+        "A40": "RECOMMENDED",
+        "S60": "NOT_RECOMMENDED"
+      },
+      "movement_style": "STANDARD",
+      "impact_level": "LOW",
+      "has_jumps": "unknown",
+      "floor_work": "yes",
+      "body_focus": [
+        "CORE"
+      ],
+      "equipment": [
+        "mat"
+      ],
+      "safety_flags": [
+        "CHECK_SPINAL_FLEXION_REPEATED"
+      ],
+      "safety_note": null,
+      "quality_score": 0.5,
+      "published_date": "2025-04-30",
+      "added_date": "2026-12-16",
+      "embed_allowed": "YES",
+      "banned_phrase": false,
+      "teen_screen": "EXCLUDED",
+      "teen_exclude_reason": "Not tagged TEEN by the curator; screened because they asked. The description pushes a '30-Day Abs Challenge' email funnel (challenge pressure with an abs-aesthetic hook) from a nutrition-branded channel. Adults only.",
+      "pt_decision": "APPROVED",
+      "pt_reason": null,
+      "review_basis": "metadata_only",
+      "must_confirm_on_viewing": [
+        "crunch volume (cut-off 5+ reps or 20+ s)",
+        "credentials"
+      ],
+      "reviewed_by": "physical-therapist-safety-reviewer",
+      "review_date": "2026-12-16",
+      "viewed_by": null,
+      "viewed_date": null,
+      "status": "IN_REVIEW"
+    },
+    {
+      "id": "MQ4W0cJzp34",
+      "slot": "A18-08",
+      "provider": "YOUTUBE",
+      "video_id": "MQ4W0cJzp34",
+      "title": "25 MIN Full Body Calisthenics Workout | No Equipment Strength & Burn",
+      "creator": "ArielYu_Fit",
+      "duration_min": 26.4,
+      "language": "en",
+      "suitability": {
+        "TEEN": "NOT_RECOMMENDED",
+        "A18": "RECOMMENDED",
+        "A40": "RECOMMENDED",
+        "S60": "NOT_RECOMMENDED"
+      },
+      "movement_style": "STANDARD",
+      "impact_level": "LOW",
+      "has_jumps": "unknown",
+      "floor_work": "yes",
+      "body_focus": [
+        "FULL"
+      ],
+      "equipment": [],
+      "safety_flags": [
+        "WRIST_LOAD"
+      ],
+      "safety_note": null,
+      "quality_score": 0.58,
+      "published_date": "2026-08-22",
+      "added_date": "2026-12-16",
+      "embed_allowed": "YES",
+      "banned_phrase": false,
+      "teen_screen": "EXCLUDED",
+      "teen_exclude_reason": "not screened for teens",
+      "pt_decision": "APPROVED",
+      "pt_reason": null,
+      "review_basis": "metadata_only",
+      "must_confirm_on_viewing": [
+        "regressions shown",
+        "credentials"
+      ],
+      "reviewed_by": "physical-therapist-safety-reviewer",
+      "review_date": "2026-12-16",
+      "viewed_by": null,
+      "viewed_date": null,
+      "status": "IN_REVIEW"
+    },
+    {
+      "id": "N4-SqO2IRfQ",
+      "slot": "S60-12",
+      "provider": "YOUTUBE",
+      "video_id": "N4-SqO2IRfQ",
+      "title": "10 minute Standing Stretches // Mobility Exercises, Osteoporosis Friendly!",
+      "creator": "SeniorShape Fitness",
+      "duration_min": 10.9,
+      "language": "en",
+      "suitability": {
+        "TEEN": "NOT_RECOMMENDED",
+        "A18": "NOT_RECOMMENDED",
+        "A40": "RECOMMENDED",
+        "S60": "OK_WITH_MODS"
+      },
+      "movement_style": "COMFORT",
+      "impact_level": "LOW",
+      "has_jumps": "unknown",
+      "floor_work": "no",
+      "body_focus": [
+        "MOBILITY"
+      ],
+      "equipment": [],
+      "safety_flags": [
+        "BALANCE_DEMAND"
+      ],
+      "safety_note": "The creator describes this as osteoporosis-friendly. We have not checked it for any health condition: if you have osteoporosis or low bone density, ask your clinician which moves suit you.",
+      "quality_score": 0.58,
+      "published_date": "2025-03-17",
+      "added_date": "2026-12-16",
+      "embed_allowed": "YES",
+      "banned_phrase": false,
+      "teen_screen": "EXCLUDED",
+      "teen_exclude_reason": "not screened for teens",
+      "pt_decision": "APPROVED_WITH_LIMITS",
+      "pt_reason": null,
+      "review_basis": "metadata_only",
+      "must_confirm_on_viewing": [
+        "no toe-touch or deep forward-bending stretches, no twisting while bent",
+        "support offered for standing stretches",
+        "claim wording (legal)"
+      ],
+      "reviewed_by": "physical-therapist-safety-reviewer",
+      "review_date": "2026-12-16",
+      "viewed_by": null,
+      "viewed_date": null,
+      "status": "IN_REVIEW"
+    },
+    {
+      "id": "N4TVYoXKk-8",
+      "slot": "UP-02",
+      "provider": "YOUTUBE",
+      "video_id": "N4TVYoXKk-8",
+      "title": "How to Get Your First 10 Push Ups (Beginner Guide From Zero)",
+      "creator": "Cara Kuykens",
+      "duration_min": 10.1,
+      "language": "en",
+      "suitability": {
+        "TEEN": "RECOMMENDED",
+        "A18": "RECOMMENDED",
+        "A40": "RECOMMENDED",
+        "S60": "NOT_RECOMMENDED"
+      },
+      "movement_style": "STRENGTH",
+      "impact_level": "LOW",
+      "has_jumps": "unknown",
+      "floor_work": "yes",
+      "body_focus": [
+        "UPPER"
+      ],
+      "equipment": [],
+      "safety_flags": [
+        "WRIST_LOAD"
+      ],
+      "safety_note": null,
+      "quality_score": 0.75,
+      "published_date": "2026-03-14",
+      "added_date": "2026-12-16",
+      "embed_allowed": "YES",
+      "banned_phrase": false,
+      "teen_screen": "PASS",
+      "teen_exclude_reason": null,
+      "pt_decision": "APPROVED",
+      "pt_reason": null,
+      "review_basis": "metadata_only",
+      "must_confirm_on_viewing": [
+        "wall/incline levels shown",
+        "no max-rep test"
+      ],
+      "reviewed_by": "physical-therapist-safety-reviewer",
+      "review_date": "2026-12-16",
+      "viewed_by": null,
+      "viewed_date": null,
+      "status": "IN_REVIEW"
+    },
+    {
+      "id": "N9_11gKQGqM",
+      "slot": "A40-07",
+      "provider": "YOUTUBE",
+      "video_id": "N9_11gKQGqM",
+      "title": "15 Minute HARD-WORKING Hamstrings | RDL Dumbbell Workout",
+      "creator": "Caroline Girvan",
+      "duration_min": 20.1,
+      "language": "en",
+      "suitability": {
+        "TEEN": "NOT_RECOMMENDED",
+        "A18": "RECOMMENDED",
+        "A40": "RECOMMENDED",
+        "S60": "NOT_RECOMMENDED"
+      },
+      "movement_style": "STRENGTH",
+      "impact_level": "LOW",
+      "has_jumps": "unknown",
+      "floor_work": "unknown",
+      "body_focus": [
+        "LEGS"
+      ],
+      "equipment": [
+        "dumbbells",
+        "mat"
+      ],
+      "safety_flags": [
+        "LOADED_HIP_HINGE"
+      ],
+      "safety_note": null,
+      "quality_score": 0.67,
+      "published_date": "2021-03-26",
+      "added_date": "2026-12-16",
+      "embed_allowed": "YES",
+      "banned_phrase": false,
+      "teen_screen": "EXCLUDED",
+      "teen_exclude_reason": "not screened for teens",
+      "pt_decision": "APPROVED",
+      "pt_reason": null,
+      "review_basis": "metadata_only",
+      "must_confirm_on_viewing": [
+        "RDL technique cued",
+        "floor_work"
+      ],
+      "reviewed_by": "physical-therapist-safety-reviewer",
+      "review_date": "2026-12-16",
+      "viewed_by": null,
+      "viewed_date": null,
+      "status": "IN_REVIEW"
+    },
+    {
+      "id": "nFt7CtfFU3c",
+      "slot": "A18-08",
+      "provider": "YOUTUBE",
+      "video_id": "nFt7CtfFU3c",
+      "title": "25MIN FULL BODY PILATES WORKOUT | NO EQUIPMENT",
+      "creator": "Lidia Mera",
+      "duration_min": 27.6,
+      "language": "en",
+      "suitability": {
+        "TEEN": "NOT_RECOMMENDED",
+        "A18": "RECOMMENDED",
+        "A40": "RECOMMENDED",
+        "S60": "NOT_RECOMMENDED"
+      },
+      "movement_style": "STANDARD",
+      "impact_level": "LOW",
+      "has_jumps": "unknown",
+      "floor_work": "yes",
+      "body_focus": [
+        "FULL",
+        "CORE"
+      ],
+      "equipment": [
+        "mat"
+      ],
+      "safety_flags": [
+        "SPINAL_FLEXION_REPEATED",
+        "CHECK_WRIST_LOAD"
+      ],
+      "safety_note": null,
+      "quality_score": 0.5,
+      "published_date": "2026-03-01",
+      "added_date": "2026-12-16",
+      "embed_allowed": "YES",
+      "banned_phrase": false,
+      "teen_screen": "EXCLUDED",
+      "teen_exclude_reason": "not screened for teens",
+      "pt_decision": "APPROVED",
+      "pt_reason": null,
+      "review_basis": "metadata_only",
+      "must_confirm_on_viewing": [
+        "audio language / visual cueing sufficient",
+        "credentials"
+      ],
+      "reviewed_by": "physical-therapist-safety-reviewer",
+      "review_date": "2026-12-16",
+      "viewed_by": null,
+      "viewed_date": null,
+      "status": "IN_REVIEW"
+    },
+    {
+      "id": "NIrqQPiHxFs",
+      "slot": "BK-01",
+      "provider": "YOUTUBE",
+      "video_id": "NIrqQPiHxFs",
+      "title": "Posture Exercises For Seniors | Improve Your Posture",
+      "creator": "More Life Health Seniors",
+      "duration_min": 11.7,
+      "language": "en",
+      "suitability": {
+        "TEEN": "NOT_RECOMMENDED",
+        "A18": "NOT_RECOMMENDED",
+        "A40": "RECOMMENDED",
+        "S60": "OK_WITH_MODS"
+      },
+      "movement_style": "COMFORT",
+      "impact_level": "LOW",
+      "has_jumps": "unknown",
+      "floor_work": "unknown",
+      "body_focus": [
+        "BACK",
+        "BALANCE"
+      ],
+      "equipment": [
+        "chair"
+      ],
+      "safety_flags": [],
+      "safety_note": null,
+      "quality_score": 0.67,
+      "published_date": "2017-08-06",
+      "added_date": "2026-12-16",
+      "embed_allowed": "YES",
+      "banned_phrase": false,
+      "teen_screen": "EXCLUDED",
+      "teen_exclude_reason": "not screened for teens",
+      "pt_decision": "APPROVED_WITH_LIMITS",
+      "pt_reason": null,
+      "review_basis": "metadata_only",
+      "must_confirm_on_viewing": [
+        "floor_work (if none, S60 may rise to RECOMMENDED)",
+        "balance moves have chair support (add BALANCE_DEMAND if not)"
+      ],
+      "reviewed_by": "physical-therapist-safety-reviewer",
+      "review_date": "2026-12-16",
+      "viewed_by": null,
+      "viewed_date": null,
+      "status": "IN_REVIEW"
+    },
+    {
+      "id": "nSbrmxxTYxY",
+      "slot": "S60-04",
+      "provider": "YOUTUBE",
+      "video_id": "nSbrmxxTYxY",
+      "title": "10 Minute Kitchen Counter Workout",
+      "creator": "Sarah Pyper Lifestyle",
+      "duration_min": 9.3,
+      "language": "en",
+      "suitability": {
+        "TEEN": "NOT_RECOMMENDED",
+        "A18": "RECOMMENDED",
+        "A40": "RECOMMENDED",
+        "S60": "NOT_RECOMMENDED"
+      },
+      "movement_style": "COMFORT",
+      "impact_level": "LOW",
+      "has_jumps": "unknown",
+      "floor_work": "unknown",
+      "body_focus": [
+        "FULL",
+        "CORE"
+      ],
+      "equipment": [
+        "counter"
+      ],
+      "safety_flags": [
+        "CHECK_WRIST_LOAD"
+      ],
+      "safety_note": null,
+      "quality_score": 0.58,
+      "published_date": "2021-05-18",
+      "added_date": "2026-12-16",
+      "embed_allowed": "YES",
+      "banned_phrase": false,
+      "teen_screen": "EXCLUDED",
+      "teen_exclude_reason": "not screened for teens",
+      "pt_decision": "APPROVED",
+      "pt_reason": null,
+      "review_basis": "metadata_only",
+      "must_confirm_on_viewing": [
+        "no jumps (COMFORT tag)",
+        "floor_work",
+        "credentials"
+      ],
+      "reviewed_by": "physical-therapist-safety-reviewer",
+      "review_date": "2026-12-16",
+      "viewed_by": null,
+      "viewed_date": null,
+      "status": "IN_REVIEW"
+    },
+    {
+      "id": "nV50KXgcgDo",
+      "slot": "A40-02",
+      "provider": "YOUTUBE",
+      "video_id": "nV50KXgcgDo",
+      "title": "10 Minute Standing Abs HIIT Workout [NO REPEAT/ LOW IMPACT]",
+      "creator": "Juice & Toya",
+      "duration_min": 13.3,
+      "language": "en",
+      "suitability": {
+        "TEEN": "RECOMMENDED",
+        "A18": "RECOMMENDED",
+        "A40": "RECOMMENDED",
+        "S60": "NOT_RECOMMENDED"
+      },
+      "movement_style": "COMFORT",
+      "impact_level": "LOW",
+      "has_jumps": "unknown",
+      "floor_work": "no",
+      "body_focus": [
+        "CORE",
+        "CARDIO"
+      ],
+      "equipment": [],
+      "safety_flags": [
+        "HIGH_INTENSITY"
+      ],
+      "safety_note": null,
+      "quality_score": 0.67,
+      "published_date": "2023-06-13",
+      "added_date": "2026-12-16",
+      "embed_allowed": "YES",
+      "banned_phrase": false,
+      "teen_screen": "PASS",
+      "teen_exclude_reason": null,
+      "pt_decision": "APPROVED",
+      "pt_reason": null,
+      "review_basis": "metadata_only",
+      "must_confirm_on_viewing": [
+        "no jumps",
+        "standing twists not fast or end-range (else CHECK_LOADED_TWIST)"
+      ],
+      "reviewed_by": "physical-therapist-safety-reviewer",
+      "review_date": "2026-12-16",
+      "viewed_by": null,
+      "viewed_date": null,
+      "status": "IN_REVIEW"
+    },
+    {
+      "id": "NYrgex0VmiM",
+      "slot": "A18-01",
+      "provider": "YOUTUBE",
+      "video_id": "NYrgex0VmiM",
+      "title": "15 min CARDIO PARTY HIIT WORKOUT | No Squats | High Impact + Low Impact Options (Pregnancy Friendly)",
+      "creator": "fitbymik",
+      "duration_min": 15.9,
+      "language": "en",
+      "suitability": {
+        "TEEN": "NOT_RECOMMENDED",
+        "A18": "OK_WITH_MODS",
+        "A40": "OK_WITH_MODS",
+        "S60": "NOT_RECOMMENDED"
+      },
+      "movement_style": "STANDARD",
+      "impact_level": "MODERATE",
+      "has_jumps": "unknown",
+      "floor_work": "no",
+      "body_focus": [
+        "CARDIO"
+      ],
+      "equipment": [],
+      "safety_flags": [
+        "JUMPS_PLYOMETRIC",
+        "HIGH_INTENSITY"
+      ],
+      "safety_note": "The creator calls this pregnancy friendly; we have not reviewed it for pregnancy. If you're pregnant, check with your prenatal care provider first, use the low-impact options, and stop if you feel dizzy or faint, or have pain, bleeding or fluid leaking.",
+      "quality_score": 0.56,
+      "published_date": "2025-02-19",
+      "added_date": "2026-12-16",
+      "embed_allowed": "YES",
+      "banned_phrase": false,
+      "teen_screen": "EXCLUDED",
+      "teen_exclude_reason": "not screened for teens",
+      "pt_decision": "APPROVED_WITH_LIMITS",
+      "pt_reason": null,
+      "review_basis": "metadata_only",
+      "must_confirm_on_viewing": [
+        "low-impact option shown for every move",
+        "no long lying-on-the-back sections",
+        "no breath-holding",
+        "pregnancy claim cleared by legal"
+      ],
+      "reviewed_by": "physical-therapist-safety-reviewer",
+      "review_date": "2026-12-16",
+      "viewed_by": null,
+      "viewed_date": null,
+      "status": "IN_REVIEW"
+    },
+    {
+      "id": "PByJ6khBeNk",
+      "slot": "A18-01",
+      "provider": "YOUTUBE",
+      "video_id": "PByJ6khBeNk",
+      "title": "15-Minute Bodyweight Low Impact HIIT: Dynamic Full Body Exercises",
+      "creator": "FitnessBlender",
+      "duration_min": 16.1,
+      "language": "en",
+      "suitability": {
+        "TEEN": "RECOMMENDED",
+        "A18": "RECOMMENDED",
+        "A40": "RECOMMENDED",
+        "S60": "NOT_RECOMMENDED"
+      },
+      "movement_style": "COMFORT",
+      "impact_level": "LOW",
+      "has_jumps": "unknown",
+      "floor_work": "unknown",
+      "body_focus": [
+        "CARDIO",
+        "FULL"
+      ],
+      "equipment": [],
+      "safety_flags": [
+        "HIGH_INTENSITY"
+      ],
+      "safety_note": null,
+      "quality_score": 0.75,
+      "published_date": "2025-03-30",
+      "added_date": "2026-12-16",
+      "embed_allowed": "YES",
+      "banned_phrase": false,
+      "teen_screen": "PASS",
+      "teen_exclude_reason": null,
+      "pt_decision": "APPROVED",
+      "pt_reason": null,
+      "review_basis": "metadata_only",
+      "must_confirm_on_viewing": [
+        "no jumps",
+        "floor_work"
+      ],
+      "reviewed_by": "physical-therapist-safety-reviewer",
+      "review_date": "2026-12-16",
+      "viewed_by": null,
+      "viewed_date": null,
+      "status": "IN_REVIEW"
+    },
+    {
+      "id": "pciXaO4wtug",
+      "slot": "S60-11",
+      "provider": "YOUTUBE",
+      "video_id": "pciXaO4wtug",
+      "title": "Chair Yoga Stretch for Beginners, Seniors & Everyone || 30 minutes",
+      "creator": "SeniorShape Fitness",
+      "duration_min": 29.1,
+      "language": "en",
+      "suitability": {
+        "TEEN": "NOT_RECOMMENDED",
+        "A18": "RECOMMENDED",
+        "A40": "RECOMMENDED",
+        "S60": "RECOMMENDED"
+      },
+      "movement_style": "COMFORT",
+      "impact_level": "LOW",
+      "has_jumps": "unknown",
+      "floor_work": "no",
+      "body_focus": [
+        "MOBILITY"
+      ],
+      "equipment": [
+        "chair"
+      ],
+      "safety_flags": [],
+      "safety_note": null,
+      "quality_score": 0.67,
+      "published_date": "2021-04-19",
+      "added_date": "2026-12-16",
+      "embed_allowed": "YES",
+      "banned_phrase": false,
+      "teen_screen": "EXCLUDED",
+      "teen_exclude_reason": "not screened for teens",
+      "pt_decision": "APPROVED",
+      "pt_reason": null,
+      "review_basis": "metadata_only",
+      "must_confirm_on_viewing": [
+        "standing parts (if any) have chair support",
+        "no reaching to the floor"
+      ],
+      "reviewed_by": "physical-therapist-safety-reviewer",
+      "review_date": "2026-12-16",
+      "viewed_by": null,
+      "viewed_date": null,
+      "status": "IN_REVIEW"
+    },
+    {
+      "id": "piWwMqJ7CjY",
+      "slot": "S60-08",
+      "provider": "YOUTUBE",
+      "video_id": "piWwMqJ7CjY",
+      "title": "Most Balance Exercises Fail — Do THIS for 10 Days (60+)",
+      "creator": "Will Harlow – Over-Fifties Specialist Physio",
+      "duration_min": 9.3,
+      "language": "en",
+      "suitability": {
+        "TEEN": "NOT_RECOMMENDED",
+        "A18": "NOT_RECOMMENDED",
+        "A40": "RECOMMENDED",
+        "S60": "OK_WITH_MODS"
+      },
+      "movement_style": "COMFORT",
+      "impact_level": "LOW",
+      "has_jumps": "unknown",
+      "floor_work": "unknown",
+      "body_focus": [
+        "BALANCE"
+      ],
+      "equipment": [],
+      "safety_flags": [
+        "BALANCE_DEMAND"
+      ],
+      "safety_note": null,
+      "quality_score": 0.75,
+      "published_date": "2025-06-27",
+      "added_date": "2026-12-16",
+      "embed_allowed": "YES",
+      "banned_phrase": false,
+      "teen_screen": "EXCLUDED",
+      "teen_exclude_reason": "not screened for teens",
+      "pt_decision": "APPROVED",
+      "pt_reason": null,
+      "review_basis": "metadata_only",
+      "must_confirm_on_viewing": [
+        "format",
+        "floor_work",
+        "support offered",
+        "'10 days' is not streak pressure"
+      ],
+      "reviewed_by": "physical-therapist-safety-reviewer",
+      "review_date": "2026-12-16",
+      "viewed_by": null,
+      "viewed_date": null,
+      "status": "IN_REVIEW"
+    },
+    {
+      "id": "PLZZxmWReZw",
+      "slot": "A18-12",
+      "provider": "YOUTUBE",
+      "video_id": "PLZZxmWReZw",
+      "title": "Get STRONGER with this Senior Balance and Leg Strength Routine",
+      "creator": "Taichi Workout",
+      "duration_min": 18.8,
+      "language": "en",
+      "suitability": {
+        "TEEN": "NOT_RECOMMENDED",
+        "A18": "NOT_RECOMMENDED",
+        "A40": "RECOMMENDED",
+        "S60": "OK_WITH_MODS"
+      },
+      "movement_style": "COMFORT",
+      "impact_level": "LOW",
+      "has_jumps": "unknown",
+      "floor_work": "no",
+      "body_focus": [
+        "BALANCE",
+        "LEGS"
+      ],
+      "equipment": [],
+      "safety_flags": [
+        "BALANCE_DEMAND",
+        "CHECK_SINGLE_LEG_LOAD"
+      ],
+      "safety_note": null,
+      "quality_score": 0.58,
+      "published_date": "2025-09-23",
+      "added_date": "2026-12-16",
+      "embed_allowed": "YES",
+      "banned_phrase": false,
+      "teen_screen": "EXCLUDED",
+      "teen_exclude_reason": "not screened for teens",
+      "pt_decision": "APPROVED",
+      "pt_reason": null,
+      "review_basis": "metadata_only",
+      "must_confirm_on_viewing": [
+        "chair or counter support offered",
+        "cueing understandable (language)",
+        "credentials"
+      ],
+      "reviewed_by": "physical-therapist-safety-reviewer",
+      "review_date": "2026-12-16",
+      "viewed_by": null,
+      "viewed_date": null,
+      "status": "IN_REVIEW"
+    },
+    {
+      "id": "pwwISeTzCc4",
+      "slot": "S60-01",
+      "provider": "YOUTUBE",
+      "video_id": "pwwISeTzCc4",
+      "title": "Seated Core Workout for Seniors, Beginners",
+      "creator": "Yes2Next",
+      "duration_min": 9.5,
+      "language": "en",
+      "suitability": {
+        "TEEN": "NOT_RECOMMENDED",
+        "A18": "NOT_RECOMMENDED",
+        "A40": "RECOMMENDED",
+        "S60": "RECOMMENDED"
+      },
+      "movement_style": "COMFORT",
+      "impact_level": "LOW",
+      "has_jumps": "unknown",
+      "floor_work": "no",
+      "body_focus": [
+        "CORE"
+      ],
+      "equipment": [
+        "chair"
+      ],
+      "safety_flags": [
+        "CHECK_LOADED_TWIST"
+      ],
+      "safety_note": null,
+      "quality_score": 0.67,
+      "published_date": "2023-10-10",
+      "added_date": "2026-12-16",
+      "embed_allowed": "YES",
+      "banned_phrase": false,
+      "teen_screen": "EXCLUDED",
+      "teen_exclude_reason": "not screened for teens",
+      "pt_decision": "APPROVED",
+      "pt_reason": null,
+      "review_basis": "metadata_only",
+      "must_confirm_on_viewing": [
+        "twists slow, unweighted, tall spine, not bent forward (then drop CHECK_LOADED_TWIST; if weighted or fast, S60 becomes NOT_RECOMMENDED)",
+        "no repeated forward crunching (5+ reps or 20+ s)"
+      ],
+      "reviewed_by": "physical-therapist-safety-reviewer",
+      "review_date": "2026-12-16",
+      "viewed_by": null,
+      "viewed_date": null,
+      "status": "IN_REVIEW"
+    },
+    {
+      "id": "Q2cMMnUuKYQ",
+      "slot": "TEEN-03",
+      "provider": "YOUTUBE",
+      "video_id": "Q2cMMnUuKYQ",
+      "title": "20 Minute Full Body Strength Workout (No Equipment/No Repeat)",
+      "creator": "Juice & Toya",
+      "duration_min": 25,
+      "language": "en",
+      "suitability": {
+        "TEEN": "RECOMMENDED",
+        "A18": "RECOMMENDED",
+        "A40": "RECOMMENDED",
+        "S60": "NOT_RECOMMENDED"
+      },
+      "movement_style": "STRENGTH",
+      "impact_level": "LOW",
+      "has_jumps": "unknown",
+      "floor_work": "unknown",
+      "body_focus": [
+        "FULL"
+      ],
+      "equipment": [
+        "mat_optional"
+      ],
+      "safety_flags": [],
+      "safety_note": null,
+      "quality_score": 0.67,
+      "published_date": "2021-04-05",
+      "added_date": "2026-12-16",
+      "embed_allowed": "YES",
+      "banned_phrase": false,
+      "teen_screen": "PASS",
+      "teen_exclude_reason": null,
+      "pt_decision": "APPROVED",
+      "pt_reason": null,
+      "review_basis": "metadata_only",
+      "must_confirm_on_viewing": [
+        "floor_work",
+        "slow tempo without breath-holding"
+      ],
+      "reviewed_by": "physical-therapist-safety-reviewer",
+      "review_date": "2026-12-16",
+      "viewed_by": null,
+      "viewed_date": null,
+      "status": "IN_REVIEW"
+    },
+    {
+      "id": "Q8ono-PyE0I",
+      "slot": "A40-03",
+      "provider": "YOUTUBE",
+      "video_id": "Q8ono-PyE0I",
+      "title": "Weight training workout over 40 female FULL BODY 20min FB7",
+      "creator": "Cheryl Coulombe",
+      "duration_min": 18.3,
+      "language": "en",
+      "suitability": {
+        "TEEN": "NOT_RECOMMENDED",
+        "A18": "RECOMMENDED",
+        "A40": "RECOMMENDED",
+        "S60": "NOT_RECOMMENDED"
+      },
+      "movement_style": "STRENGTH",
+      "impact_level": "LOW",
+      "has_jumps": "unknown",
+      "floor_work": "no",
+      "body_focus": [
+        "FULL"
+      ],
+      "equipment": [
+        "dumbbells"
+      ],
+      "safety_flags": [
+        "LOADED_HIP_HINGE",
+        "CHECK_OVERHEAD_LOAD"
+      ],
+      "safety_note": null,
+      "quality_score": 0.58,
+      "published_date": "2022-10-30",
+      "added_date": "2026-12-16",
+      "embed_allowed": "YES",
+      "banned_phrase": false,
+      "teen_screen": "EXCLUDED",
+      "teen_exclude_reason": "not screened for teens",
+      "pt_decision": "APPROVED",
+      "pt_reason": null,
+      "review_basis": "metadata_only",
+      "must_confirm_on_viewing": [
+        "hinge technique cued",
+        "credentials"
+      ],
+      "reviewed_by": "physical-therapist-safety-reviewer",
+      "review_date": "2026-12-16",
+      "viewed_by": null,
+      "viewed_date": null,
+      "status": "IN_REVIEW"
+    },
+    {
+      "id": "qRAxMcjEYd4",
+      "slot": "A18-04",
+      "provider": "YOUTUBE",
+      "video_id": "qRAxMcjEYd4",
+      "title": "10 Core Exercises Most People Skip (BUILD A CORE OF IRON)",
+      "creator": "Squat University",
+      "duration_min": 19.1,
+      "language": "en",
+      "suitability": {
+        "TEEN": "NOT_RECOMMENDED",
+        "A18": "RECOMMENDED",
+        "A40": "RECOMMENDED",
+        "S60": "NOT_RECOMMENDED"
+      },
+      "movement_style": "STRENGTH",
+      "impact_level": "LOW",
+      "has_jumps": "unknown",
+      "floor_work": "unknown",
+      "body_focus": [
+        "CORE"
+      ],
+      "equipment": [
+        "unknown"
+      ],
+      "safety_flags": [
+        "CHECK_LOADED_TWIST"
+      ],
+      "safety_note": null,
+      "quality_score": 0.75,
+      "published_date": "2026-04-26",
+      "added_date": "2026-12-16",
+      "embed_allowed": "YES",
+      "banned_phrase": false,
+      "teen_screen": "EXCLUDED",
+      "teen_exclude_reason": "not screened for teens",
+      "pt_decision": "APPROVED",
+      "pt_reason": null,
+      "review_basis": "metadata_only",
+      "must_confirm_on_viewing": [
+        "format",
+        "equipment and floor_work"
+      ],
+      "reviewed_by": "physical-therapist-safety-reviewer",
+      "review_date": "2026-12-16",
+      "viewed_by": null,
+      "viewed_date": null,
+      "status": "IN_REVIEW"
+    },
+    {
+      "id": "Qwy_YdZNAM4",
+      "slot": "A18-07",
+      "provider": "YOUTUBE",
+      "video_id": "Qwy_YdZNAM4",
+      "title": "40 Min Full Body Dumbbell Workout at Home | Build Muscle",
+      "creator": "TIFF x DAN",
+      "duration_min": 39.2,
+      "language": "en",
+      "suitability": {
+        "TEEN": "NOT_RECOMMENDED",
+        "A18": "RECOMMENDED",
+        "A40": "RECOMMENDED",
+        "S60": "NOT_RECOMMENDED"
+      },
+      "movement_style": "STRENGTH",
+      "impact_level": "LOW",
+      "has_jumps": "unknown",
+      "floor_work": "unknown",
+      "body_focus": [
+        "FULL"
+      ],
+      "equipment": [
+        "dumbbells"
+      ],
+      "safety_flags": [
+        "CHECK_LOADED_HIP_HINGE",
+        "CHECK_OVERHEAD_LOAD"
+      ],
+      "safety_note": null,
+      "quality_score": 0.5,
+      "published_date": "2026-07-13",
+      "added_date": "2026-12-16",
+      "embed_allowed": "YES",
+      "banned_phrase": false,
+      "teen_screen": "EXCLUDED",
+      "teen_exclude_reason": "not screened for teens",
+      "pt_decision": "APPROVED",
+      "pt_reason": null,
+      "review_basis": "metadata_only",
+      "must_confirm_on_viewing": [
+        "floor_work",
+        "rest offered across 40 min"
+      ],
+      "reviewed_by": "physical-therapist-safety-reviewer",
+      "review_date": "2026-12-16",
+      "viewed_by": null,
+      "viewed_date": null,
+      "status": "IN_REVIEW"
+    },
+    {
+      "id": "rSohL4gWm9A",
+      "slot": "TEEN-03",
+      "provider": "YOUTUBE",
+      "video_id": "rSohL4gWm9A",
+      "title": "20-Minute Total Arms Workout - No Equipment With Warm Up at Home | Sweat with SELF",
+      "creator": "SELF",
+      "duration_min": 21.2,
+      "language": "en",
+      "suitability": {
+        "TEEN": "RECOMMENDED",
+        "A18": "RECOMMENDED",
+        "A40": "RECOMMENDED",
+        "S60": "NOT_RECOMMENDED"
+      },
+      "movement_style": "STANDARD",
+      "impact_level": "LOW",
+      "has_jumps": "unknown",
+      "floor_work": "yes",
+      "body_focus": [
+        "UPPER"
+      ],
+      "equipment": [
+        "mat"
+      ],
+      "safety_flags": [
+        "WRIST_LOAD"
+      ],
+      "safety_note": null,
+      "quality_score": 0.75,
+      "published_date": "2021-02-11",
+      "added_date": "2026-12-16",
+      "embed_allowed": "YES",
+      "banned_phrase": false,
+      "teen_screen": "PASS",
+      "teen_exclude_reason": null,
+      "pt_decision": "APPROVED",
+      "pt_reason": null,
+      "review_basis": "metadata_only",
+      "must_confirm_on_viewing": [
+        "modified version shown for every move"
+      ],
+      "reviewed_by": "physical-therapist-safety-reviewer",
+      "review_date": "2026-12-16",
+      "viewed_by": null,
+      "viewed_date": null,
+      "status": "IN_REVIEW"
+    },
+    {
+      "id": "S5xKokqeOb4",
+      "slot": "TEEN-06",
+      "provider": "YOUTUBE",
+      "video_id": "S5xKokqeOb4",
+      "title": "Build Strong Feet: Exercises To Strengthen Your Foot & Ankle",
+      "creator": "E3 Rehab",
+      "duration_min": 17.9,
+      "language": "en",
+      "suitability": {
+        "TEEN": "RECOMMENDED",
+        "A18": "RECOMMENDED",
+        "A40": "RECOMMENDED",
+        "S60": "NOT_RECOMMENDED"
+      },
+      "movement_style": "STANDARD",
+      "impact_level": "LOW",
+      "has_jumps": "unknown",
+      "floor_work": "unknown",
+      "body_focus": [
+        "BALANCE",
+        "LEGS"
+      ],
+      "equipment": [
+        "unknown"
+      ],
+      "safety_flags": [
+        "BALANCE_DEMAND",
+        "CHECK_SINGLE_LEG_LOAD"
+      ],
+      "safety_note": null,
+      "quality_score": 0.75,
+      "published_date": "2024-01-14",
+      "added_date": "2026-12-16",
+      "embed_allowed": "YES",
+      "banned_phrase": false,
+      "teen_screen": "PASS",
+      "teen_exclude_reason": null,
+      "pt_decision": "APPROVED",
+      "pt_reason": null,
+      "review_basis": "metadata_only",
+      "must_confirm_on_viewing": [
+        "equipment",
+        "floor_work",
+        "rehab-only parts clearly optional"
+      ],
+      "reviewed_by": "physical-therapist-safety-reviewer",
+      "review_date": "2026-12-16",
+      "viewed_by": null,
+      "viewed_date": null,
+      "status": "IN_REVIEW"
+    },
+    {
+      "id": "sAhnS8sQJkA",
+      "slot": "UP-03",
+      "provider": "YOUTUBE",
+      "video_id": "sAhnS8sQJkA",
+      "title": "25 Minute Upper Body Workout [Strength Training]",
+      "creator": "Juice & Toya",
+      "duration_min": 27,
+      "language": "en",
+      "suitability": {
+        "TEEN": "NOT_RECOMMENDED",
+        "A18": "RECOMMENDED",
+        "A40": "RECOMMENDED",
+        "S60": "NOT_RECOMMENDED"
+      },
+      "movement_style": "STRENGTH",
+      "impact_level": "LOW",
+      "has_jumps": "unknown",
+      "floor_work": "unknown",
+      "body_focus": [
+        "UPPER"
+      ],
+      "equipment": [
+        "dumbbells"
+      ],
+      "safety_flags": [
+        "OVERHEAD_LOAD"
+      ],
+      "safety_note": null,
+      "quality_score": 0.67,
+      "published_date": "2026-05-27",
+      "added_date": "2026-12-16",
+      "embed_allowed": "YES",
+      "banned_phrase": false,
+      "teen_screen": "EXCLUDED",
+      "teen_exclude_reason": "not screened for teens",
+      "pt_decision": "APPROVED",
+      "pt_reason": null,
+      "review_basis": "metadata_only",
+      "must_confirm_on_viewing": [
+        "'heavy' means controlled reps, not to failure or with breath-holding (else MAX_EFFORT_LIFT / BREATH_HOLD)",
+        "floor_work"
+      ],
+      "reviewed_by": "physical-therapist-safety-reviewer",
+      "review_date": "2026-12-16",
+      "viewed_by": null,
+      "viewed_date": null,
+      "status": "IN_REVIEW"
+    },
+    {
+      "id": "sjGmIChtuAE",
+      "slot": "A18-08",
+      "provider": "YOUTUBE",
+      "video_id": "sjGmIChtuAE",
+      "title": "25 MIN CALISHTENICS Full Body Workout (All Levels) - Bodyweight Only, No Equipment",
+      "creator": "growingannanas",
+      "duration_min": 28.7,
+      "language": "en",
+      "suitability": {
+        "TEEN": "NOT_RECOMMENDED",
+        "A18": "RECOMMENDED",
+        "A40": "RECOMMENDED",
+        "S60": "NOT_RECOMMENDED"
+      },
+      "movement_style": "STANDARD",
+      "impact_level": "LOW",
+      "has_jumps": "unknown",
+      "floor_work": "yes",
+      "body_focus": [
+        "FULL"
+      ],
+      "equipment": [],
+      "safety_flags": [
+        "WRIST_LOAD"
+      ],
+      "safety_note": null,
+      "quality_score": 0.58,
+      "published_date": "2025-04-21",
+      "added_date": "2026-12-16",
+      "embed_allowed": "YES",
+      "banned_phrase": false,
+      "teen_screen": "EXCLUDED",
+      "teen_exclude_reason": "The first line of the description is a 'find the right plan' quiz funnel into a paid app. Quizzes of this kind usually ask for weight and target weight, which conflicts with D-004 (never ask teens their weight) and with the no-affiliate-push rule. The quiz could not be checked (host blocked in this session). The workout itself looks fine.",
+      "pt_decision": "APPROVED",
+      "pt_reason": null,
+      "review_basis": "metadata_only",
+      "must_confirm_on_viewing": [
+        "regressions for push-up and pull patterns",
+        "TEEN stays NOT_RECOMMENDED while teen_screen is FAIL (quiz funnel); safety-wise TEEN would be OK_WITH_MODS"
+      ],
+      "reviewed_by": "physical-therapist-safety-reviewer",
+      "review_date": "2026-12-16",
+      "viewed_by": null,
+      "viewed_date": null,
+      "status": "IN_REVIEW"
+    },
+    {
+      "id": "sl1Q0elcJP0",
+      "slot": "S60-12",
+      "provider": "YOUTUBE",
+      "video_id": "sl1Q0elcJP0",
+      "title": "THE BEST Full Body Workout For Arthritis Or Inflammation | All Seated | Beginner Level | 10Min",
+      "creator": "Senior Fitness With Meredith",
+      "duration_min": 10.8,
+      "language": "en",
+      "suitability": {
+        "TEEN": "NOT_RECOMMENDED",
+        "A18": "NOT_RECOMMENDED",
+        "A40": "RECOMMENDED",
+        "S60": "RECOMMENDED"
+      },
+      "movement_style": "COMFORT",
+      "impact_level": "LOW",
+      "has_jumps": "unknown",
+      "floor_work": "no",
+      "body_focus": [
+        "FULL",
+        "MOBILITY"
+      ],
+      "equipment": [
+        "chair"
+      ],
+      "safety_flags": [],
+      "safety_note": "The title mentions arthritis. This is general exercise, not treatment. Move in a comfortable range, and check with a clinician if a joint is hot, swollen or newly painful.",
+      "quality_score": 0.58,
+      "published_date": "2022-08-14",
+      "added_date": "2026-12-16",
+      "embed_allowed": "YES",
+      "banned_phrase": false,
+      "teen_screen": "EXCLUDED",
+      "teen_exclude_reason": "not screened for teens",
+      "pt_decision": "APPROVED_WITH_LIMITS",
+      "pt_reason": null,
+      "review_basis": "metadata_only",
+      "must_confirm_on_viewing": [
+        "spoken claims stay general (legal)",
+        "shop links not pushed as required"
+      ],
+      "reviewed_by": "physical-therapist-safety-reviewer",
+      "review_date": "2026-12-16",
+      "viewed_by": null,
+      "viewed_date": null,
+      "status": "IN_REVIEW"
+    },
+    {
+      "id": "sPA3OVv50EE",
+      "slot": "A18-06",
+      "provider": "YOUTUBE",
+      "video_id": "sPA3OVv50EE",
+      "title": "Quick Low-Impact Tabata HIIT: No Squats, Lunges or Equipment",
+      "creator": "FitnessBlender",
+      "duration_min": 17.3,
+      "language": "en",
+      "suitability": {
+        "TEEN": "RECOMMENDED",
+        "A18": "RECOMMENDED",
+        "A40": "RECOMMENDED",
+        "S60": "NOT_RECOMMENDED"
+      },
+      "movement_style": "COMFORT",
+      "impact_level": "LOW",
+      "has_jumps": "unknown",
+      "floor_work": "unknown",
+      "body_focus": [
+        "CARDIO"
+      ],
+      "equipment": [],
+      "safety_flags": [
+        "HIGH_INTENSITY"
+      ],
+      "safety_note": null,
+      "quality_score": 0.75,
+      "published_date": "2026-07-24",
+      "added_date": "2026-12-16",
+      "embed_allowed": "YES",
+      "banned_phrase": false,
+      "teen_screen": "PASS",
+      "teen_exclude_reason": null,
+      "pt_decision": "APPROVED",
+      "pt_reason": null,
+      "review_basis": "metadata_only",
+      "must_confirm_on_viewing": [
+        "no jumps",
+        "floor_work"
+      ],
+      "reviewed_by": "physical-therapist-safety-reviewer",
+      "review_date": "2026-12-16",
+      "viewed_by": null,
+      "viewed_date": null,
+      "status": "IN_REVIEW"
+    },
+    {
+      "id": "sSnWkSh-9K0",
+      "slot": "S60-13",
+      "provider": "YOUTUBE",
+      "video_id": "sSnWkSh-9K0",
+      "title": "Seated Strength Training Exercises! Arms & Abs // Chair Workout for Seniors & Beginners",
+      "creator": "SeniorShape Fitness",
+      "duration_min": 25.3,
+      "language": "en",
+      "suitability": {
+        "TEEN": "NOT_RECOMMENDED",
+        "A18": "NOT_RECOMMENDED",
+        "A40": "OK_WITH_MODS",
+        "S60": "OK_WITH_MODS"
+      },
+      "movement_style": "COMFORT",
+      "impact_level": "LOW",
+      "has_jumps": "unknown",
+      "floor_work": "no",
+      "body_focus": [
+        "UPPER",
+        "CORE"
+      ],
+      "equipment": [
+        "chair",
+        "dumbbells_light"
+      ],
+      "safety_flags": [
+        "CHECK_LOADED_TWIST",
+        "CHECK_SPINAL_FLEXION_REPEATED",
+        "CHECK_OVERHEAD_LOAD"
+      ],
+      "safety_note": "Do any twisting or bending moves slowly and without the weight. If you have osteoporosis or low bone density, skip weighted twists and forward crunches.",
+      "quality_score": 0.58,
+      "published_date": "2025-02-03",
+      "added_date": "2026-12-16",
+      "embed_allowed": "YES",
+      "banned_phrase": false,
+      "teen_screen": "EXCLUDED",
+      "teen_exclude_reason": "not screened for teens",
+      "pt_decision": "APPROVED_WITH_LIMITS",
+      "pt_reason": null,
+      "review_basis": "metadata_only",
+      "must_confirm_on_viewing": [
+        "weighted seated twists, weighted side bends or seated crunches: if present (5+ reps or 20+ s), S60 becomes NOT_RECOMMENDED by rule",
+        "bone-density claim wording (legal)"
+      ],
+      "reviewed_by": "physical-therapist-safety-reviewer",
+      "review_date": "2026-12-16",
+      "viewed_by": null,
+      "viewed_date": null,
+      "status": "IN_REVIEW"
+    },
+    {
+      "id": "sTueHjRCMaQ",
+      "slot": "A18-09",
+      "provider": "YOUTUBE",
+      "video_id": "sTueHjRCMaQ",
+      "title": "20 Min FULL BODY RESISTANCE BAND WORKOUT | Follow Along",
+      "creator": "Tom Peto Training",
+      "duration_min": 21.4,
+      "language": "en",
+      "suitability": {
+        "TEEN": "NOT_RECOMMENDED",
+        "A18": "RECOMMENDED",
+        "A40": "RECOMMENDED",
+        "S60": "NOT_RECOMMENDED"
+      },
+      "movement_style": "STRENGTH",
+      "impact_level": "LOW",
+      "has_jumps": "unknown",
+      "floor_work": "unknown",
+      "body_focus": [
+        "FULL"
+      ],
+      "equipment": [
+        "resistance_band"
+      ],
+      "safety_flags": [
+        "CHECK_LOADED_HIP_HINGE",
+        "CHECK_OVERHEAD_LOAD"
+      ],
+      "safety_note": null,
+      "quality_score": 0.5,
+      "published_date": "2023-05-15",
+      "added_date": "2026-12-16",
+      "embed_allowed": "YES",
+      "banned_phrase": false,
+      "teen_screen": "EXCLUDED",
+      "teen_exclude_reason": "not screened for teens",
+      "pt_decision": "APPROVED",
+      "pt_reason": null,
+      "review_basis": "metadata_only",
+      "must_confirm_on_viewing": [
+        "band anchor safe",
+        "floor_work"
+      ],
+      "reviewed_by": "physical-therapist-safety-reviewer",
+      "review_date": "2026-12-16",
+      "viewed_by": null,
+      "viewed_date": null,
+      "status": "IN_REVIEW"
+    },
+    {
+      "id": "t2SCv3fhxYs",
+      "slot": "S60-06",
+      "provider": "YOUTUBE",
+      "video_id": "t2SCv3fhxYs",
+      "title": "How to Improve Balance | Senior Exercises for Balance",
+      "creator": "Yes2Next",
+      "duration_min": 16.4,
+      "language": "en",
+      "suitability": {
+        "TEEN": "NOT_RECOMMENDED",
+        "A18": "NOT_RECOMMENDED",
+        "A40": "RECOMMENDED",
+        "S60": "OK_WITH_MODS"
+      },
+      "movement_style": "COMFORT",
+      "impact_level": "LOW",
+      "has_jumps": "unknown",
+      "floor_work": "unknown",
+      "body_focus": [
+        "BALANCE",
+        "LEGS"
+      ],
+      "equipment": [
+        "chair"
+      ],
+      "safety_flags": [
+        "BALANCE_DEMAND"
+      ],
+      "safety_note": null,
+      "quality_score": 0.67,
+      "published_date": "2024-04-23",
+      "added_date": "2026-12-16",
+      "embed_allowed": "YES",
+      "banned_phrase": false,
+      "teen_screen": "EXCLUDED",
+      "teen_exclude_reason": "not screened for teens",
+      "pt_decision": "APPROVED",
+      "pt_reason": null,
+      "review_basis": "metadata_only",
+      "must_confirm_on_viewing": [
+        "floor_work",
+        "chair support shown"
+      ],
+      "reviewed_by": "physical-therapist-safety-reviewer",
+      "review_date": "2026-12-16",
+      "viewed_by": null,
+      "viewed_date": null,
+      "status": "IN_REVIEW"
+    },
+    {
+      "id": "tPSOmm7hD3w",
+      "slot": "TEEN-07",
+      "provider": "YOUTUBE",
+      "video_id": "tPSOmm7hD3w",
+      "title": "Intense No Jumping TABATA Workout // Low Impact Exercises",
+      "creator": "Heather Robertson",
+      "duration_min": 18,
+      "language": "en",
+      "suitability": {
+        "TEEN": "RECOMMENDED",
+        "A18": "RECOMMENDED",
+        "A40": "RECOMMENDED",
+        "S60": "NOT_RECOMMENDED"
+      },
+      "movement_style": "COMFORT",
+      "impact_level": "LOW",
+      "has_jumps": "unknown",
+      "floor_work": "unknown",
+      "body_focus": [
+        "CARDIO",
+        "FULL"
+      ],
+      "equipment": [],
+      "safety_flags": [
+        "HIGH_INTENSITY"
+      ],
+      "safety_note": null,
+      "quality_score": 0.75,
+      "published_date": "2021-10-28",
+      "added_date": "2026-12-16",
+      "embed_allowed": "YES",
+      "banned_phrase": false,
+      "teen_screen": "PASS",
+      "teen_exclude_reason": null,
+      "pt_decision": "APPROVED",
+      "pt_reason": null,
+      "review_basis": "metadata_only",
+      "must_confirm_on_viewing": [
+        "easier option per interval",
+        "floor_work"
+      ],
+      "reviewed_by": "physical-therapist-safety-reviewer",
+      "review_date": "2026-12-16",
+      "viewed_by": null,
+      "viewed_date": null,
+      "status": "IN_REVIEW"
+    },
+    {
+      "id": "tvqtiJIcnvs",
+      "slot": "TEEN-03",
+      "provider": "YOUTUBE",
+      "video_id": "tvqtiJIcnvs",
+      "title": "Injury Prevention: 20 Min Strengthening Routine for Runners",
+      "creator": "Run Better with Ash",
+      "duration_min": 22,
+      "language": "en",
+      "suitability": {
+        "TEEN": "NOT_RECOMMENDED",
+        "A18": "RECOMMENDED",
+        "A40": "RECOMMENDED",
+        "S60": "NOT_RECOMMENDED"
+      },
+      "movement_style": "STRENGTH",
+      "impact_level": "LOW",
+      "has_jumps": "unknown",
+      "floor_work": "unknown",
+      "body_focus": [
+        "LEGS",
+        "CORE"
+      ],
+      "equipment": [
+        "unknown"
+      ],
+      "safety_flags": [
+        "CHECK_SINGLE_LEG_LOAD"
+      ],
+      "safety_note": null,
+      "quality_score": 0.42,
+      "published_date": "2023-12-06",
+      "added_date": "2026-12-16",
+      "embed_allowed": "YES",
+      "banned_phrase": false,
+      "teen_screen": "EXCLUDED",
+      "teen_exclude_reason": "not screened for teens",
+      "pt_decision": "APPROVED",
+      "pt_reason": null,
+      "review_basis": "metadata_only",
+      "must_confirm_on_viewing": [
+        "equipment and floor_work",
+        "credentials",
+        "injury-prevention claim stays general (legal)"
+      ],
+      "reviewed_by": "physical-therapist-safety-reviewer",
+      "review_date": "2026-12-16",
+      "viewed_by": null,
+      "viewed_date": null,
+      "status": "IN_REVIEW"
+    },
+    {
+      "id": "uJZk7jafw-o",
+      "slot": "S60-08",
+      "provider": "YOUTUBE",
+      "video_id": "uJZk7jafw-o",
+      "title": "10 Exercises for Balance and Fall Prevention // Full Follow Along Workout",
+      "creator": "SeniorShape Fitness",
+      "duration_min": 13.6,
+      "language": "en",
+      "suitability": {
+        "TEEN": "NOT_RECOMMENDED",
+        "A18": "NOT_RECOMMENDED",
+        "A40": "RECOMMENDED",
+        "S60": "OK_WITH_MODS"
+      },
+      "movement_style": "COMFORT",
+      "impact_level": "LOW",
+      "has_jumps": "unknown",
+      "floor_work": "no",
+      "body_focus": [
+        "BALANCE",
+        "LEGS"
+      ],
+      "equipment": [
+        "chair"
+      ],
+      "safety_flags": [
+        "BALANCE_DEMAND"
+      ],
+      "safety_note": null,
+      "quality_score": 0.67,
+      "published_date": "2023-04-24",
+      "added_date": "2026-12-16",
+      "embed_allowed": "YES",
+      "banned_phrase": false,
+      "teen_screen": "EXCLUDED",
+      "teen_exclude_reason": "not screened for teens",
+      "pt_decision": "APPROVED",
+      "pt_reason": null,
+      "review_basis": "metadata_only",
+      "must_confirm_on_viewing": [
+        "chair support shown"
+      ],
+      "reviewed_by": "physical-therapist-safety-reviewer",
+      "review_date": "2026-12-16",
+      "viewed_by": null,
+      "viewed_date": null,
+      "status": "IN_REVIEW"
+    },
+    {
+      "id": "Uqov33fu7Gw",
+      "slot": "S60-03",
+      "provider": "YOUTUBE",
+      "video_id": "Uqov33fu7Gw",
+      "title": "3 Core Strength Exercises to Do in Bed (Ages 50+)",
+      "creator": "Will Harlow – Over-Fifties Specialist Physio",
+      "duration_min": 10.6,
+      "language": "en",
+      "suitability": {
+        "TEEN": "NOT_RECOMMENDED",
+        "A18": "NOT_RECOMMENDED",
+        "A40": "RECOMMENDED",
+        "S60": "RECOMMENDED"
+      },
+      "movement_style": "COMFORT",
+      "impact_level": "LOW",
+      "has_jumps": "unknown",
+      "floor_work": "no",
+      "body_focus": [
+        "CORE"
+      ],
+      "equipment": [
+        "bed"
+      ],
+      "safety_flags": [
+        "CHECK_SPINAL_FLEXION_REPEATED"
+      ],
+      "safety_note": "Use a firm mattress. To get up, roll to your side, sit on the edge and pause before standing.",
+      "quality_score": 0.83,
+      "published_date": "2024-06-09",
+      "added_date": "2026-12-16",
+      "embed_allowed": "YES",
+      "banned_phrase": false,
+      "teen_screen": "EXCLUDED",
+      "teen_exclude_reason": "not screened for teens",
+      "pt_decision": "APPROVED",
+      "pt_reason": null,
+      "review_basis": "metadata_only",
+      "must_confirm_on_viewing": [
+        "position BED",
+        "no repeated curl-ups (5+ reps or 20+ s); knee rolls small and slow"
+      ],
+      "reviewed_by": "physical-therapist-safety-reviewer",
+      "review_date": "2026-12-16",
+      "viewed_by": null,
+      "viewed_date": null,
+      "status": "IN_REVIEW"
+    },
+    {
+      "id": "UrZxuZRt-a4",
+      "slot": "S60-13",
+      "provider": "YOUTUBE",
+      "video_id": "UrZxuZRt-a4",
+      "title": "SEATED Upper Body Strength Exercises | Chair Exercises for Seniors and Beginners",
+      "creator": "Improved Health Chair Workouts",
+      "duration_min": 29.6,
+      "language": "en",
+      "suitability": {
+        "TEEN": "NOT_RECOMMENDED",
+        "A18": "NOT_RECOMMENDED",
+        "A40": "RECOMMENDED",
+        "S60": "OK_WITH_MODS"
+      },
+      "movement_style": "COMFORT",
+      "impact_level": "LOW",
+      "has_jumps": "unknown",
+      "floor_work": "no",
+      "body_focus": [
+        "UPPER"
+      ],
+      "equipment": [
+        "chair",
+        "dumbbells_light"
+      ],
+      "safety_flags": [
+        "OVERHEAD_LOAD"
+      ],
+      "safety_note": null,
+      "quality_score": 0.67,
+      "published_date": "2023-09-14",
+      "added_date": "2026-12-16",
+      "embed_allowed": "YES",
+      "banned_phrase": false,
+      "teen_screen": "EXCLUDED",
+      "teen_exclude_reason": "not screened for teens",
+      "pt_decision": "APPROVED",
+      "pt_reason": null,
+      "review_basis": "metadata_only",
+      "must_confirm_on_viewing": [
+        "rest breaks across 30 min",
+        "light weights cued"
+      ],
+      "reviewed_by": "physical-therapist-safety-reviewer",
+      "review_date": "2026-12-16",
+      "viewed_by": null,
+      "viewed_date": null,
+      "status": "IN_REVIEW"
+    },
+    {
+      "id": "uth_9K3EmDI",
+      "slot": "S60-06",
+      "provider": "YOUTUBE",
+      "video_id": "uth_9K3EmDI",
+      "title": "10 Minute Balance Exercises - To Do Everyday for Improved Balance!",
+      "creator": "Jessica Valant",
+      "duration_min": 12.5,
+      "language": "en",
+      "suitability": {
+        "TEEN": "NOT_RECOMMENDED",
+        "A18": "RECOMMENDED",
+        "A40": "RECOMMENDED",
+        "S60": "OK_WITH_MODS"
+      },
+      "movement_style": "COMFORT",
+      "impact_level": "LOW",
+      "has_jumps": "unknown",
+      "floor_work": "no",
+      "body_focus": [
+        "BALANCE"
+      ],
+      "equipment": [],
+      "safety_flags": [
+        "BALANCE_DEMAND"
+      ],
+      "safety_note": null,
+      "quality_score": 0.83,
+      "published_date": "2023-06-05",
+      "added_date": "2026-12-16",
+      "embed_allowed": "YES",
+      "banned_phrase": false,
+      "teen_screen": "EXCLUDED",
+      "teen_exclude_reason": "not screened for teens",
+      "pt_decision": "APPROVED",
+      "pt_reason": null,
+      "review_basis": "metadata_only",
+      "must_confirm_on_viewing": [
+        "support offered (counter or chair) and an easier stance shown"
+      ],
+      "reviewed_by": "physical-therapist-safety-reviewer",
+      "review_date": "2026-12-16",
+      "viewed_by": null,
+      "viewed_date": null,
+      "status": "IN_REVIEW"
+    },
+    {
+      "id": "uU3C7_FftUU",
+      "slot": "A18-07",
+      "provider": "YOUTUBE",
+      "video_id": "uU3C7_FftUU",
+      "title": "40 Min FULL BODY Dumbbell Strength Workout | Back, Glutes, Hamstrings & Arms",
+      "creator": "TIFF x DAN",
+      "duration_min": 41.1,
+      "language": "en",
+      "suitability": {
+        "TEEN": "NOT_RECOMMENDED",
+        "A18": "RECOMMENDED",
+        "A40": "RECOMMENDED",
+        "S60": "NOT_RECOMMENDED"
+      },
+      "movement_style": "STRENGTH",
+      "impact_level": "LOW",
+      "has_jumps": "unknown",
+      "floor_work": "unknown",
+      "body_focus": [
+        "FULL",
+        "BACK"
+      ],
+      "equipment": [
+        "dumbbells"
+      ],
+      "safety_flags": [
+        "LOADED_HIP_HINGE"
+      ],
+      "safety_note": null,
+      "quality_score": 0.67,
+      "published_date": "2026-08-17",
+      "added_date": "2026-12-16",
+      "embed_allowed": "YES",
+      "banned_phrase": false,
+      "teen_screen": "EXCLUDED",
+      "teen_exclude_reason": "not screened for teens",
+      "pt_decision": "APPROVED",
+      "pt_reason": null,
+      "review_basis": "metadata_only",
+      "must_confirm_on_viewing": [
+        "hinge technique cued",
+        "floor_work"
+      ],
+      "reviewed_by": "physical-therapist-safety-reviewer",
+      "review_date": "2026-12-16",
+      "viewed_by": null,
+      "viewed_date": null,
+      "status": "IN_REVIEW"
+    },
+    {
+      "id": "UY6vVRtl1Yk",
+      "slot": "A18-05",
+      "provider": "YOUTUBE",
+      "video_id": "UY6vVRtl1Yk",
+      "title": "20 Min DUMBBELL LEG WORKOUT | Step Ups, Lunges, Squats",
+      "creator": "Caroline Girvan",
+      "duration_min": 26.1,
+      "language": "en",
+      "suitability": {
+        "TEEN": "NOT_RECOMMENDED",
+        "A18": "RECOMMENDED",
+        "A40": "RECOMMENDED",
+        "S60": "NOT_RECOMMENDED"
+      },
+      "movement_style": "STRENGTH",
+      "impact_level": "LOW",
+      "has_jumps": "unknown",
+      "floor_work": "unknown",
+      "body_focus": [
+        "LEGS"
+      ],
+      "equipment": [
+        "dumbbells",
+        "chair_or_bench",
+        "mat"
+      ],
+      "safety_flags": [
+        "BALANCE_DEMAND",
+        "SINGLE_LEG_LOAD"
+      ],
+      "safety_note": null,
+      "quality_score": 0.67,
+      "published_date": "2020-09-09",
+      "added_date": "2026-12-16",
+      "embed_allowed": "YES",
+      "banned_phrase": false,
+      "teen_screen": "EXCLUDED",
+      "teen_exclude_reason": "not screened for teens",
+      "pt_decision": "APPROVED",
+      "pt_reason": null,
+      "review_basis": "metadata_only",
+      "must_confirm_on_viewing": [
+        "step-up box or chair stable and not on a slippery floor; lower step option",
+        "floor_work"
+      ],
+      "reviewed_by": "physical-therapist-safety-reviewer",
+      "review_date": "2026-12-16",
+      "viewed_by": null,
+      "viewed_date": null,
+      "status": "IN_REVIEW"
+    },
+    {
+      "id": "uyxOhWTln_s",
+      "slot": "A18-01",
+      "provider": "YOUTUBE",
+      "video_id": "uyxOhWTln_s",
+      "title": "15 Minute High Intensity Cardio Workout (With Modifications)",
+      "creator": "Juice & Toya",
+      "duration_min": 16.7,
+      "language": "en",
+      "suitability": {
+        "TEEN": "OK_WITH_MODS",
+        "A18": "RECOMMENDED",
+        "A40": "NOT_RECOMMENDED",
+        "S60": "NOT_RECOMMENDED"
+      },
+      "movement_style": "STANDARD",
+      "impact_level": "HIGH",
+      "has_jumps": "unknown",
+      "floor_work": "unknown",
+      "body_focus": [
+        "CARDIO"
+      ],
+      "equipment": [],
+      "safety_flags": [
+        "JUMPS_PLYOMETRIC",
+        "HIGH_INTENSITY"
+      ],
+      "safety_note": null,
+      "quality_score": 0.69,
+      "published_date": "2021-01-24",
+      "added_date": "2026-12-16",
+      "embed_allowed": "YES",
+      "banned_phrase": false,
+      "teen_screen": "PASS",
+      "teen_exclude_reason": null,
+      "pt_decision": "APPROVED",
+      "pt_reason": null,
+      "review_basis": "metadata_only",
+      "must_confirm_on_viewing": [
+        "low-impact modification for every jump",
+        "landing cues",
+        "floor_work"
+      ],
+      "reviewed_by": "physical-therapist-safety-reviewer",
+      "review_date": "2026-12-16",
+      "viewed_by": null,
+      "viewed_date": null,
+      "status": "IN_REVIEW"
+    },
+    {
+      "id": "UZ3U0X5fb1Y",
+      "slot": "TEEN-07",
+      "provider": "YOUTUBE",
+      "video_id": "UZ3U0X5fb1Y",
+      "title": "20 MIN NO REPEATS Full Body HIIT Workout (With Weights)",
+      "creator": "Heather Robertson",
+      "duration_min": 19.9,
+      "language": "en",
+      "suitability": {
+        "TEEN": "NOT_RECOMMENDED",
+        "A18": "RECOMMENDED",
+        "A40": "RECOMMENDED",
+        "S60": "NOT_RECOMMENDED"
+      },
+      "movement_style": "STANDARD",
+      "impact_level": "MODERATE",
+      "has_jumps": "unknown",
+      "floor_work": "unknown",
+      "body_focus": [
+        "FULL",
+        "CARDIO"
+      ],
+      "equipment": [
+        "dumbbells"
+      ],
+      "safety_flags": [
+        "HIGH_INTENSITY",
+        "CHECK_JUMPS_PLYOMETRIC",
+        "CHECK_LOADED_HIP_HINGE",
+        "CHECK_OVERHEAD_LOAD"
+      ],
+      "safety_note": null,
+      "quality_score": 0.75,
+      "published_date": "2025-09-09",
+      "added_date": "2026-12-16",
+      "embed_allowed": "YES",
+      "banned_phrase": false,
+      "teen_screen": "EXCLUDED",
+      "teen_exclude_reason": "not screened for teens",
+      "pt_decision": "APPROVED",
+      "pt_reason": null,
+      "review_basis": "metadata_only",
+      "must_confirm_on_viewing": [
+        "no jumping while holding dumbbells",
+        "no-jump option",
+        "floor_work"
+      ],
+      "reviewed_by": "physical-therapist-safety-reviewer",
+      "review_date": "2026-12-16",
+      "viewed_by": null,
+      "viewed_date": null,
+      "status": "IN_REVIEW"
+    },
+    {
+      "id": "VulVBKeDi5A",
+      "slot": "S60-13",
+      "provider": "YOUTUBE",
+      "video_id": "VulVBKeDi5A",
+      "title": "15 min. FULL BODY SEATED STRENGTH WORKOUT!",
+      "creator": "Jenny McClendon",
+      "duration_min": 20.1,
+      "language": "en",
+      "suitability": {
+        "TEEN": "NOT_RECOMMENDED",
+        "A18": "NOT_RECOMMENDED",
+        "A40": "RECOMMENDED",
+        "S60": "OK_WITH_MODS"
+      },
+      "movement_style": "COMFORT",
+      "impact_level": "LOW",
+      "has_jumps": "unknown",
+      "floor_work": "no",
+      "body_focus": [
+        "FULL"
+      ],
+      "equipment": [
+        "chair",
+        "dumbbells_light_or_household"
+      ],
+      "safety_flags": [
+        "OVERHEAD_LOAD"
+      ],
+      "safety_note": null,
+      "quality_score": 0.69,
+      "published_date": "2022-08-12",
+      "added_date": "2026-12-16",
+      "embed_allowed": "YES",
+      "banned_phrase": false,
+      "teen_screen": "EXCLUDED",
+      "teen_exclude_reason": "not screened for teens",
+      "pt_decision": "APPROVED",
+      "pt_reason": null,
+      "review_basis": "metadata_only",
+      "must_confirm_on_viewing": [
+        "household-weight option shown",
+        "no weighted twists"
+      ],
+      "reviewed_by": "physical-therapist-safety-reviewer",
+      "review_date": "2026-12-16",
+      "viewed_by": null,
+      "viewed_date": null,
+      "status": "IN_REVIEW"
+    },
+    {
+      "id": "VX575lyjcmI",
+      "slot": "A40-09",
+      "provider": "YOUTUBE",
+      "video_id": "VX575lyjcmI",
+      "title": "Osteoporosis Safe Workout | Neutral Spine Pilates",
+      "creator": "Trifecta Pilates",
+      "duration_min": 28.2,
+      "language": "en",
+      "suitability": {
+        "TEEN": "NOT_RECOMMENDED",
+        "A18": "RECOMMENDED",
+        "A40": "RECOMMENDED",
+        "S60": "OK_WITH_MODS"
+      },
+      "movement_style": "STANDARD",
+      "impact_level": "LOW",
+      "has_jumps": "unknown",
+      "floor_work": "yes",
+      "body_focus": [
+        "CORE"
+      ],
+      "equipment": [
+        "mat"
+      ],
+      "safety_flags": [],
+      "safety_note": "The creator calls this osteoporosis-safe. We have not checked it for any health condition: if you have osteoporosis or low bone density, ask your clinician which moves suit you.",
+      "quality_score": 0.63,
+      "published_date": "2022-06-17",
+      "added_date": "2026-12-16",
+      "embed_allowed": "YES",
+      "banned_phrase": false,
+      "teen_screen": "EXCLUDED",
+      "teen_exclude_reason": "not screened for teens",
+      "pt_decision": "APPROVED_WITH_LIMITS",
+      "pt_reason": null,
+      "review_basis": "metadata_only",
+      "must_confirm_on_viewing": [
+        "truly neutral spine: no roll-ups, crunches, hundreds, roll-overs or twisting while bent (if any, add SPINAL_FLEXION_REPEATED and the listing fails its own claim: NOT_APPROVED)",
+        "safe get-down/get-up from the floor shown",
+        "claim wording (legal)"
+      ],
+      "reviewed_by": "physical-therapist-safety-reviewer",
+      "review_date": "2026-12-16",
+      "viewed_by": null,
+      "viewed_date": null,
+      "status": "IN_REVIEW"
+    },
+    {
+      "id": "w2jbtOQ_bdM",
+      "slot": "S60-09",
+      "provider": "YOUTUBE",
+      "video_id": "w2jbtOQ_bdM",
+      "title": "Increase Hip Strength: Modified Chair Squats for Seniors",
+      "creator": "Margaret Martin, Physical Therapist",
+      "duration_min": 10.4,
+      "language": "en",
+      "suitability": {
+        "TEEN": "NOT_RECOMMENDED",
+        "A18": "NOT_RECOMMENDED",
+        "A40": "RECOMMENDED",
+        "S60": "RECOMMENDED"
+      },
+      "movement_style": "COMFORT",
+      "impact_level": "LOW",
+      "has_jumps": "unknown",
+      "floor_work": "no",
+      "body_focus": [
+        "LEGS"
+      ],
+      "equipment": [
+        "chair"
+      ],
+      "safety_flags": [],
+      "safety_note": null,
+      "quality_score": 0.81,
+      "published_date": "2021-08-14",
+      "added_date": "2026-12-16",
+      "embed_allowed": "YES",
+      "banned_phrase": false,
+      "teen_screen": "EXCLUDED",
+      "teen_exclude_reason": "not screened for teens",
+      "pt_decision": "APPROVED",
+      "pt_reason": null,
+      "review_basis": "metadata_only",
+      "must_confirm_on_viewing": [
+        "stable chair against a wall; arm-assisted option shown"
+      ],
+      "reviewed_by": "physical-therapist-safety-reviewer",
+      "review_date": "2026-12-16",
+      "viewed_by": null,
+      "viewed_date": null,
+      "status": "IN_REVIEW"
+    },
+    {
+      "id": "w35fj6FhitU",
+      "slot": "A40-01",
+      "provider": "YOUTUBE",
+      "video_id": "w35fj6FhitU",
+      "title": "20 Minute STANDING Knee Friendly Lower Body Workout with Dumbbells - NO squats NO lunges workout",
+      "creator": "Audrey Koomar - Home Workouts",
+      "duration_min": 25.3,
+      "language": "en",
+      "suitability": {
+        "TEEN": "NOT_RECOMMENDED",
+        "A18": "RECOMMENDED",
+        "A40": "RECOMMENDED",
+        "S60": "OK_WITH_MODS"
+      },
+      "movement_style": "COMFORT",
+      "impact_level": "LOW",
+      "has_jumps": "unknown",
+      "floor_work": "no",
+      "body_focus": [
+        "LEGS"
+      ],
+      "equipment": [
+        "dumbbells"
+      ],
+      "safety_flags": [
+        "BALANCE_DEMAND",
+        "CHECK_LOADED_HIP_HINGE",
+        "CHECK_SINGLE_LEG_LOAD"
+      ],
+      "safety_note": "The creator calls this knee friendly; we have not checked it for any knee condition. Stop if a knee has sharp pain, swells or gives way.",
+      "quality_score": 0.58,
+      "published_date": "2023-07-17",
+      "added_date": "2026-12-16",
+      "embed_allowed": "YES",
+      "banned_phrase": false,
+      "teen_screen": "EXCLUDED",
+      "teen_exclude_reason": "not screened for teens",
+      "pt_decision": "APPROVED_WITH_LIMITS",
+      "pt_reason": null,
+      "review_basis": "metadata_only",
+      "must_confirm_on_viewing": [
+        "support offered for one-leg moves",
+        "dumbbell hinge technique cued",
+        "claim wording (legal)"
+      ],
+      "reviewed_by": "physical-therapist-safety-reviewer",
+      "review_date": "2026-12-16",
+      "viewed_by": null,
+      "viewed_date": null,
+      "status": "IN_REVIEW"
+    },
+    {
+      "id": "W4SneqcSNFM",
+      "slot": "S60-07",
+      "provider": "YOUTUBE",
+      "video_id": "W4SneqcSNFM",
+      "title": "Tai Ji Quan; Moving For Better Balance",
+      "creator": "&settle",
+      "duration_min": 19,
+      "language": "en",
+      "suitability": {
+        "TEEN": "NOT_RECOMMENDED",
+        "A18": "NOT_RECOMMENDED",
+        "A40": "RECOMMENDED",
+        "S60": "OK_WITH_MODS"
+      },
+      "movement_style": "COMFORT",
+      "impact_level": "LOW",
+      "has_jumps": "unknown",
+      "floor_work": "no",
+      "body_focus": [
+        "BALANCE"
+      ],
+      "equipment": [],
+      "safety_flags": [
+        "BALANCE_DEMAND"
+      ],
+      "safety_note": null,
+      "quality_score": 0.75,
+      "published_date": "2021-03-31",
+      "added_date": "2026-12-16",
+      "embed_allowed": "YES",
+      "banned_phrase": false,
+      "teen_screen": "EXCLUDED",
+      "teen_exclude_reason": "not screened for teens",
+      "pt_decision": "APPROVED",
+      "pt_reason": null,
+      "review_basis": "metadata_only",
+      "must_confirm_on_viewing": [
+        "support offered",
+        "instructor credentials (TJQMBB-trained?)",
+        "class recording audible and visible enough to follow safely"
+      ],
+      "reviewed_by": "physical-therapist-safety-reviewer",
+      "review_date": "2026-12-16",
+      "viewed_by": null,
+      "viewed_date": null,
+      "status": "IN_REVIEW"
+    },
+    {
+      "id": "wcZDEmP2Ruo",
+      "slot": "S60-08",
+      "provider": "YOUTUBE",
+      "video_id": "wcZDEmP2Ruo",
+      "title": "Most Balance Exercises DON’T WORK! What to Do Instead (50+)",
+      "creator": "Will Harlow – Over-Fifties Specialist Physio",
+      "duration_min": 6,
+      "language": "en",
+      "suitability": {
+        "TEEN": "NOT_RECOMMENDED",
+        "A18": "NOT_RECOMMENDED",
+        "A40": "RECOMMENDED",
+        "S60": "OK_WITH_MODS"
+      },
+      "movement_style": "COMFORT",
+      "impact_level": "LOW",
+      "has_jumps": "unknown",
+      "floor_work": "unknown",
+      "body_focus": [
+        "BALANCE"
+      ],
+      "equipment": [],
+      "safety_flags": [
+        "BALANCE_DEMAND"
+      ],
+      "safety_note": null,
+      "quality_score": 0.75,
+      "published_date": "2024-11-25",
+      "added_date": "2026-12-16",
+      "embed_allowed": "YES",
+      "banned_phrase": false,
+      "teen_screen": "EXCLUDED",
+      "teen_exclude_reason": "not screened for teens",
+      "pt_decision": "APPROVED",
+      "pt_reason": null,
+      "review_basis": "metadata_only",
+      "must_confirm_on_viewing": [
+        "follow-along or explainer (format)",
+        "floor_work",
+        "support offered"
+      ],
+      "reviewed_by": "physical-therapist-safety-reviewer",
+      "review_date": "2026-12-16",
+      "viewed_by": null,
+      "viewed_date": null,
+      "status": "IN_REVIEW"
+    },
+    {
+      "id": "WltkvVB_lfM",
+      "slot": "A18-10",
+      "provider": "YOUTUBE",
+      "video_id": "WltkvVB_lfM",
+      "title": "Power And Balance | 30-Minute Yoga Practice",
+      "creator": "Yoga With Adriene",
+      "duration_min": 29.8,
+      "language": "en",
+      "suitability": {
+        "TEEN": "RECOMMENDED",
+        "A18": "RECOMMENDED",
+        "A40": "RECOMMENDED",
+        "S60": "NOT_RECOMMENDED"
+      },
+      "movement_style": "STANDARD",
+      "impact_level": "LOW",
+      "has_jumps": "unknown",
+      "floor_work": "yes",
+      "body_focus": [
+        "MOBILITY",
+        "BALANCE"
+      ],
+      "equipment": [
+        "mat"
+      ],
+      "safety_flags": [
+        "BALANCE_DEMAND",
+        "WRIST_LOAD",
+        "CHECK_INVERSION"
+      ],
+      "safety_note": null,
+      "quality_score": 0.83,
+      "published_date": "2024-07-01",
+      "added_date": "2026-12-16",
+      "embed_allowed": "YES",
+      "banned_phrase": false,
+      "teen_screen": "PASS",
+      "teen_exclude_reason": null,
+      "pt_decision": "APPROVED",
+      "pt_reason": null,
+      "review_basis": "metadata_only",
+      "must_confirm_on_viewing": [
+        "easier option for arm balances",
+        "no headstand"
+      ],
+      "reviewed_by": "physical-therapist-safety-reviewer",
+      "review_date": "2026-12-16",
+      "viewed_by": null,
+      "viewed_date": null,
+      "status": "IN_REVIEW"
+    },
+    {
+      "id": "x5PAjQrG_UM",
+      "slot": "A40-07",
+      "provider": "YOUTUBE",
+      "video_id": "x5PAjQrG_UM",
+      "title": "20-Min Dumbbell Workout To Build Stronger Leg Muscles!",
+      "creator": "Midas Movement",
+      "duration_min": 23.5,
+      "language": "en",
+      "suitability": {
+        "TEEN": "NOT_RECOMMENDED",
+        "A18": "RECOMMENDED",
+        "A40": "RECOMMENDED",
+        "S60": "NOT_RECOMMENDED"
+      },
+      "movement_style": "STRENGTH",
+      "impact_level": "LOW",
+      "has_jumps": "unknown",
+      "floor_work": "no",
+      "body_focus": [
+        "LEGS"
+      ],
+      "equipment": [
+        "dumbbells"
+      ],
+      "safety_flags": [
+        "CHECK_LOADED_HIP_HINGE"
+      ],
+      "safety_note": null,
+      "quality_score": 0.67,
+      "published_date": "2025-06-02",
+      "added_date": "2026-12-16",
+      "embed_allowed": "YES",
+      "banned_phrase": false,
+      "teen_screen": "EXCLUDED",
+      "teen_exclude_reason": "not screened for teens",
+      "pt_decision": "APPROVED",
+      "pt_reason": null,
+      "review_basis": "metadata_only",
+      "must_confirm_on_viewing": [],
+      "reviewed_by": "physical-therapist-safety-reviewer",
+      "review_date": "2026-12-16",
+      "viewed_by": null,
+      "viewed_date": null,
+      "status": "IN_REVIEW"
+    },
+    {
+      "id": "X5YyunLZzBc",
+      "slot": "TEEN-04",
+      "provider": "YOUTUBE",
+      "video_id": "X5YyunLZzBc",
+      "title": "FIFA 11+ Injury Prevention Program (Plus FREE Handouts)",
+      "creator": "E3 Rehab",
+      "duration_min": 11.6,
+      "language": "en",
+      "suitability": {
+        "TEEN": "OK_WITH_MODS",
+        "A18": "RECOMMENDED",
+        "A40": "NOT_RECOMMENDED",
+        "S60": "NOT_RECOMMENDED"
+      },
+      "movement_style": "STANDARD",
+      "impact_level": "MODERATE",
+      "has_jumps": "unknown",
+      "floor_work": "yes",
+      "body_focus": [
+        "CARDIO",
+        "LEGS",
+        "BALANCE"
+      ],
+      "equipment": [],
+      "safety_flags": [
+        "JUMPS_PLYOMETRIC",
+        "NORDIC_HAMSTRING",
+        "BALANCE_DEMAND",
+        "SINGLE_LEG_LOAD"
+      ],
+      "safety_note": "Start with the easiest level of each exercise. Nordic curls are hard: lower only as far as you can control, catch yourself with your hands, and have a partner hold your ankles.",
+      "quality_score": 0.75,
+      "published_date": "2020-11-19",
+      "added_date": "2026-12-16",
+      "embed_allowed": "YES",
+      "banned_phrase": false,
+      "teen_screen": "PASS",
+      "teen_exclude_reason": null,
+      "pt_decision": "APPROVED_WITH_LIMITS",
+      "pt_reason": null,
+      "review_basis": "metadata_only",
+      "must_confirm_on_viewing": [
+        "level 1 progressions shown, not only level 3",
+        "Nordic: partner-held ankles (not a loose piece of furniture), gradual range, regression shown",
+        "landing cues",
+        "plank holds 60 s or less"
+      ],
+      "reviewed_by": "physical-therapist-safety-reviewer",
+      "review_date": "2026-12-16",
+      "viewed_by": null,
+      "viewed_date": null,
+      "status": "IN_REVIEW"
+    },
+    {
+      "id": "XnkZkRkRysg",
+      "slot": "A40-06",
+      "provider": "YOUTUBE",
+      "video_id": "XnkZkRkRysg",
+      "title": "30 Minute Full Body Dumbbell Workout and Mobility!",
+      "creator": "Sydney Cummings Houdyshell",
+      "duration_min": 31.8,
+      "language": "en",
+      "suitability": {
+        "TEEN": "NOT_RECOMMENDED",
+        "A18": "RECOMMENDED",
+        "A40": "RECOMMENDED",
+        "S60": "NOT_RECOMMENDED"
+      },
+      "movement_style": "STRENGTH",
+      "impact_level": "LOW",
+      "has_jumps": "unknown",
+      "floor_work": "unknown",
+      "body_focus": [
+        "FULL",
+        "MOBILITY"
+      ],
+      "equipment": [
+        "dumbbells"
+      ],
+      "safety_flags": [
+        "CHECK_LOADED_HIP_HINGE",
+        "CHECK_OVERHEAD_LOAD"
+      ],
+      "safety_note": null,
+      "quality_score": 0.67,
+      "published_date": "2026-11-14",
+      "added_date": "2026-12-16",
+      "embed_allowed": "YES",
+      "banned_phrase": false,
+      "teen_screen": "EXCLUDED",
+      "teen_exclude_reason": "not screened for teens",
+      "pt_decision": "APPROVED",
+      "pt_reason": null,
+      "review_basis": "metadata_only",
+      "must_confirm_on_viewing": [
+        "floor_work"
+      ],
+      "reviewed_by": "physical-therapist-safety-reviewer",
+      "review_date": "2026-12-16",
+      "viewed_by": null,
+      "viewed_date": null,
+      "status": "IN_REVIEW"
+    },
+    {
+      "id": "XVQd3CBwbiM",
+      "slot": "A40-06",
+      "provider": "YOUTUBE",
+      "video_id": "XVQd3CBwbiM",
+      "title": "30 Minute Full Body Dumbbell Workout NO REPEAT + NO JUMPING",
+      "creator": "Dan the HIIT Man",
+      "duration_min": 30.5,
+      "language": "en",
+      "suitability": {
+        "TEEN": "NOT_RECOMMENDED",
+        "A18": "RECOMMENDED",
+        "A40": "RECOMMENDED",
+        "S60": "NOT_RECOMMENDED"
+      },
+      "movement_style": "STANDARD",
+      "impact_level": "LOW",
+      "has_jumps": "unknown",
+      "floor_work": "unknown",
+      "body_focus": [
+        "FULL"
+      ],
+      "equipment": [
+        "dumbbells"
+      ],
+      "safety_flags": [
+        "CHECK_LOADED_HIP_HINGE",
+        "CHECK_OVERHEAD_LOAD"
+      ],
+      "safety_note": null,
+      "quality_score": 0.67,
+      "published_date": "2025-08-26",
+      "added_date": "2026-12-16",
+      "embed_allowed": "YES",
+      "banned_phrase": false,
+      "teen_screen": "EXCLUDED",
+      "teen_exclude_reason": "not screened for teens",
+      "pt_decision": "APPROVED",
+      "pt_reason": null,
+      "review_basis": "metadata_only",
+      "must_confirm_on_viewing": [
+        "floor_work"
+      ],
+      "reviewed_by": "physical-therapist-safety-reviewer",
+      "review_date": "2026-12-16",
+      "viewed_by": null,
+      "viewed_date": null,
+      "status": "IN_REVIEW"
+    },
+    {
+      "id": "XzLMr7qz6UE",
+      "slot": "TEEN-07",
+      "provider": "YOUTUBE",
+      "video_id": "XzLMr7qz6UE",
+      "title": "15 min LOW IMPACT HIIT WORKOUT | Full Body | No Jumping | No Repeats",
+      "creator": "fitbymik",
+      "duration_min": 15.7,
+      "language": "en",
+      "suitability": {
+        "TEEN": "NOT_RECOMMENDED",
+        "A18": "RECOMMENDED",
+        "A40": "RECOMMENDED",
+        "S60": "NOT_RECOMMENDED"
+      },
+      "movement_style": "COMFORT",
+      "impact_level": "LOW",
+      "has_jumps": "unknown",
+      "floor_work": "unknown",
+      "body_focus": [
+        "CARDIO",
+        "FULL"
+      ],
+      "equipment": [
+        "mat_optional"
+      ],
+      "safety_flags": [
+        "HIGH_INTENSITY"
+      ],
+      "safety_note": null,
+      "quality_score": 0.58,
+      "published_date": "2022-03-02",
+      "added_date": "2026-12-16",
+      "embed_allowed": "YES",
+      "banned_phrase": false,
+      "teen_screen": "EXCLUDED",
+      "teen_exclude_reason": "Not tagged TEEN by the curator; screened because they asked. The description has an affiliate link to a brand that also sells supplements, which is an EXCLUDE under sourcing-plan 2.3 / M-012. Adults only.",
+      "pt_decision": "APPROVED",
+      "pt_reason": null,
+      "review_basis": "metadata_only",
+      "must_confirm_on_viewing": [
+        "easier option per interval",
+        "floor_work"
+      ],
+      "reviewed_by": "physical-therapist-safety-reviewer",
+      "review_date": "2026-12-16",
+      "viewed_by": null,
+      "viewed_date": null,
+      "status": "IN_REVIEW"
+    },
+    {
+      "id": "z4uaQIfNNZw",
+      "slot": "S60-10",
+      "provider": "YOUTUBE",
+      "video_id": "z4uaQIfNNZw",
+      "title": "10-Minute Seated Leg Workout (With a Chair for Beginners and Seniors)",
+      "creator": "Vive Health",
+      "duration_min": 10.5,
+      "language": "en",
+      "suitability": {
+        "TEEN": "NOT_RECOMMENDED",
+        "A18": "NOT_RECOMMENDED",
+        "A40": "RECOMMENDED",
+        "S60": "RECOMMENDED"
+      },
+      "movement_style": "COMFORT",
+      "impact_level": "LOW",
+      "has_jumps": "unknown",
+      "floor_work": "no",
+      "body_focus": [
+        "LEGS"
+      ],
+      "equipment": [
+        "chair"
+      ],
+      "safety_flags": [],
+      "safety_note": null,
+      "quality_score": 0.67,
+      "published_date": "2022-04-15",
+      "added_date": "2026-12-16",
+      "embed_allowed": "YES",
+      "banned_phrase": false,
+      "teen_screen": "EXCLUDED",
+      "teen_exclude_reason": "not screened for teens",
+      "pt_decision": "APPROVED",
+      "pt_reason": null,
+      "review_basis": "metadata_only",
+      "must_confirm_on_viewing": [
+        "product placement does not imply equipment is required"
+      ],
+      "reviewed_by": "physical-therapist-safety-reviewer",
+      "review_date": "2026-12-16",
+      "viewed_by": null,
+      "viewed_date": null,
+      "status": "IN_REVIEW"
+    },
+    {
+      "id": "zEfbLtJErJc",
+      "slot": "S60-07",
+      "provider": "YOUTUBE",
+      "video_id": "zEfbLtJErJc",
+      "title": "Tai Chi Walking to Improve Balance & Prevent Falls | Seniors 50+",
+      "creator": "Yes2Next",
+      "duration_min": 28.1,
+      "language": "en",
+      "suitability": {
+        "TEEN": "NOT_RECOMMENDED",
+        "A18": "NOT_RECOMMENDED",
+        "A40": "RECOMMENDED",
+        "S60": "OK_WITH_MODS"
+      },
+      "movement_style": "COMFORT",
+      "impact_level": "LOW",
+      "has_jumps": "unknown",
+      "floor_work": "no",
+      "body_focus": [
+        "BALANCE"
+      ],
+      "equipment": [],
+      "safety_flags": [
+        "BALANCE_DEMAND",
+        "BACKWARD_WALKING"
+      ],
+      "safety_note": null,
+      "quality_score": 0.67,
+      "published_date": "2026-06-16",
+      "added_date": "2026-12-16",
+      "embed_allowed": "YES",
+      "banned_phrase": false,
+      "teen_screen": "EXCLUDED",
+      "teen_exclude_reason": "not screened for teens",
+      "pt_decision": "APPROVED",
+      "pt_reason": null,
+      "review_basis": "metadata_only",
+      "must_confirm_on_viewing": [
+        "backward steps slow, near a wall or counter",
+        "rest breaks offered across 28 min"
+      ],
+      "reviewed_by": "physical-therapist-safety-reviewer",
+      "review_date": "2026-12-16",
+      "viewed_by": null,
+      "viewed_date": null,
+      "status": "IN_REVIEW"
+    },
+    {
+      "id": "zkU6Ok44_CI",
+      "slot": "UP-02",
+      "provider": "YOUTUBE",
+      "video_id": "zkU6Ok44_CI",
+      "title": "You CAN do pushups, my friend! (2022 Version)",
+      "creator": "Hybrid Calisthenics",
+      "duration_min": 10.7,
+      "language": "en",
+      "suitability": {
+        "TEEN": "RECOMMENDED",
+        "A18": "RECOMMENDED",
+        "A40": "RECOMMENDED",
+        "S60": "OK_WITH_MODS"
+      },
+      "movement_style": "STRENGTH",
+      "impact_level": "LOW",
+      "has_jumps": "unknown",
+      "floor_work": "yes",
+      "body_focus": [
+        "UPPER"
+      ],
+      "equipment": [
+        "wall"
+      ],
+      "safety_flags": [
+        "WRIST_LOAD"
+      ],
+      "safety_note": null,
+      "quality_score": 0.83,
+      "published_date": "2022-05-25",
+      "added_date": "2026-12-16",
+      "embed_allowed": "YES",
+      "banned_phrase": false,
+      "teen_screen": "PASS",
+      "teen_exclude_reason": null,
+      "pt_decision": "APPROVED",
+      "pt_reason": null,
+      "review_basis": "metadata_only",
+      "must_confirm_on_viewing": [
+        "wall level shown first (S60 should stay on wall or counter levels)",
+        "floor levels optional"
+      ],
+      "reviewed_by": "physical-therapist-safety-reviewer",
+      "review_date": "2026-12-16",
+      "viewed_by": null,
+      "viewed_date": null,
+      "status": "IN_REVIEW"
+    },
+    {
+      "id": "ZNZXBDdJWns",
+      "slot": "S60-10",
+      "provider": "YOUTUBE",
+      "video_id": "ZNZXBDdJWns",
+      "title": "Transform Weak Knees: 5 Chair Exercises for Seniors",
+      "creator": "Yes2Next",
+      "duration_min": 12.5,
+      "language": "en",
+      "suitability": {
+        "TEEN": "NOT_RECOMMENDED",
+        "A18": "NOT_RECOMMENDED",
+        "A40": "RECOMMENDED",
+        "S60": "RECOMMENDED"
+      },
+      "movement_style": "COMFORT",
+      "impact_level": "LOW",
+      "has_jumps": "unknown",
+      "floor_work": "no",
+      "body_focus": [
+        "LEGS"
+      ],
+      "equipment": [
+        "chair",
+        "resistance_band"
+      ],
+      "safety_flags": [],
+      "safety_note": "The creator says this helps knee pain. This is general exercise, not treatment. Stop and see a clinician if a knee swells, locks, gives way or has sharp pain.",
+      "quality_score": 0.58,
+      "published_date": "2024-02-20",
+      "added_date": "2026-12-16",
+      "embed_allowed": "YES",
+      "banned_phrase": false,
+      "teen_screen": "EXCLUDED",
+      "teen_exclude_reason": "not screened for teens",
+      "pt_decision": "APPROVED_WITH_LIMITS",
+      "pt_reason": null,
+      "review_basis": "metadata_only",
+      "must_confirm_on_viewing": [
+        "band anchored safely (not around a door that can open)",
+        "spoken claims stay general (legal)"
+      ],
+      "reviewed_by": "physical-therapist-safety-reviewer",
+      "review_date": "2026-12-16",
+      "viewed_by": null,
+      "viewed_date": null,
+      "status": "IN_REVIEW"
+    },
+    {
+      "id": "ZwJ9pGxJKGc",
+      "slot": "A18-11",
+      "provider": "YOUTUBE",
+      "video_id": "ZwJ9pGxJKGc",
+      "title": "Wheelchair Yoga For Beginners",
+      "creator": "Adapt To Perform",
+      "duration_min": 15.7,
+      "language": "en",
+      "suitability": {
+        "TEEN": "NOT_RECOMMENDED",
+        "A18": "RECOMMENDED",
+        "A40": "RECOMMENDED",
+        "S60": "NOT_RECOMMENDED"
+      },
+      "movement_style": "COMFORT",
+      "impact_level": "LOW",
+      "has_jumps": "unknown",
+      "floor_work": "no",
+      "body_focus": [
+        "MOBILITY"
+      ],
+      "equipment": [
+        "wheelchair_or_chair"
+      ],
+      "safety_flags": [],
+      "safety_note": null,
+      "quality_score": 0.75,
+      "published_date": "2018-09-18",
+      "added_date": "2026-12-16",
+      "embed_allowed": "YES",
+      "banned_phrase": false,
+      "teen_screen": "EXCLUDED",
+      "teen_exclude_reason": "not screened for teens",
+      "pt_decision": "APPROVED",
+      "pt_reason": null,
+      "review_basis": "metadata_only",
+      "must_confirm_on_viewing": [
+        "wheelchair brakes on cue",
+        "credentials"
+      ],
+      "reviewed_by": "physical-therapist-safety-reviewer",
+      "review_date": "2026-12-16",
+      "viewed_by": null,
+      "viewed_date": null,
+      "status": "IN_REVIEW"
+    },
+    {
+      "id": "ZZI__bqlBkQ",
+      "slot": "A40-07",
+      "provider": "YOUTUBE",
+      "video_id": "ZZI__bqlBkQ",
+      "title": "20 Minute Dumbbell Leg Workout at Home - Squats, RDLs | Caroline Girvan",
+      "creator": "Caroline Girvan",
+      "duration_min": 26.4,
+      "language": "en",
+      "suitability": {
+        "TEEN": "NOT_RECOMMENDED",
+        "A18": "RECOMMENDED",
+        "A40": "RECOMMENDED",
+        "S60": "NOT_RECOMMENDED"
+      },
+      "movement_style": "STRENGTH",
+      "impact_level": "LOW",
+      "has_jumps": "unknown",
+      "floor_work": "no",
+      "body_focus": [
+        "LEGS"
+      ],
+      "equipment": [
+        "dumbbells"
+      ],
+      "safety_flags": [
+        "LOADED_HIP_HINGE",
+        "CHECK_DEEP_KNEE_FLEXION"
+      ],
+      "safety_note": null,
+      "quality_score": 0.58,
+      "published_date": "2021-12-07",
+      "added_date": "2026-12-16",
+      "embed_allowed": "YES",
+      "banned_phrase": false,
+      "teen_screen": "EXCLUDED",
+      "teen_exclude_reason": "not screened for teens",
+      "pt_decision": "APPROVED",
+      "pt_reason": null,
+      "review_basis": "metadata_only",
+      "must_confirm_on_viewing": [
+        "RDL and goblet squat technique cued; load choice cued"
+      ],
+      "reviewed_by": "physical-therapist-safety-reviewer",
+      "review_date": "2026-12-16",
+      "viewed_by": null,
+      "viewed_date": null,
+      "status": "IN_REVIEW"
+    }
+  ]
+}
