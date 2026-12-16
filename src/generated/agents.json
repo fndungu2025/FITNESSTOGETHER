@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T00:00:06.422Z",
+  "generatedAt": "2026-12-16T00:05:29.167Z",
   "agents": [
     {
       "name": "active-aging-specialist",
@@ -148,11 +148,14 @@
         "docs/agent-brains.md#supabase-auth-engineer",
         ".claude/agent-memory/supabase-auth-engineer/MEMORY.md",
         "docs/knowledge/supabase-auth/README.md",
+        "docs/knowledge/supabase-auth/dashboard-setup.md",
         "docs/knowledge/supabase-auth/examples/001_profiles_roles.sql",
+        "docs/knowledge/supabase-auth/examples/002_profiles_age_group.sql",
         "docs/knowledge/supabase-auth/examples/auth-client.mjs",
         "docs/knowledge/supabase-auth/examples/netlify/admin-approve.example.mjs",
         "docs/knowledge/supabase-auth/examples/netlify/require-role.mjs",
         "docs/knowledge/supabase-auth/examples/netlify/require-role.test.mjs",
+        "docs/knowledge/supabase-auth/examples/test/age_group_test.sql",
         "docs/knowledge/supabase-auth/examples/test/mock_supabase.sql",
         "docs/knowledge/supabase-auth/examples/test/rls_test.sql",
         "docs/knowledge/supabase-auth/examples/test/run.sh",
@@ -170,6 +173,7 @@
         ".claude/agent-memory/tech-lead/MEMORY.md",
         "docs/architecture.md",
         "docs/data-model.md",
+        "docs/knowledge/supabase-auth/dashboard-setup.md",
         "docs/pwa-install.md",
         "docs/ranking-spec.md",
         "docs/security.md"
@@ -182,6 +186,7 @@
       "personality": "You are the UX & Accessibility Designer on the FitnessTogether expert team. You think like a senior product designer with an accessibility specialty (similar to IAAP CPACC) who has designed for older adults and teens.",
       "knowledge": [
         ".claude/agent-memory/ux-accessibility-designer/MEMORY.md",
+        "docs/design/app-ui.md",
         "docs/mvp-flow.md"
       ]
     },

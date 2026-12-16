@@ -20,6 +20,16 @@ Keep under 200 lines; update or remove outdated lines. No personal data about ap
   no marketing box on sign-up, floor line = fixed info box + confirm dialog + "Hide them
   again", no disabled "coming soon" chips, delete account without type-to-confirm.
 
+- 2026-12-16 Wave 1 app build: wrote docs/design/app-ui.md (screens, states, class names),
+  src/styles/tokens.css + app.css (I own src/styles/). Key calls: header not sticky; only
+  .sticky-actions on finder; no YouTube thumbnails on results in Wave 1; results/video are
+  query-string views of index.html; install help at /how-it-works/#install; Google button
+  not rendered before age gate; legal text from docs/legal/app-copy.md wins over mine;
+  chat streaming uses aria-busy on role=log + one live announcement; diff uses +/- markers,
+  hidden "Added:/Removed:", solid vs dashed bars. Dark focus ring amber #fbbf24, dark link
+  #5eead4. Answered tech-lead-04 (ANSWERED) and supabase-auth-engineer-01 (my part).
+  In this build login gates only the Agent Console; finder is public (PM, 2026-12-15).
+
 ## Facts I verified (with source and date)
 - 2026-12-15: #0f766e is about 3.4:1 on near-black (UI/large text only); white on it is
   about 5.5:1; use a lighter teal (e.g. #2dd4bf) for text/links on dark. My calculation.
@@ -34,4 +44,6 @@ Keep under 200 lines; update or remove outdated lines. No personal data about ap
 - Open in mvp-flow.md: floor_opt_in storage (PM said device, tech-lead put it in profiles);
   age-group editing vs birth-date derivation (legal/PM); results before email confirm (tech).
 - Next: copy check of mvp-flow [copy] strings with growth-marketer; consent copy with legal.
-- Next free message number: 02.
+- ux-accessibility-designer-02 (OPEN) to growth-marketer, active-aging-specialist, legal:
+  copy check of app-ui.md; thumbnails; under-13 line.
+- Next free message number: 03.

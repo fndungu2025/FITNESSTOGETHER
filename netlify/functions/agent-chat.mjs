@@ -34,6 +34,9 @@ const MAX_CONVERSATION_CHARS = 120_000;
 const MAX_ROUNDS = 6;          // tool round trips per request (read_file, pause_turn)
 const MAX_TOKENS = 16_000;
 const READ_FILE_CAP = 60_000;  // characters of one file returned to the model
+// Netlify documents 60 s for streamed functions; users report cut-offs at 30 s. Do not start
+// another model round after this many ms; the browser treats a stream without "done" as cut off.
+const ROUND_START_BUDGET_MS = 25_000;
 
 const TEAM_PROTOCOL_SUMMARY = `FitnessTogether team rules (summary of .claude/team/PROTOCOL.md):
 - Answer from your own specialty; label anything outside your lane and name the teammate who owns it.
@@ -175,8 +178,13 @@ export async function handleChat(request, {
       send({ type: 'start', agent: agent.name, model: agent.model });
       let lastStop = null;
       let servedModel = agent.model;
+      const startedAt = Date.now();
       try {
         for (let round = 0; round < MAX_ROUNDS; round++) {
+          if (round > 0 && Date.now() - startedAt > ROUND_START_BUDGET_MS) {
+            send({ type: 'notice', message: 'The agent needs more time. Send "continue" to let it carry on.' });
+            break;
+          }
           const s = anthropic.beta.messages.stream({
             model: agent.model,
             max_tokens: MAX_TOKENS,

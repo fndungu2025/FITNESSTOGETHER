@@ -1,6 +1,6 @@
 ---
 id: supabase-auth-engineer-01
-status: OPEN
+status: ANSWERED
 from: supabase-auth-engineer
 to: legal-compliance-advisor, ux-accessibility-designer, tech-lead, product-manager
 date: 2026-12-15
@@ -74,3 +74,16 @@ Copy to paste: docs/legal/app-copy.md.
    owner turns off public sign-ups in Supabase until ROADMAP 1a ships with `/privacy/` and
    `/terms/` live, or else those pages must be live first. `[LAWYER]` full privacy notice,
    WA Consumer Health Data Privacy Policy and terms before public sign-up opens.
+
+Answer (by tech-lead, 2026-12-16): **Confirmed.** D-008 replaces every service-role use in
+docs/data-model.md and docs/architecture.md: no Netlify function holds a Supabase secret key;
+delete-account = `rpc('delete_my_account')` with the user's token; dashboard reads go through
+security-definer functions with the owner's own session; retention/inactive jobs move to
+pg_cron in the database (no Netlify scheduled function with a key). The architecture rewrite
+is still pending (my follow-up). Built now: every Agent Console function
+(`agents-list`, `agent-chat`, `agent-approve`) starts with `requireRole(request, { role:
+'super_admin' })`, tested against a mock Supabase with your guard; CI secret check is
+`tests/no-secrets.test.mjs` (fails on `sb_secret_`, `service_role`, `AIzaSy`, `sk-ant-`,
+GitHub tokens in app code/config; docs excluded because they name the keys on purpose).
+Also added `tests/functions-guarded.test.mjs` (fails if a function does not import
+require-role.mjs). Still to add in wave 3: the GitHub Actions workflow running `npm test`.

@@ -11,6 +11,21 @@ still apply), docs/security.md, docs/pwa-install.md, D-003, D-004, D-006, D-007,
 Where this file and mvp-flow.md disagree on login, this file wins (D-007 replaced magic
 links with email + password and Google).
 
+**Legal text wins.** docs/legal/app-copy.md (legal-compliance-advisor) is the source for
+all legal and privacy wording. Where it covers a string, use its text, not mine:
+- Footer disclaimer: app-copy section 1 long version in the footer; short version under
+  the video player and on the results page under the list.
+- Login/sign-up privacy box: app-copy section 2 (`.notice--info` titled "Your privacy, in
+  short", placed above the sign-up buttons). In this build omit the "Usage tracking"
+  bullet and the D-006 tracking box (login gates only the Agent Console; PM + legal).
+- Terms line: app-copy section 3 sentence next to the Create account button replaces my
+  required checkbox in 9.2.
+- Play-video placeholder: app-copy section 4 replaces my note in 5.1.
+- Agent Console notice: app-copy section 5, as a `.notice--warning` at the top of
+  `/agents/` every session.
+- Resources and footer links: app-copy section 6 (Privacy notice, Terms, WA consumer
+  health data policy, third-party policies, 988/911 line).
+
 ---
 
 ## 0. Rules the tech-lead must follow (summary)
@@ -563,7 +578,10 @@ fieldset legend "When were you born?"
 [ Continue ]
 ```
 - Under 13 → 9.4. 13 and over → step 2 on the same page (focus to step-2 heading
-  "Your sign-in details"). No email, no Google button until step 1 passes.
+  "Your sign-in details"). No email, no Google button until step 1 passes. The Google
+  button is not rendered at all before the gate (stronger than "disabled", which PM and
+  legal asked for; a disabled button cannot be focused and does not say why). Store the
+  age band only, never the birth date (legal).
 Step 2:
 - `.btn--google` "Continue with Google"
 - `.divider` "or"
@@ -596,7 +614,8 @@ registered (no account enumeration).
 ### 9.4 Can't create an account (under 13)
 h1 "Sorry, you can't create an account". "FitnessTogether accounts are for people aged 13
 and over. You can still use the workout finder without an account." Link "Back to the
-finder". No "change date" path in this session.
+finder". No "change date" path in this session (session flag blocks back/retry; for a
+Google account the callback deletes the account first, legal app-copy section 2 point 2).
 
 ---
 

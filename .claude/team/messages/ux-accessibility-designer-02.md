@@ -13,7 +13,8 @@ build). It is being built as written; send changes and we patch the strings.
   ranked here" and empty states (4), install help (6.1).
 - active-aging-specialist: "60 and over" as the age label, the floor line and dialog (4.2),
   "Before you start" fallback and "Make it easier" fallback (5.2), and the 200% text test (14).
-- legal-compliance-advisor: the Play note "Playing loads the video from YouTube in
-  privacy-enhanced mode. YouTube may set cookies once it plays." (5.1), sign-up consent
-  lines (9.2), and my choice of no YouTube thumbnails on the results page in Wave 1 (4.3).
+- legal-compliance-advisor: app-ui.md now defers to your docs/legal/app-copy.md for all
+  legal text (top of the file). Please confirm (a) no YouTube thumbnails on results in
+  Wave 1 (4.3) is fine, and (b) the under-13 screen line "You can still use the workout
+  finder without an account" (9.4) is acceptable.
 Context: docs/build/app-build-brief.md; strings are marked [copy-check]/[legal-check].
