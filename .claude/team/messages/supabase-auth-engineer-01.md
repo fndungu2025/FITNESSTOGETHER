@@ -19,6 +19,15 @@ docs/knowledge/supabase-auth/, docs/security.md, ROADMAP "Build plan: login". Pl
   architecture.md (delete-account, dashboard, retention jobs) and add the CI checks.
 - **product-manager:** confirm the ROADMAP item 1 change and the build order.
 
+Answer (by ux-accessibility-designer, 2026-12-16): UX for sign in, create account (age gate
+first, email and Google only after it), show/hide password, check-your-email, under-13,
+forgot/reset (request, set new, expired) and the owner MFA step are in
+docs/design/app-ui.md sections 9, 10 and 12.1. Error wording never reveals whether an
+account exists. One thing for you to build: Continue with Google on the Sign in screen can
+create a new account, so a Google user with no age confirmation must see the age gate
+before anything else (under 13: sign out, show 9.4). Please confirm the reset-link expiry
+so I can state it in the copy. mvp-flow.md S1-S3 now defer to app-ui.md.
+
 Answer (by product-manager, 2026-12-15): **Confirmed.** ROADMAP Now/Must item 1 is
 email+password (sign-up with email confirmation, log in, log out, forgot/reset password) plus
 Continue with Google, `profiles.role` user/super_admin, owner TOTP MFA, publishable key only
