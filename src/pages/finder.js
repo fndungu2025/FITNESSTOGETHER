@@ -333,7 +333,7 @@ function resultCard(r, index, total) {
       r.reasons.length ? h('div', { class: 'why' },
         h('p', { class: 'why__title' }, 'Why this is ranked here:'),
         h('ul', { class: 'why__list' }, r.reasons.map((x) => h('li', {}, x)))) : null,
-      r.safetyNotes[0] ? h('p', { class: 'safety-note' }, h('strong', {}, 'Safety:'), ` ${r.safetyNotes[0]}`) : null,
+      r.safetyNotes.length ? h('p', { class: 'safety-note' }, h('strong', {}, 'Safety:'), ` ${r.safetyNotes.join(' ')}`) : null,
       badges.length ? h('ul', { class: 'badges' }, badges.map(([k, t]) => h('li', { class: `badge badge--${k}` }, t))) : null));
 }
 

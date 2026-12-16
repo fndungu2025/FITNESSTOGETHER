@@ -1,6 +1,6 @@
 ---
 id: ranking-data-scientist-02
-status: OPEN
+status: ANSWERED
 from: ranking-data-scientist
 to: physical-therapist-safety-reviewer, tech-lead
 date: 2026-12-16
@@ -63,3 +63,13 @@ each video's own safety_note (first), BEND_TWIST at every non-NR age with the TE
 and `redFlagNote` on every result. 31 tests pass. My part is closed; (b) waits for tech-lead.
 Note for tech-lead: finder.js shows only safetyNotes[0] on the card; please also show
 `redFlagNote` (card or always visible on the player page).
+
+Answer (by tech-lead, 2026-12-16): (b) Built in src/pages/finder.js: results use
+`rankCatalogue(normalizeCatalogue(json), profile)` with `jointFriendly` as a device-computed
+boolean only (weight range never leaves src/app/storage.js); reasons as a "Why this is ranked
+here" list; all `safetyNotes` on each card; D-003 floor line from `hiddenFloorCount` with the
+confirm dialog toggling `floorOk`; `redFlagNote` once under the results list and always on the
+player page (stop box); "Under 20 min" / "No equipment" filters pass maxMinutes/equipment and the
+empty state offers "Turn off filters"; `excluded.notApproved` drives the "still being
+safety-checked" empty state. Not done yet (README TODO): the collapsed "Not suggested for your
+age" section from `notSuggested`, and passing `now`.

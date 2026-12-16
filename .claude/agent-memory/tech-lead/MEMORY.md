@@ -108,7 +108,24 @@ Keep under 200 lines; update or remove outdated lines. No personal data about ap
   agents-data.json before .gitignore existed -> needs git rm --cached (reported).
 - Netlify streaming limit: docs say 60 s, forum reports 30 s cut-offs (2026-12-16 search).
 
-## Open (wave 2+)
-- Pages + PWA (index, how-it-works, resources, guide, agents, privacy, terms, offline,
-  public/manifest, sw.js); GitHub Actions running npm test; architecture.md rewrite (D-008).
+## App build wave 2 (2026-12-16; built, 72/72 tests, build OK, browser smoke OK)
+- Pages: index (finder/results/video views via query), how-it-works (#install), resources
+  (50 links), guide, login/reset (ids from login.js/reset.js), agents, privacy, terms (draft,
+  [FILL]/[LAWYER] visible), offline. Header/footer partials injected by vite plugin.
+- Code: src/app/{chrome,dom,storage,catalogue,markdown,diffview}.js, src/pages/{finder,agents,
+  how-it-works,guide,offline}.js, src/entries/*. auth-compat.css bridges login.js class names
+  (tech-lead-05 OPEN).
+- PWA: manifest, icons (scripts/make-icons.mjs), public/sw.js (allow-list test tests/sw.test.mjs).
+- Catalogue: 0 PUBLISHED (PT gate: watched + checklist). Honest "still being safety-checked"
+  states. QA fixture tests/fixtures/catalogue.published.json via FT_CATALOGUE (refused on
+  Netlify production). redFlagNote shown under results + player.
+- Mocks: scripts/dev-mock.mjs (Supabase password login, GitHub, Anthropic SSE); browser uses
+  /mock-supabase via vite proxy (same-origin for CSP). Dev-only CSP plugin adds unsafe-inline
+  style + ws for Vite (netlify dev lets upstream header win). In this sandbox netlify dev needs
+  NODE_OPTIONS= and --internal-disable-edge-functions (Deno download blocked).
+- docs/architecture.md v0.2 rewritten for D-007/D-008; README with deploy, env, mocks, TODO.
+
+## Open
+- README TODO list: notSuggested section, now param, MFA page, delete-account page, CI workflow,
+  Playwright/axe, legal [FILL], tech-lead-05, streaming limit check.
 - content-curator-03 (d): catalogue.schema.json fields - not answered yet.
