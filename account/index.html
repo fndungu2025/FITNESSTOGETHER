@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <!-- @head -->
+    <title>Your account - FitnessTogether</title>
+    <meta name="robots" content="noindex, nofollow">
+    <script type="module" src="/src/entries/account.js"></script>
+  </head>
+  <body>
+    <!-- @header -->
+    <main id="main" class="site-main" tabindex="-1">
+      <div class="container container--narrow">
+        <div class="card stack">
+          <h1>Your account</h1>
+          <div id="account-status" role="status" aria-live="polite" hidden></div>
+          <p id="account-signed-out" hidden>You are not signed in. <a href="/login/?next=/account/">Sign in</a></p>
+          <div id="account-signed-in" class="stack" hidden>
+            <p>Signed in as <strong id="account-email"></strong>.</p>
+            <button type="button" class="button" id="account-logout">Sign out</button>
+            <h2>Delete my account</h2>
+            <p>This permanently deletes your account and everything stored with it (your profile and age group). It cannot be undone. Your choices saved on this device are also cleared.</p>
+            <div class="field">
+              <label class="field__label" for="delete-confirm">Type DELETE to confirm</label>
+              <input class="input" id="delete-confirm" autocomplete="off">
+            </div>
+            <button type="button" class="button button--danger" id="account-delete" disabled>Delete my account</button>
+          </div>
+        </div>
+      </div>
+    </main>
+    <!-- @footer -->
+  </body>
+</html>

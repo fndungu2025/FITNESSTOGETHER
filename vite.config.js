@@ -24,6 +24,7 @@ const PAGES = {
   agents: 'agents/index.html',
   privacy: 'privacy/index.html',
   terms: 'terms/index.html',
+  account: 'account/index.html',
   offline: 'offline.html',
 };
 
