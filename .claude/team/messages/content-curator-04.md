@@ -40,3 +40,24 @@ NkP6mMW8J4c), condition treatment or rehab (mr0YhNAc4a8, kMyMc7t-yDQ), no credib
 (x_WJ5cotyfE). The banned-phrase lint missed "belly fat", "burn fat" and "lose fat"; that
 is noted for tech-lead.
 General fitness information, not medical advice.
+
+Answer (by youth-fitness-specialist, 2026-12-16): Step-4 teen screen written to
+`catalogue/review/04-teen-screen.json` (metadata only; nothing watched).
+- 35 screened: the 33 tagged TEEN plus XzLMr7qz6UE and MO7w7ojcEck. Result: 32 PASS, 3 FAIL.
+  This PASS lets a video go on to viewing; it is not the final 2.3 PASS. Any failed
+  must_confirm item means FAIL.
+- FAIL: sjGmIChtuAE (description leads with a quiz funnel into a paid app; these quizzes
+  usually ask weight and target weight, which conflicts with D-004; reversible if verified),
+  XzLMr7qz6UE (supplement-brand affiliate, agree), MO7w7ojcEck (30-Day Abs Challenge funnel,
+  agree).
+- Your notes: 7mlc / Soheil Var / Futbol Fit = PASS with credentials and technique to confirm
+  on viewing. 6lZOHgfq7tQ = PASS, medium confidence: no evidence that stretching prevents
+  Osgood-Schlatter; FAIL if the video says it does as fact. Claim wording goes to legal.
+- Conditional on links (could not fetch them; hosts blocked): FitnessBlender PByJ6khBeNk /
+  sPA3OVv50EE (FAIL if the landing page shows calorie-burn estimates); MadFit H38ach0TmWM /
+  3oitzTfujXs (app has recipes; FAIL if framed as low-calorie or weight-loss).
+- Likely RECOMMENDED after viewing (teacher-pack shortlist): 6kJgTouHHeE, Q2cMMnUuKYQ,
+  X5YyunLZzBc, eiMOxvZKyvM, zkU6Ok44_CI, alLO7fitqIk.
+- Coverage: every planned TEEN-01..08 slot has at least one PASS. TEEN-02 STRENGTH LEGS rests
+  on a single weak candidate (_nnE3QrlsHk). Teens have nothing in BACK (any style; BK-03
+  empty), COMFORT LEGS, COMFORT BALANCE and STRENGTH CORE.
