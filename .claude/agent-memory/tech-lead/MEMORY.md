@@ -4,7 +4,8 @@ Private, durable memory for the tech-lead agent. Only this agent edits it.
 Keep under 200 lines; update or remove outdated lines. No personal data about app users.
 
 ## Owner preferences
-- No git commits/pushes unless the owner asks. No app code yet (roll call 2026-11-30).
+- No git commits/pushes unless the owner asks. App build approved 2026-12-15
+  (docs/build/app-build-brief.md fixes stack, env vars, Claude API rules, file owners).
 
 ## Decisions I was part of / owner decisions affecting tech
 - D-003: S60+COMFORT floor core hidden by default; setting to show; gaps logged.
@@ -78,7 +79,6 @@ Keep under 200 lines; update or remove outdated lines. No personal data about ap
   pkg @netlify/identity); no database included. Source: netlify.com changelog/blog.
 - 2026-12-15: Supabase Pro daily backups 7 days (Team 14, Ent 30); PITR is a paid
   add-on. Source: supabase.com/docs/guides/platform/backups. DPA signing steps not verified.
-- 2026-11-30: repo has only README + .claude team files + docs/TEAM.md; no site source.
 
 ## Open questions / follow-ups
 - tech-lead-01 -> ranking-data-scientist: ranker spec, hard filters vs scores, fixtures.
@@ -87,4 +87,28 @@ Keep under 200 lines; update or remove outdated lines. No personal data about ap
 - tech-lead-03 -> legal + PM: mostly answered via coordinator-01/legal-01; still OPEN
   in file (sign-in method, parental notice) as of 2026-12-15.
 - product-manager-03: I answered; waits on ranking-data-scientist.
-- Ask owner (via coordinator) where the live site source lives (Netlify deploy only?).
+
+## App build wave 1 (2026-12-16; I built, 61/61 tests pass)
+- Scaffold: package.json (pinned ^: sdk 1.21, supabase-js 2.120, diff 9, vite 8.4,
+  netlify-cli 27.29), predev/pretest run build-agents; test = node --test
+  "tests/**/*.test.mjs" (Node 22 rejects a bare dir). vite.config.js skips missing pages;
+  inputs incl. privacy/ and terms/ (legal handoff). netlify.toml: CSP (self, Supabase
+  https+wss, frame youtube-nocookie, img i.ytimg.com), HSTS, no SPA redirect, sw.js no-cache.
+- scripts/build-agents.mjs -> src/generated/agents.json (public meta; pages must fetch
+  agents-list instead) + netlify/functions/_shared/agents-data.json (server, ~315k chars,
+  caps 40k/file, 120k/agent, 1.8M total). Both git-ignored.
+- Functions: agents-list GET; agent-chat POST NDJSON stream (events start/text/tool/
+  proposal/notice/refusal/error/done), tools read_file + propose_change (strict), a
+  proposal ends the turn, 25 s budget before new rounds; agent-approve POST, Git Data API,
+  409 stale. Shared: _shared/http.mjs, github.mjs, proposal.mjs (path rules).
+- SDK 1.21 sends the API key as Authorization: Bearer (not x-api-key) - observed in mock.
+- Legal: console never reads user tables; no usage-consent box this build; footer/notice
+  text from docs/legal/app-copy.md.
+- Found: coordinator WIP commit 87fa81f included node_modules (27k files) and
+  agents-data.json before .gitignore existed -> needs git rm --cached (reported).
+- Netlify streaming limit: docs say 60 s, forum reports 30 s cut-offs (2026-12-16 search).
+
+## Open (wave 2+)
+- Pages + PWA (index, how-it-works, resources, guide, agents, privacy, terms, offline,
+  public/manifest, sw.js); GitHub Actions running npm test; architecture.md rewrite (D-008).
+- content-curator-03 (d): catalogue.schema.json fields - not answered yet.
