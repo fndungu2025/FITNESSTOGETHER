@@ -580,7 +580,7 @@ async function renderVideo(id, moveFocus) {
   if (stored?.age_group && stored?.movement_style) ranked = rankFor(stored);
   const mine = ranked?.results.find((r) => r.video.id === v.id) || null;
 
-  const back = h('a', { class: 'back-link', href: lastResultsUrl(), 'data-nav': '' }, '‹ Back to your workouts');
+  const back = h('a', { class: 'back-link', href: lastResultsUrl(), 'data-nav': '' }, 'Back to your workouts');
   const h1 = h('h1', { tabindex: '-1' }, v.title);
   const cc = hasCaptions(raw);
   const meta = h('ul', { class: 'video-meta result-card__meta' }, metaItems(v, raw).map((m) => h('li', {}, m)));

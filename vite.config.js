@@ -85,6 +85,31 @@ function chromePlugin() {
   };
 }
 
+/**
+ * Dev server only: Vite injects CSS as <style> tags and uses a websocket for hot reload,
+ * which the production CSP (netlify.toml) blocks. `netlify dev` lets the upstream header win,
+ * so the dev server sends the same policy plus exactly those two allowances.
+ * Production builds are unaffected (CSS ships as files).
+ */
+function devCspPlugin() {
+  const toml = readFileSync(resolve(root, 'netlify.toml'), 'utf8');
+  const prod = toml.match(/Content-Security-Policy = "([^"]+)"/)?.[1] || "default-src 'self'";
+  const dev = prod
+    .replace("style-src 'self'", "style-src 'self' 'unsafe-inline'")
+    .replace("connect-src 'self'", "connect-src 'self' ws://localhost:* ws://127.0.0.1:*")
+    .replace(/;?\s*upgrade-insecure-requests/, '');
+  return {
+    name: 'ft-dev-csp',
+    apply: 'serve',
+    configureServer(server) {
+      server.middlewares.use((_req, res, next) => {
+        res.setHeader('content-security-policy', dev);
+        next();
+      });
+    },
+  };
+}
+
 function cataloguePlugin() {
   return {
     name: 'ft-catalogue',
@@ -107,7 +132,7 @@ export default defineConfig({
   root,
   publicDir: 'public',
   envPrefix: 'VITE_',
-  plugins: [chromePlugin(), cataloguePlugin()],
+  plugins: [chromePlugin(), cataloguePlugin(), devCspPlugin()],
   build: {
     outDir: 'dist',
     emptyOutDir: true,
