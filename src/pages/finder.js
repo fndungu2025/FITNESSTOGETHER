@@ -3,7 +3,7 @@
 // .claude/team/messages/ux-accessibility-designer-02.md. Ranking runs on the device with
 // src/lib/rank.js; nothing about the person is sent anywhere. The weight range never leaves
 // this file's storage helper: only the derived jointFriendly boolean reaches the ranker.
-import { rankCatalogue } from '../lib/rank.js';
+import { rankCatalogue, SAFETY_NOTE } from '../lib/rank.js';
 import { h, $, $$, sr, announce, focusEl, confirmDialog } from '../app/dom.js';
 import { loadCatalogue, listOf, effortText, hasCaptions, hasFlashing } from '../app/catalogue.js';
 import { loadProfile, saveProfile, jointFriendlyFrom, nudgeDismissed, dismissNudge } from '../app/storage.js';
@@ -474,6 +474,8 @@ async function renderResults(params, moveFocus) {
       }
       const count = h('p', { class: 'results-count' }, `${results.length} ${results.length === 1 ? 'workout' : 'workouts'}, best match first`);
       parts.push(count, h('ol', { class: 'result-list' }, results.map((r, i) => resultCard(r, i, results.length))));
+      // PT red-flag line (ranking-data-scientist-02 b): once, under the list.
+      parts.push(h('p', { class: 'stop-box notice notice--error' }, h('strong', {}, 'Stop if: '), results[0].redFlagNote || SAFETY_NOTE.RED_FLAG));
       if (focusTarget) announce(`${results.length} workouts shown`);
     }
     parts.push(shortDisclaimer());
@@ -594,7 +596,7 @@ async function renderVideo(id, moveFocus) {
     harder.length ? h('div', { class: 'card' }, h('h2', {}, 'Make it harder'), h('ul', {}, harder.map((x) => h('li', {}, x)))) : null);
   const stop = h('section', { class: 'stop-box notice notice--error', 'aria-labelledby': 'stop-title' },
     h('h2', { class: 'stop-box__title', id: 'stop-title' }, 'Stop and get help'),
-    h('p', {}, 'Stop and see a doctor if you feel chest pain, dizziness, or sharp joint pain.'));
+    h('p', {}, mine?.redFlagNote || SAFETY_NOTE.RED_FLAG));
 
   const parts = [back, h1, meta];
   if (mine) parts.push(fitBadge(mine.suitability));
