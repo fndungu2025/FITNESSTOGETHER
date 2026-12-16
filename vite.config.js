@@ -56,8 +56,6 @@ export function readCatalogue() {
 const NAV = [
   ['/', 'Find workouts'],
   ['/how-it-works/', 'How it works'],
-  ['/resources/', 'Resources'],
-  ['/guide/', 'Guide'],
 ];
 
 function pagePath(filename) {

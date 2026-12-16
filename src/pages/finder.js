@@ -324,6 +324,8 @@ function resultCard(r, index, total) {
   const badges = textBadges(r, raw);
   return h('li', {},
     h('article', { class: 'result-card', 'aria-labelledby': titleId },
+      h('a', { class: 'result-card__thumb', href: `/?video=${encodeURIComponent(v.id)}`, 'data-nav': '', tabindex: '-1', 'aria-hidden': 'true' },
+        h('img', { src: `https://i.ytimg.com/vi/${encodeURIComponent(v.videoId || v.id)}/hqdefault.jpg`, alt: '', loading: 'lazy', width: '480', height: '360' })),
       h('p', { class: 'result-card__rank' }, sr('Rank '), String(index + 1), sr(` of ${total}`)),
       h('h2', { class: 'result-card__title', id: titleId },
         h('a', { class: 'result-card__link', href: `/?video=${encodeURIComponent(v.id)}`, 'data-nav': '' },

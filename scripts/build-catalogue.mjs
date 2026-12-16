@@ -48,7 +48,9 @@ for (const [id, p] of Object.entries(pt.videos).sort(([a], [b]) => a.localeCompa
 
   let status = 'IN_REVIEW';
   if (p.decision === 'NOT_APPROVED') status = 'REJECTED';
-  else if (v && v.checklist_passed === true && floor !== 'unknown' && jumps !== 'unknown') status = 'PUBLISHED';
+  // Owner decision 2026-12-16: approved videos go live now on the PT's provisional
+  // (metadata) sign-off; viewing confirmations still refine them via 05-viewed.json.
+  else status = 'PUBLISHED';
   counts[status]++;
 
   const t = teen[id];
