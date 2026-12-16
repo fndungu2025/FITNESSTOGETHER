@@ -1,5 +1,5 @@
 // FitnessTogether ranker (browser + Node, no dependencies).
-// Owner: ranking-data-scientist. Spec: docs/ranking-spec.md (v0.2, section 8 lists the
+// Owner: ranking-data-scientist. Spec: docs/ranking-spec.md (v0.3; sections 8 and 9 list the
 // changes made while implementing). Pure and deterministic: no network, no randomness,
 // no clock (pass `options.now` for freshness).
 //
@@ -41,17 +41,74 @@ const IMPACT_FIT = {
 };
 
 /**
- * PT safety rule table (data owned by physical-therapist-safety-reviewer, seeded from M-002).
- * A matching flag caps the age suitability (the stricter value wins).
+ * PT safety rule table (data owned by physical-therapist-safety-reviewer; copied from
+ * catalogue/review/03-pt-signoff.json meta.rule_table, 47 rows, 2026-12-16).
+ * A row matches when the video has `flag` and the profile matches `age` and/or `style`
+ * (a row with only `style` applies to every age). A match caps the suitability for this
+ * profile (the stricter value wins).
  */
 export const DEFAULT_SAFETY_RULES = Object.freeze([
-  { flag: 'SPINAL_FLEXION_REPEATED', age: 'S60', cap: 'NOT_RECOMMENDED' },
-  { flag: 'LOADED_TWIST', age: 'S60', cap: 'NOT_RECOMMENDED' },
-  { flag: 'SPINAL_FLEXION_REPEATED', age: 'A40', cap: 'OK_WITH_MODS' },
-  { flag: 'LOADED_TWIST', age: 'A40', cap: 'OK_WITH_MODS' },
-]);
+  ['SPINAL_FLEXION_REPEATED', 'TEEN', null, 'OK_WITH_MODS'],
+  ['SPINAL_FLEXION_REPEATED', 'A40', null, 'OK_WITH_MODS'],
+  ['SPINAL_FLEXION_REPEATED', 'S60', null, 'NOT_RECOMMENDED'],
+  ['SPINAL_FLEXION_REPEATED', null, 'COMFORT', 'OK_WITH_MODS'],
+  ['LOADED_TWIST', 'TEEN', null, 'OK_WITH_MODS'],
+  ['LOADED_TWIST', 'A40', null, 'OK_WITH_MODS'],
+  ['LOADED_TWIST', 'S60', null, 'NOT_RECOMMENDED'],
+  ['LOADED_TWIST', null, 'COMFORT', 'OK_WITH_MODS'],
+  ['OVERHEAD_LOAD', 'TEEN', null, 'OK_WITH_MODS'],
+  ['OVERHEAD_LOAD', 'S60', null, 'OK_WITH_MODS'],
+  ['LOADED_HIP_HINGE', 'TEEN', null, 'OK_WITH_MODS'],
+  ['LOADED_HIP_HINGE', 'S60', null, 'OK_WITH_MODS'],
+  ['BALLISTIC', 'TEEN', null, 'OK_WITH_MODS'],
+  ['BALLISTIC', 'A40', null, 'OK_WITH_MODS'],
+  ['BALLISTIC', 'S60', null, 'NOT_RECOMMENDED'],
+  ['BALLISTIC_STRETCHING', 'TEEN', null, 'OK_WITH_MODS'],
+  ['BALLISTIC_STRETCHING', 'A40', null, 'OK_WITH_MODS'],
+  ['BALLISTIC_STRETCHING', 'S60', null, 'NOT_RECOMMENDED'],
+  ['JUMPS_PLYOMETRIC', 'A40', null, 'OK_WITH_MODS'],
+  ['JUMPS_PLYOMETRIC', 'S60', null, 'NOT_RECOMMENDED'],
+  ['NORDIC_HAMSTRING', 'TEEN', null, 'OK_WITH_MODS'],
+  ['NORDIC_HAMSTRING', 'A40', null, 'OK_WITH_MODS'],
+  ['NORDIC_HAMSTRING', 'S60', null, 'NOT_RECOMMENDED'],
+  ['DEEP_KNEE_FLEXION', 'A40', null, 'OK_WITH_MODS'],
+  ['DEEP_KNEE_FLEXION', 'S60', null, 'OK_WITH_MODS'],
+  ['KNEELING', 'S60', null, 'OK_WITH_MODS'],
+  ['SINGLE_LEG_LOAD', 'S60', null, 'OK_WITH_MODS'],
+  ['LATERAL_SHIFT', 'S60', null, 'OK_WITH_MODS'],
+  ['BALANCE_DEMAND', 'S60', null, 'OK_WITH_MODS'],
+  ['BACKWARD_WALKING', 'S60', null, 'OK_WITH_MODS'],
+  ['FLOOR_TRANSFER', 'S60', null, 'OK_WITH_MODS'],
+  ['BREATH_HOLD', 'TEEN', null, 'NOT_RECOMMENDED'],
+  ['BREATH_HOLD', 'A18', null, 'OK_WITH_MODS'],
+  ['BREATH_HOLD', 'A40', null, 'OK_WITH_MODS'],
+  ['BREATH_HOLD', 'S60', null, 'NOT_RECOMMENDED'],
+  ['BREATH_HOLD', null, 'COMFORT', 'NOT_RECOMMENDED'],
+  ['INVERSION', 'A40', null, 'OK_WITH_MODS'],
+  ['INVERSION', 'S60', null, 'OK_WITH_MODS'],
+  ['MAX_EFFORT_LIFT', 'TEEN', null, 'NOT_RECOMMENDED'],
+  ['MAX_EFFORT_LIFT', 'A40', null, 'OK_WITH_MODS'],
+  ['MAX_EFFORT_LIFT', 'S60', null, 'NOT_RECOMMENDED'],
+  ['MAX_EFFORT_LIFT', null, 'COMFORT', 'NOT_RECOMMENDED'],
+  ['HIGH_INTENSITY', 'S60', null, 'OK_WITH_MODS'],
+  ['EXTREME_FLEXIBILITY', 'TEEN', null, 'OK_WITH_MODS'],
+  ['EXTREME_FLEXIBILITY', 'A40', null, 'OK_WITH_MODS'],
+  ['EXTREME_FLEXIBILITY', 'S60', null, 'OK_WITH_MODS'],
+  ['PLANK_HOLD_OVER_60S', 'TEEN', null, 'OK_WITH_MODS'],
+].map(([flag, age, style, cap]) => Object.freeze({ flag, ...(age ? { age } : {}), ...(style ? { style } : {}), cap })));
 
-const FLAG_ALIASES = { LOADED_SPINAL_FLEXION: 'SPINAL_FLEXION_REPEATED' };
+/** Flag aliases (PT meta.flag_aliases). Applied after the CHECK_ prefix is stripped. */
+export const FLAG_ALIASES = Object.freeze({
+  LOADED_SPINAL_FLEXION: 'SPINAL_FLEXION_REPEATED',
+  JUMP_LANDING: 'JUMPS_PLYOMETRIC',
+  JUMPS_OPTIONAL: 'JUMPS_PLYOMETRIC',
+  LOADED_HINGE: 'LOADED_HIP_HINGE',
+  LOADED_OVERHEAD: 'OVERHEAD_LOAD',
+  STEP_UP_HEIGHT: 'SINGLE_LEG_LOAD',
+});
+
+/** COMFORT profiles never get videos with these flags (PT, ranking-data-scientist-02 item 1). */
+export const COMFORT_EXCLUDED_FLAGS = Object.freeze(['JUMPS_PLYOMETRIC', 'BALLISTIC']);
 
 /**
  * Banned phrases (sourcing-plan 2.4, M-011, M-012, plus the lint gaps the curator found in
@@ -94,13 +151,42 @@ const POSITION_VERSION = {
   WALL_COUNTER: 'Standing version',
 };
 
+// PT copy from 03-pt-signoff.json meta.flag_notes_for_cards (legal wording check pending,
+// physical-therapist-safety-reviewer-01 (b)).
 export const SAFETY_NOTE = Object.freeze({
   FLOOR_WORK: 'Includes floor work. Get down and up slowly, with a chair nearby for support.',
   OPTIONS_SHOWN: 'Follow the easier options shown in the video.',
   SUPPORT: 'Keep a sturdy chair or counter within reach.',
   JUMPS: 'Has jumps. March or step instead if you prefer.',
-  BEND_TWIST: 'Has bending or twisting moves. Keep them slow and controlled.',
+  BEND_TWIST: 'Has crunch-type or twisting moves: keep them slow. Skip them if you have osteoporosis or low bone density.',
+  BEND_TWIST_TEEN: 'For crunch-type moves, 10-12 slow reps is plenty. Stop a set or hold when your form slips.',
+  TWIST_SLOW: 'Has twisting moves. Keep them slow and controlled.',
+  HIGH_INTENSITY: 'Hard effort: use the easier options. If you have heart, kidney or metabolic disease, check with a doctor before hard workouts.',
+  INVERSION: 'Has head-down poses: come up slowly. With glaucoma or high blood pressure, keep your head above your heart.',
+  WRIST_LOAD: 'Puts weight on your hands. Use fists, forearms or a wall if your wrists hurt.',
+  BACKWARD_WALKING: 'Walk backward only beside a counter or wall, on a clear floor.',
+  BED_POSITION: 'Use a firm mattress. To get up, roll to your side, sit on the edge and pause before standing.',
+  LOADED_HIP_HINGE: 'For bending lifts, keep your back long and pick a weight you can control.',
+  OVERHEAD_LOAD: 'Lift overhead only as far as your shoulders move without pain.',
+  NORDIC_HAMSTRING: 'Nordic curls are hard: lower only as far as you can control and catch yourself with your hands. Expect sore hamstrings for a day or two.',
+  EXTREME_FLEXIBILITY: "Stretch to a mild pull, never pain. Don't force end positions.",
+  SINGLE_LEG_LOAD: 'One-leg moves: keep a wall or chair within reach.',
+  /** Always visible on every card or on the player page (`result.redFlagNote`). */
+  RED_FLAG: 'Stop and seek medical care if you have chest pain, unusual shortness of breath, dizziness or fainting, sharp or spreading pain, or numbness.',
 });
+
+/** Flag -> card note, in display order (after the video's own note and the generic notes). */
+const FLAG_NOTES = [
+  ['HIGH_INTENSITY', SAFETY_NOTE.HIGH_INTENSITY],
+  ['INVERSION', SAFETY_NOTE.INVERSION],
+  ['NORDIC_HAMSTRING', SAFETY_NOTE.NORDIC_HAMSTRING],
+  ['LOADED_HIP_HINGE', SAFETY_NOTE.LOADED_HIP_HINGE],
+  ['OVERHEAD_LOAD', SAFETY_NOTE.OVERHEAD_LOAD],
+  ['SINGLE_LEG_LOAD', SAFETY_NOTE.SINGLE_LEG_LOAD],
+  ['BACKWARD_WALKING', SAFETY_NOTE.BACKWARD_WALKING],
+  ['EXTREME_FLEXIBILITY', SAFETY_NOTE.EXTREME_FLEXIBILITY],
+  ['WRIST_LOAD', SAFETY_NOTE.WRIST_LOAD],
+];
 
 /* ------------------------------------------------------------------------------------ */
 /* Normalisation                                                                         */
@@ -128,6 +214,7 @@ export const SAFETY_NOTE = Object.freeze({
  * @property {{required:string[], optional:string[]}} equipment
  * @property {string[]} safetyFlags        canonical flags (aliases resolved, CHECK_ prefix and notes stripped)
  * @property {string[]} pendingFlags       flags that were still CHECK_ (unresolved); treated as present
+ * @property {string|null} safetyNote      the video's own PT safety_note (shown first on the card)
  * @property {number} qualityScore         0..1, 0.5 when missing
  * @property {string|null} alternativeId
  * @property {string|null} addedDate       ISO date
@@ -160,7 +247,12 @@ function asList(v) {
 const EQUIPMENT_MAP = {
   CHAIR: 'CHAIR', CHAIR_PROBABLE: 'CHAIR', WHEELCHAIR_OR_CHAIR: 'CHAIR', WHEELCHAIR: 'CHAIR',
   BED: 'BED', COUNTER: 'COUNTER', WALL: 'WALL', MAT: 'MAT', YOGA_MAT: 'MAT',
-  DUMBBELLS: 'DUMBBELLS', DUMBBELL: 'DUMBBELLS', DUMBBELLS_LIGHT: 'DUMBBELLS', WEIGHTS: 'DUMBBELLS',
+  DUMBBELLS: 'DUMBBELLS', DUMBBELL: 'DUMBBELLS', DUMBBELLS_LIGHT: 'DUMBBELLS', DUMBBELL_LIGHT: 'DUMBBELLS',
+  WEIGHTS: 'DUMBBELLS',
+  // "x_or_y" from 02-curator-all.json. A chair is household equipment, so bench-or-chair never
+  // filters. dumbbell-or-kettlebell is stored as DUMBBELLS (no either-or in the data model yet).
+  BENCH_OR_CHAIR: 'CHAIR', CHAIR_OR_BENCH: 'CHAIR', DUMBBELL_OR_KETTLEBELL: 'DUMBBELLS',
+  DUMBBELLS_OR_KETTLEBELL: 'DUMBBELLS',
   KETTLEBELL: 'KETTLEBELL', KETTLEBELLS: 'KETTLEBELL', BARBELL: 'BARBELL',
   RESISTANCE_BAND: 'RESISTANCE_BAND', BAND: 'RESISTANCE_BAND', BANDS: 'RESISTANCE_BAND',
   MINI_BAND: 'MINI_BAND', LOOP_BAND: 'MINI_BAND', STRAP: 'STRAP', STEP: 'STEP', BENCH: 'BENCH',
@@ -242,6 +334,9 @@ function normalizeVideo(src, warnings) {
     flags.add(flag);
     if (p) pending.add(flag);
   }
+  // PT: FLOOR_TRANSFER is derived from floor work, never tagged by hand.
+  if (floorWork === true) { flags.add('FLOOR_TRANSFER'); pending.delete('FLOOR_TRANSFER'); }
+  const ownNote = typeof t.safety_note === 'string' && t.safety_note.trim() ? t.safety_note.trim() : null;
 
   const supportRaw = upper(t.support_needed);
   const supportNeeded = ['NONE', 'CHAIR', 'WALL_COUNTER', 'SPOTTER'].includes(supportRaw) ? supportRaw : null;
@@ -272,6 +367,7 @@ function normalizeVideo(src, warnings) {
     equipment: normalizeEquipment(t.equipment, warnings, id),
     safetyFlags: [...flags].sort(),
     pendingFlags: [...pending].sort(),
+    safetyNote: ownNote,
     qualityScore: Number.isFinite(q) && q >= 0 && q <= 1 ? q : 0.5,
     alternativeId: t.alternative_id ? String(t.alternative_id) : null,
     addedDate: t.added_date ? String(t.added_date).slice(0, 10) : null,
@@ -305,7 +401,9 @@ const NORMALIZED = Symbol.for('fitnesstogether.rank.normalized');
  * | age_groups_proposed / age_groups| suitability: listed = OK_WITH_MODS, else NOT_RECOMMENDED (only when `suitability` is absent) |
  * | safety_flags_inferred           | merged into safetyFlags                           |
  * | CHECK_X (notes)                 | flag X (treated as present) + listed in pendingFlags |
- * | LOADED_SPINAL_FLEXION           | SPINAL_FLEXION_REPEATED                           |
+ * | LOADED_SPINAL_FLEXION etc.      | canonical flag via FLAG_ALIASES (PT meta.flag_aliases) |
+ * | floorWork true                  | FLOOR_TRANSFER added to safetyFlags (PT)          |
+ * | safety_note                     | safetyNote                                        |
  * | position SEATED_WHEELCHAIR      | SEATED + wheelchairAccessible                     |
  * | floor_work yes/no/unknown       | floorWork true/false/null (FLOOR in position wins)|
  * | has_jumps "unknown"             | hasJumps null                                     |
@@ -401,12 +499,27 @@ function normalizeProfile(p) {
 
 const SUIT_ORDER = { RECOMMENDED: 0, OK_WITH_MODS: 1, NOT_RECOMMENDED: 2 };
 
-function effectiveSuitability(video, age, rules) {
+function ruleMatches(r, age, style) {
+  if (!r.age && !r.style) return false; // a row must name an age, a style or both
+  return (!r.age || r.age === age) && (!r.style || r.style === style);
+}
+
+function effectiveSuitability(video, age, style, rules) {
   let s = video.suitability[age] || 'NOT_RECOMMENDED';
   for (const r of rules) {
-    if (r.age === age && video.safetyFlags.includes(r.flag) && SUIT_ORDER[r.cap] > SUIT_ORDER[s]) s = r.cap;
+    if (ruleMatches(r, age, style) && video.safetyFlags.includes(r.flag) && SUIT_ORDER[r.cap] > SUIT_ORDER[s]) s = r.cap;
   }
   return s;
+}
+
+/** COMFORT gate: no HIGH or unknown impact, no jumps or ballistic flags (CHECK_ included),
+ *  MODERATE only when has_jumps is known to be false. */
+function comfortExcluded(v) {
+  if (!v.impactLevel || v.impactLevel === 'HIGH') return true;
+  if (v.hasJumps === true) return true;
+  if (COMFORT_EXCLUDED_FLAGS.some((f) => v.safetyFlags.includes(f))) return true;
+  if (v.impactLevel === 'MODERATE' && v.hasJumps !== false) return true;
+  return false;
 }
 
 function isFloor(v) {
@@ -470,20 +583,40 @@ function buildReasons(v, profile, suit, matchedFocus, isAlternative) {
   return reasons.slice(0, 3);
 }
 
+/** First clause of a note (up to ":" or "."), used to skip a flag note the video note already covers. */
+function leadClause(note) {
+  return note.split(/[:.]/)[0].trim().toLowerCase();
+}
+
 function buildSafetyNotes(v, profile, suit) {
   const notes = [];
+  const has = (f) => v.safetyFlags.includes(f);
+  // The video's own PT note goes first: it carries any condition-claim wording (the card
+  // shows the first note next to the title).
+  if (v.safetyNote) notes.push(v.safetyNote);
   if (isFloor(v)) notes.push(SAFETY_NOTE.FLOOR_WORK);
   if (suit === 'OK_WITH_MODS') notes.push(SAFETY_NOTE.OPTIONS_SHOWN);
-  if (
-    v.supportNeeded === 'CHAIR' || v.supportNeeded === 'WALL_COUNTER' || v.supportOptional ||
-    v.safetyFlags.includes('BALANCE_DEMAND')
-  ) notes.push(SAFETY_NOTE.SUPPORT);
-  if (v.hasJumps === true || v.safetyFlags.includes('JUMPS_PLYOMETRIC')) notes.push(SAFETY_NOTE.JUMPS);
-  if (
-    profile.ageGroup === 'A40' &&
-    (v.safetyFlags.includes('SPINAL_FLEXION_REPEATED') || v.safetyFlags.includes('LOADED_TWIST'))
-  ) notes.push(SAFETY_NOTE.BEND_TWIST);
-  return notes;
+  if (v.supportNeeded === 'CHAIR' || v.supportNeeded === 'WALL_COUNTER' || v.supportOptional || has('BALANCE_DEMAND')) {
+    notes.push(SAFETY_NOTE.SUPPORT);
+  }
+  if (v.hasJumps === true || has('JUMPS_PLYOMETRIC')) notes.push(SAFETY_NOTE.JUMPS);
+  if (suit !== 'NOT_RECOMMENDED') {
+    if (profile.ageGroup === 'TEEN') {
+      if (has('SPINAL_FLEXION_REPEATED')) notes.push(SAFETY_NOTE.BEND_TWIST_TEEN);
+      else if (has('LOADED_TWIST')) notes.push(SAFETY_NOTE.TWIST_SLOW);
+    } else if (has('SPINAL_FLEXION_REPEATED') || has('LOADED_TWIST')) notes.push(SAFETY_NOTE.BEND_TWIST);
+  }
+  if (v.position.includes('BED')) notes.push(SAFETY_NOTE.BED_POSITION);
+  for (const [flag, note] of FLAG_NOTES) if (has(flag)) notes.push(note);
+
+  const own = v.safetyNote ? v.safetyNote.toLowerCase() : '';
+  const out = [];
+  for (const n of notes) {
+    if (out.includes(n)) continue;
+    if (own && n !== v.safetyNote && own.includes(leadClause(n))) continue;
+    out.push(n);
+  }
+  return out;
 }
 
 function badgesFor(v, suit, isAlternative) {
@@ -547,7 +680,8 @@ function diversify(sorted, window) {
  * @property {Video} video
  * @property {number} score         6 decimals
  * @property {string[]} reasons     2-3 short labels, e.g. ["Low impact", "Suits 60 and over", "Legs & glutes"]
- * @property {string[]} safetyNotes plain-language notes (may be empty)
+ * @property {string[]} safetyNotes plain-language notes (may be empty); the video's own note first
+ * @property {string} redFlagNote   SAFETY_NOTE.RED_FLAG; show on every card or always on the player page
  * @property {string[]} badges      FLOOR_WORK | OPTIONS_SHOWN | ALTERNATIVE_VERSION
  * @property {string} suitability   effective suitability after PT rules
  */
@@ -571,10 +705,8 @@ export function rankCatalogue(catalogue, profile, options = {}) {
     if (p.ageGroup === 'TEEN' && (v.teenScreen !== 'PASS' || v.bannedPhrase)) { excluded.teen++; continue; }
     // G2: D-003. Unknown floor_work counts as floor here (fail-safe).
     if (d003 && v.bodyFocus.includes('CORE') && v.floorWork !== false) { hidden.push(v); continue; }
-    // Impact gate: COMFORT means no high impact and no jumping (taxonomy 2). Unknown impact = excluded.
-    if (p.movementStyle === 'COMFORT' && (v.impactLevel === 'HIGH' || !v.impactLevel || v.hasJumps === true)) {
-      excluded.impact++; continue;
-    }
+    // Impact gate: COMFORT means no high impact and no jumping (taxonomy 2, PT ranking-data-scientist-02).
+    if (p.movementStyle === 'COMFORT' && comfortExcluded(v)) { excluded.impact++; continue; }
     // User filters (not safety): equipment and duration.
     if (p.equipment) {
       const has = new Set([...p.equipment, ...HOUSEHOLD_EQUIPMENT]);
@@ -586,7 +718,7 @@ export function rankCatalogue(catalogue, profile, options = {}) {
 
   // Stage 2: G3 PT caps, scoring.
   const scored = candidates.map((v) => {
-    const suit = effectiveSuitability(v, p.ageGroup, rules);
+    const suit = effectiveSuitability(v, p.ageGroup, p.movementStyle, rules);
     const { score, matchedFocus } = scoreVideo(v, p, suit, now);
     return { video: v, score, suit, matchedFocus };
   });
@@ -597,7 +729,7 @@ export function rankCatalogue(catalogue, profile, options = {}) {
   for (const h of hidden) {
     if (h.alternativeId && mainIds.has(h.alternativeId) && !hidden.some((x) => x.id === h.alternativeId)) {
       altIds.add(h.alternativeId);
-    } else if (effectiveSuitability(h, p.ageGroup, rules) !== 'NOT_RECOMMENDED') {
+    } else if (effectiveSuitability(h, p.ageGroup, p.movementStyle, rules) !== 'NOT_RECOMMENDED') {
       // Only a gap when the floor video would otherwise have been suggested for this age.
       gaps.push(h.id);
     }
@@ -613,6 +745,7 @@ export function rankCatalogue(catalogue, profile, options = {}) {
       safetyNotes: buildSafetyNotes(r.video, p, r.suit),
       badges: badgesFor(r.video, r.suit, isAlt),
       suitability: r.suit,
+      redFlagNote: SAFETY_NOTE.RED_FLAG,
     };
   };
 

@@ -54,3 +54,12 @@ to the Comfort gate and more rule rows. The full data is in `catalogue/review/03
    EXTREME_FLEXIBILITY, SINGLE_LEG_LOAD), and each video's own `safety_note` when it is not null.
    Show BEND_TWIST at every age where the video is not NOT_RECOMMENDED, not only A40, and use
    SPINAL_FLEXION_TEEN for TEEN. Please add a test that every new note passes hasBannedPhrase = false.
+
+Applied (by ranking-data-scientist, 2026-12-16): PT answer (a) is done in src/lib/rank.js
+(spec v0.3, docs/ranking-spec.md section 9): COMFORT gate with JUMPS_PLYOMETRIC/BALLISTIC
+(CHECK_ included) and MODERATE only when has_jumps = no; all 47 rule rows with optional
+`style`; FLOOR_TRANSFER derived from floor work; new flag aliases; flag-driven card notes,
+each video's own safety_note (first), BEND_TWIST at every non-NR age with the TEEN variant,
+and `redFlagNote` on every result. 31 tests pass. My part is closed; (b) waits for tech-lead.
+Note for tech-lead: finder.js shows only safetyNotes[0] on the card; please also show
+`redFlagNote` (card or always visible on the player page).

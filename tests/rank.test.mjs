@@ -6,6 +6,7 @@ import { readFileSync, existsSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import {
   rankVideos, rankCatalogue, normalizeCatalogue, hasBannedPhrase, BANNED_PATTERNS, SAFETY_NOTE,
+  DEFAULT_SAFETY_RULES, FLAG_ALIASES,
 } from '../src/lib/rank.js';
 
 const NOW = '2026-12-01';
@@ -93,12 +94,14 @@ test('E2 D-003 default: floor core hidden for S60 + COMFORT, alternative badged,
   for (const r of [...out.results, ...out.notSuggested]) assert.ok(!r.video.position.includes('FLOOR'));
 });
 
-test('E3 D-003 opt-in (floorOk): floor core shown, penalised and badged', () => {
+test('E3 D-003 opt-in (floorOk): floor core shown, penalised, capped by FLOOR_TRANSFER and badged', () => {
   const out = rankCatalogue(e2(), { ...s60c, floorOk: true });
   assert.deepEqual(ids(out.results), ['e2-bridge-bed', 'e2-seated-brace', 'e2-bridge-floor', 'e2-deadbug-floor']);
+  // v0.3: floor work adds FLOOR_TRANSFER (S60 OK_WITH_MODS), so age 0.5 -> 0.82 - 0.15 = 0.67.
   assert.deepEqual(scores(out.results), {
-    'e2-bridge-bed': 0.97, 'e2-seated-brace': 0.955, 'e2-bridge-floor': 0.82, 'e2-deadbug-floor': 0.82,
+    'e2-bridge-bed': 0.97, 'e2-seated-brace': 0.955, 'e2-bridge-floor': 0.67, 'e2-deadbug-floor': 0.67,
   });
+  assert.equal(out.results[2].suitability, 'OK_WITH_MODS');
   assert.equal(out.hiddenFloorCount, 0);
   assert.deepEqual(out.gaps, []);
   assert.ok(!out.results[0].badges.includes('ALTERNATIVE_VERSION'));
@@ -284,11 +287,19 @@ test('reasons: 2-3 strings for every result, free of banned and weight wording',
           const out = rankCatalogue(cat(vids), { ageGroup, movementStyle, bodyFocus, floorOk, jointFriendly: true });
           for (const r of [...out.results, ...out.notSuggested]) {
             assert.ok(r.reasons.length >= 2 && r.reasons.length <= 3, `${r.video.id}: ${r.reasons}`);
-            for (const text of [...r.reasons, ...r.safetyNotes]) {
+            for (const text of [...r.reasons, ...r.safetyNotes, r.redFlagNote]) {
               assert.equal(typeof text, 'string');
-              assert.ok(text.length > 0 && text.length <= 90, text);
+              assert.ok(text.length > 0 && text.length <= 160, text);
               assert.ok(!hasBannedPhrase(text), `banned phrase in "${text}"`);
+            }
+            // Reasons are short labels with no body words at all. Notes may say "weight" in the
+            // equipment sense ("pick a weight you can control"), so they skip that one pattern.
+            for (const text of r.reasons) {
+              assert.ok(text.length <= 40, text);
               for (const re of extra) assert.ok(!re.test(text), `"${text}" matches ${re}`);
+            }
+            for (const text of r.safetyNotes) {
+              for (const re of extra.filter((x) => x.source !== '\\bweight\\b')) assert.ok(!re.test(text), `"${text}" matches ${re}`);
             }
             checked++;
           }
@@ -410,4 +421,188 @@ test('real curator review file normalises and ranks nothing (no PT sign-off yet)
   const out = rankCatalogue(json, { ageGroup: 'S60', movementStyle: 'COMFORT' });
   assert.deepEqual(out.results, []);
   assert.equal(out.excluded.notApproved, 48);
+});
+
+/* ---------------- v0.3: PT changes (ranking-data-scientist-02 answer) ---------------- */
+const comfort = (age = 'A40') => ({ ageGroup: age, movementStyle: 'COMFORT' });
+
+test('COMFORT excludes JUMPS_PLYOMETRIC and BALLISTIC flags, including CHECK_ and aliases', () => {
+  const C = { movement_style: 'COMFORT' };
+  const c = cat([
+    vid('ok', C),
+    vid('jumps', { ...C, safety_flags: ['JUMPS_PLYOMETRIC'] }),
+    vid('check-jumps', { ...C, safety_flags: ['CHECK_JUMPS_PLYOMETRIC'] }),
+    vid('ballistic', { ...C, safety_flags: ['BALLISTIC'] }),
+    vid('check-ballistic', { ...C, safety_flags: ['CHECK_BALLISTIC (kettlebell swings)'] }),
+    vid('jump-landing', { ...C, safety_flags: ['JUMP_LANDING'] }),
+    vid('jumps-optional', { ...C, safety_flags: ['CHECK_JUMPS_OPTIONAL'] }),
+  ]);
+  for (const age of ['TEEN', 'A18', 'A40', 'S60']) {
+    const out = rankCatalogue(c, comfort(age));
+    assert.deepEqual(ids([...out.results, ...out.notSuggested]), ['ok'], age);
+    assert.equal(out.excluded.impact, 6, age);
+  }
+  // Other styles still see them (ranked by the rule table, not removed).
+  const std = rankCatalogue(c, { ageGroup: 'A18', movementStyle: 'STANDARD' });
+  assert.equal(std.results.length, 7);
+});
+
+test('COMFORT: MODERATE only when has_jumps is false; unknown jumps excluded; LOW unknown kept', () => {
+  const C = { movement_style: 'COMFORT' };
+  const c = cat([
+    vid('mod-no-jumps', { ...C, impact_level: 'MODERATE', has_jumps: 'no' }),
+    vid('mod-unknown', { ...C, impact_level: 'MODERATE', has_jumps: 'unknown' }),
+    vid('mod-missing', { ...C, impact_level: 'MODERATE', has_jumps: undefined }),
+    vid('low-unknown', { ...C, has_jumps: 'unknown' }),
+    vid('real-case', { ...C, impact_level: 'MODERATE', has_jumps: 'unknown', safety_flags: ['CHECK_JUMPS_PLYOMETRIC', 'CHECK_SINGLE_LEG_LOAD'] }),
+  ]);
+  const out = rankCatalogue(c, comfort('A18'));
+  assert.deepEqual(ids(out.results).sort(), ['low-unknown', 'mod-no-jumps']);
+  assert.equal(out.excluded.impact, 3);
+});
+
+test('rule table: PT 47 rows, optional style key applies to every age for COMFORT', () => {
+  assert.equal(DEFAULT_SAFETY_RULES.length, 47);
+  for (const r of DEFAULT_SAFETY_RULES) {
+    assert.ok(r.age || r.style, JSON.stringify(r));
+    assert.ok(['OK_WITH_MODS', 'NOT_RECOMMENDED'].includes(r.cap));
+  }
+  const file = fileURLToPath(new URL('../catalogue/review/03-pt-signoff.json', import.meta.url));
+  if (existsSync(file)) {
+    const pt = JSON.parse(readFileSync(file, 'utf8')).meta;
+    const key = (r) => `${r.flag}|${r.age || ''}|${r.style || ''}|${r.cap}`;
+    assert.deepEqual(DEFAULT_SAFETY_RULES.map(key).sort(), pt.rule_table.map(key).sort());
+    for (const [k, v] of Object.entries(pt.flag_aliases)) assert.equal(FLAG_ALIASES[k], v, k);
+  }
+  const c = cat([
+    vid('breath', { movement_style: 'COMFORT', safety_flags: ['BREATH_HOLD'] }),
+    vid('crunch', { movement_style: 'COMFORT', safety_flags: ['SPINAL_FLEXION_REPEATED'] }),
+  ]);
+  // A18 has no age row for SPINAL_FLEXION_REPEATED; the COMFORT style row caps it.
+  const a18c = rankCatalogue(c, comfort('A18'));
+  assert.deepEqual(ids(a18c.notSuggested), ['breath']);
+  assert.equal(a18c.results[0].suitability, 'OK_WITH_MODS');
+  const a18s = rankCatalogue(c, { ageGroup: 'A18', movementStyle: 'STANDARD' });
+  assert.equal(a18s.notSuggested.length, 0);
+  assert.equal(a18s.results.find((r) => r.video.id === 'crunch').suitability, 'RECOMMENDED');
+  assert.equal(a18s.results.find((r) => r.video.id === 'breath').suitability, 'OK_WITH_MODS');
+  // Custom rules: a row without age and style never matches.
+  const none = rankCatalogue(c, comfort('A18'), { safetyRules: [{ flag: 'BREATH_HOLD', cap: 'NOT_RECOMMENDED' }] });
+  assert.equal(none.notSuggested.length, 0);
+});
+
+test('new PT rows: JUMPS_PLYOMETRIC S60 not suggested, A40 with changes; INVERSION S60/A40 with changes', () => {
+  const S = { movement_style: 'STANDARD', impact_level: 'MODERATE' };
+  const c = cat([
+    vid('plyo', { ...S, safety_flags: ['CHECK_JUMPS_PLYOMETRIC'] }),
+    vid('inv', { ...S, safety_flags: ['INVERSION'] }),
+  ]);
+  const s60 = rankCatalogue(c, { ageGroup: 'S60', movementStyle: 'STANDARD' });
+  assert.deepEqual(ids(s60.notSuggested), ['plyo']);
+  assert.equal(s60.results[0].suitability, 'OK_WITH_MODS');
+  const a40 = rankCatalogue(c, { ageGroup: 'A40', movementStyle: 'STANDARD' });
+  assert.deepEqual(a40.results.map((r) => r.suitability), ['OK_WITH_MODS', 'OK_WITH_MODS']);
+  const a18 = rankCatalogue(c, { ageGroup: 'A18', movementStyle: 'STANDARD' });
+  assert.deepEqual(a18.results.map((r) => r.suitability), ['RECOMMENDED', 'RECOMMENDED']);
+});
+
+test('FLOOR_TRANSFER is added when floorWork is true (not for unknown or no floor)', () => {
+  const { videos } = normalizeCatalogue(cat([
+    vid('pos-floor', { position: ['FLOOR'] }),
+    vid('fw-yes', { position: [], floor_work: 'yes' }),
+    vid('fw-no', { position: [], floor_work: 'no' }),
+    vid('fw-unknown', { position: [], floor_work: 'unknown' }),
+    vid('hand-tagged', { position: ['STANDING'], safety_flags: ['CHECK_FLOOR_TRANSFER'] }),
+  ]));
+  const f = Object.fromEntries(videos.map((v) => [v.id, v.safetyFlags.includes('FLOOR_TRANSFER')]));
+  assert.deepEqual(f, { 'pos-floor': true, 'fw-yes': true, 'fw-no': false, 'fw-unknown': false, 'hand-tagged': true });
+  assert.deepEqual(videos[0].pendingFlags, []);
+  // S60 STANDARD: floor legs workout drops to OK_WITH_MODS.
+  const rs = rankVideos(cat([vid('fl', { body_focus: ['LEGS'], position: ['FLOOR'] })]), { ageGroup: 'S60', movementStyle: 'STANDARD' });
+  assert.equal(rs[0].suitability, 'OK_WITH_MODS');
+});
+
+test('flag aliases resolve to canonical PT flags', () => {
+  const { videos } = normalizeCatalogue(cat([vid('a', {
+    safety_flags: ['JUMP_LANDING', 'CHECK_JUMPS_OPTIONAL', 'LOADED_HINGE', 'CHECK_LOADED_OVERHEAD (press)', 'STEP_UP_HEIGHT', 'LOADED_SPINAL_FLEXION'],
+  })]));
+  assert.deepEqual(videos[0].safetyFlags, ['JUMPS_PLYOMETRIC', 'LOADED_HIP_HINGE', 'OVERHEAD_LOAD', 'SINGLE_LEG_LOAD', 'SPINAL_FLEXION_REPEATED']);
+  assert.deepEqual(videos[0].pendingFlags, ['JUMPS_PLYOMETRIC', 'OVERHEAD_LOAD']);
+});
+
+test('safety notes: flag notes, own safety_note first, BEND_TWIST at all ages, teen variant, red flag', () => {
+  const S = { movement_style: 'STANDARD' };
+  const c = cat([
+    vid('flags', { ...S, safety_flags: ['HIGH_INTENSITY', 'CHECK_INVERSION', 'WRIST_LOAD', 'BACKWARD_WALKING',
+      'LOADED_HIP_HINGE', 'OVERHEAD_LOAD', 'NORDIC_HAMSTRING', 'EXTREME_FLEXIBILITY', 'SINGLE_LEG_LOAD'] }),
+    vid('bed', { ...S, position: ['BED'], safety_note: SAFETY_NOTE.BED_POSITION }),
+    vid('claim', { ...S, safety_note: 'The title mentions arthritis. This is general exercise, not treatment.', safety_flags: ['WRIST_LOAD'] }),
+    vid('nordic', { ...S, safety_note: 'Start easy. Nordic curls are hard: lower slowly.', safety_flags: ['NORDIC_HAMSTRING'] }),
+    vid('crunch', { ...S, safety_flags: ['SPINAL_FLEXION_REPEATED'] }),
+    vid('twist', { ...S, safety_flags: ['LOADED_TWIST'] }),
+  ]);
+  const get = (out, id) => [...out.results, ...out.notSuggested].find((r) => r.video.id === id);
+  const a18 = rankCatalogue(c, { ageGroup: 'A18', movementStyle: 'STANDARD' });
+  const fl = get(a18, 'flags').safetyNotes;
+  for (const k of ['HIGH_INTENSITY', 'INVERSION', 'WRIST_LOAD', 'BACKWARD_WALKING', 'LOADED_HIP_HINGE',
+    'OVERHEAD_LOAD', 'NORDIC_HAMSTRING', 'EXTREME_FLEXIBILITY', 'SINGLE_LEG_LOAD']) assert.ok(fl.includes(SAFETY_NOTE[k]), k);
+  assert.deepEqual(get(a18, 'bed').safetyNotes, [SAFETY_NOTE.BED_POSITION]); // no duplicate
+  assert.deepEqual(get(a18, 'claim').safetyNotes, [c.videos[2].safety_note, SAFETY_NOTE.WRIST_LOAD]);
+  assert.deepEqual(get(a18, 'nordic').safetyNotes, [c.videos[3].safety_note]); // covered by own note
+  assert.ok(get(a18, 'crunch').safetyNotes.includes(SAFETY_NOTE.BEND_TWIST));
+  assert.ok(get(a18, 'twist').safetyNotes.includes(SAFETY_NOTE.BEND_TWIST));
+  const teen = rankCatalogue(c, { ageGroup: 'TEEN', movementStyle: 'STANDARD' });
+  assert.ok(get(teen, 'crunch').safetyNotes.includes(SAFETY_NOTE.BEND_TWIST_TEEN));
+  assert.ok(!get(teen, 'crunch').safetyNotes.includes(SAFETY_NOTE.BEND_TWIST));
+  assert.ok(get(teen, 'twist').safetyNotes.includes(SAFETY_NOTE.TWIST_SLOW));
+  // S60: crunch is NOT_RECOMMENDED, so no bend/twist note.
+  const s60 = rankCatalogue(c, { ageGroup: 'S60', movementStyle: 'STANDARD' });
+  assert.equal(get(s60, 'crunch').suitability, 'NOT_RECOMMENDED');
+  assert.ok(!get(s60, 'crunch').safetyNotes.includes(SAFETY_NOTE.BEND_TWIST));
+  for (const r of [...a18.results, ...teen.results, ...s60.results]) assert.equal(r.redFlagNote, SAFETY_NOTE.RED_FLAG);
+});
+
+test('no safety note (constants, PT card notes, every video safety_note) trips the banned-phrase lint', () => {
+  for (const [k, note] of Object.entries(SAFETY_NOTE)) assert.ok(!hasBannedPhrase(note), `${k}: ${note}`);
+  const file = fileURLToPath(new URL('../catalogue/review/03-pt-signoff.json', import.meta.url));
+  if (!existsSync(file)) return;
+  const pt = JSON.parse(readFileSync(file, 'utf8'));
+  const card = pt.meta.flag_notes_for_cards;
+  for (const [k, note] of Object.entries(card)) assert.ok(!hasBannedPhrase(note), `${k}: ${note}`);
+  // Our constants are the PT's exact wording.
+  assert.equal(SAFETY_NOTE.RED_FLAG, card.RED_FLAG_EVERY_CARD);
+  assert.equal(SAFETY_NOTE.BEND_TWIST, card.SPINAL_FLEXION_OR_TWIST_ALL_AGES);
+  assert.equal(SAFETY_NOTE.BEND_TWIST_TEEN, card.SPINAL_FLEXION_TEEN);
+  assert.equal(SAFETY_NOTE.BED_POSITION, card.BED_POSITION);
+  for (const k of ['HIGH_INTENSITY', 'INVERSION', 'WRIST_LOAD', 'BACKWARD_WALKING', 'LOADED_HIP_HINGE',
+    'OVERHEAD_LOAD', 'NORDIC_HAMSTRING', 'EXTREME_FLEXIBILITY', 'SINGLE_LEG_LOAD']) assert.equal(SAFETY_NOTE[k], card[k], k);
+  let n = 0;
+  for (const [id, v] of Object.entries(pt.videos)) {
+    if (v.safety_note) { assert.ok(!hasBannedPhrase(v.safety_note), `${id}: ${v.safety_note}`); n++; }
+  }
+  assert.ok(n > 0);
+});
+
+test('real catalogue.json: no equipment warnings, nothing shown until videos are viewed and PUBLISHED', () => {
+  const file = fileURLToPath(new URL('../catalogue/catalogue.json', import.meta.url));
+  if (!existsSync(file)) return;
+  const json = JSON.parse(readFileSync(file, 'utf8'));
+  const norm = normalizeCatalogue(json);
+  assert.deepEqual(norm.warnings, []);
+  assert.equal(norm.videos.length, json.videos.length);
+  const out = rankCatalogue(json, { ageGroup: 'S60', movementStyle: 'COMFORT' });
+  const published = json.videos.filter((v) => v.status === 'PUBLISHED').length;
+  assert.equal(out.excluded.notApproved, json.videos.length - published);
+
+  // As if every non-rejected video were published: COMFORT gates hold on real data.
+  const asIf = { ...json, videos: json.videos.filter((v) => v.status !== 'REJECTED').map((v) => ({ ...v, status: 'PUBLISHED' })) };
+  for (const age of ['TEEN', 'A18', 'A40', 'S60']) {
+    const r = rankCatalogue(asIf, { ageGroup: age, movementStyle: 'COMFORT' });
+    for (const x of [...r.results, ...r.notSuggested]) {
+      assert.ok(x.video.impactLevel === 'LOW' || (x.video.impactLevel === 'MODERATE' && x.video.hasJumps === false), x.video.id);
+      assert.ok(!x.video.safetyFlags.includes('JUMPS_PLYOMETRIC') && !x.video.safetyFlags.includes('BALLISTIC'), x.video.id);
+      for (const t of [...x.reasons, ...x.safetyNotes]) assert.ok(!hasBannedPhrase(t), t);
+    }
+    assert.ok(!r.results.some((x) => x.video.id === '_nnE3QrlsHk'));
+  }
 });
